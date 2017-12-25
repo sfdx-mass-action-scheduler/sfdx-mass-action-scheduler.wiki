@@ -1,13 +1,16 @@
-Pre-Requisite Instructions
---------------------------
+1. Enable Lightning Experience
+------------------------------
 
 * Enable **Lightning Experience** ([Documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)) ([Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration))
+
+2. Enable My Domain
+-------------------
 
 * Enable **My Domain** ([Documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)) ([Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain))
   * Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [SFDX scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have My Domain enabled
 
-Create Connected App
---------------------
+3. Create Connected App
+-----------------------
 
 * Create **Connected App** ([Documentation](https://help.salesforce.com/articleView?id=connected_app_create.htm))
   * In Setup, type `App Manager` in the quick find
@@ -25,8 +28,8 @@ Create Connected App
 
 ![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app2.png)
 
-Create Auth. Provider
----------------------
+4. Create Auth. Provider
+------------------------
 
 * Create **Auth. Provider**
   * In Setup, type `Auth. Provider` in the quick find
@@ -43,8 +46,8 @@ Create Auth. Provider
 
 ![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app3.png)
 
-Create Named Credential
------------------------
+5. Create Named Credential
+--------------------------
 
 * Create **Named Credential**
   * In Setup, type `Named Credential` in the quick find
