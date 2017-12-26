@@ -36,3 +36,7 @@ Third, create a Mass Action Configuration record that ties the source and target
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/example-field-updates-quick-action-mapping.png)
 
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/example-field-updates-quick-action-schedule.png)
+
+After the action runs (e.g. manually by clicking the **Run** button or via the specified schedule) then confirm your contacts were updated accordingly.
+
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/example-field-updates-quick-action-results.png)
