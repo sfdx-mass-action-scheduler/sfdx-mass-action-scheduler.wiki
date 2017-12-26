@@ -22,8 +22,8 @@ Second, create an `Update Records` object-specific **Quick Action** for the obje
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/example-field-updates-quick-action.png)
 
 For each field you want to apply an update to, either add it to the Quick Action's layout or add a pre-defined value.
+If you add a field to the Quick Action's layout then you can map values from the source report or list view to that field.
 * Note, you do not need to add the Quick Action to the object's page layout to use with Mass Action Scheduler
-* If you add a field to the Quick Action's layout then you can map values from the source report or list view to that field
 
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/example-field-updates-quick-action2.png)
 
