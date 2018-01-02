@@ -1,3 +1,14 @@
+Table of Contents
+-----------------
+
+1. [Enable Lightning Experience](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#1-enable-lightning-experience)
+2. [Enable My Domain](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#2-enable-my-domain)
+3. [Create Connected App](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#3-create-connected-app)
+4. [Create Auth. Provider](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#4-create-auth-provider)
+5. [Create Named Credential](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#5-create-named-credential)
+
+---
+
 # 1. Enable Lightning Experience
 
 * [Documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
