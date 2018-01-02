@@ -7,18 +7,23 @@ Table of Contents
 4. [Create Auth. Provider](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#4-create-auth-provider)
 5. [Create Named Credential](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#5-create-named-credential)
 
+Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [SFDX scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have Lightning Experience and My Domain enabled. If using those environments to test the app then you can skip to step 3.
+
 ---
 
 # 1. Enable Lightning Experience
+
+You do not have to roll it out to your users but as the admin when configuring the tool you do need to be in Lightning Experience.
 
 * [Documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
 * [Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration)
 
 # 2. Enable My Domain
 
+Unlike Lightning Experience requirement, you do have to roll out My Domain to your org.
+
 * [Documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
 * [Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
-* Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [SFDX scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have My Domain enabled
 
 # 3. Create Connected App
 
