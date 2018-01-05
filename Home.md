@@ -4,6 +4,8 @@ Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Work
 
 [Pre-Requisite Instructions](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions)
 
+[Install Mass Action Scheduler](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler#packaged-release-history)
+
 [Getting Started](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler#getting-started)
 
 [Learn by Example](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples)
