@@ -7,6 +7,6 @@ For discussion and feedback [post in the community group](https://success.salesf
 * [Watch Automation Hour Webinar](http://bit.ly/DAyers010518) introducing the tool, setup, and demos
 * [Pre-Requisite Instructions](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions)
 * [Install Mass Action Scheduler](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler#packaged-release-history)
-* [Getting Started](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler#getting-started)
+* [Getting Started](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Getting-Started)
 * [Learn by Example](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples)
 * [Frequently Asked Questions](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler#frequently-asked-questions)
