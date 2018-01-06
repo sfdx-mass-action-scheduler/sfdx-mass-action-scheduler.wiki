@@ -20,6 +20,13 @@ The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Wo
 **Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can
 certainly create and use Named Credentials that use non-admin credentials.
 
+What to do when an admin user becomes inactive?
+-----------------------------------------------
+
+If the admin user was the last person to activate a configuration then the scheduled apex job may fail the next time it runs according to this [help article](https://help.salesforce.com/articleView?id=000170879&type=1) and [idea](https://success.salesforce.com/ideaView?id=08730000000KHiX).
+
+To resolve this then as an active admin user deactivate then re-activate the other user's Mass Action Configurations. This will unschedule and reschedule the background jobs. If the `Schedule Frequency` of the configurations is set to **Manual** then I do not anticipate any problems because manual mode has no scheduled jobs related to it.
+
 
 How do I activate or inactivate a configuration?
 ----------------------------------------------
