@@ -7,6 +7,8 @@
 7. Fill out the form, clicking `Next` button to advance through the wizard
 8. Once saved, click the **Run** button to manually run your configuration
 
+Next, check out the [example walkthroughs](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples) to learn how to use the app and get inspired.
+
 
 Data Sources
 ------------
