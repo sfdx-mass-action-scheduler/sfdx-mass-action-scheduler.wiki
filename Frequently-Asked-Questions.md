@@ -103,6 +103,12 @@ Error: System.HttpResponse[Status=Moved Permanently, StatusCode=301] ... An erro
 
 Usually means there is a problem with the chosen `Named Credential` authenticating to Salesforce. Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions).
 
+Error: This app can't be installed (managed package installation)
+-----------------------------------------------------------------
+
+If you receive the below error message during package installation then please see this [Known Issue](https://success.salesforce.com/issues_view?id=a1p3A000000EjpAQAS):
+> Mass_Action_Configuration_Record_Page: Component [force:relatedListSingleContainer] attribute [parentFieldApiName]: The parent record name is invalid.
+
 
 Nothing seems to happen when my Mass Action Configuration runs and the Apex Jobs page lists 0 for Total Batches, Batches Processed, and Failures.
 -------------------------------------------------------------------------------------------------------------------------------------------------
