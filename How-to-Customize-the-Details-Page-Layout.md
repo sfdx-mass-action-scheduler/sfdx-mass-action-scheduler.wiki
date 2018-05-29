@@ -17,6 +17,6 @@ When viewing a Mass Action Configuration record's detail page, the default tab s
 
 [screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-details-page-layout2.png)
 
-5. Navigate to a Mass Action Configuration record and click the Details tab to confirm your changes. Note, because Lightning Experience caches the web page to improve performance, the page layout changes might not be immediately noticeable. If this is the case, please log out and log in to Salesforce to force the web page cache to be refreshed.
+5. Navigate to a Mass Action Configuration record and click the **Details** tab to confirm your changes. Note, because Lightning Experience caches the web page to improve performance, the page layout changes might not be immediately noticeable. If this is the case, please log out and log in to Salesforce to force the web page cache to be refreshed.
 
 [screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-details-page-layout3.png)
