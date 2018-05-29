@@ -29,7 +29,7 @@ Release 1.6 introduces new fields that you may want available on the **Details**
 
 However, [page layouts are not upgradeable by managed packages](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/packaging_packageable_components.htm) to avoid upgrades overwriting any changes you may have made yourself. Check out the below wiki page links for instructions how to update the page layouts to include the new fields.
 
-[How to Customize the Details Page Layout]()
+[How to Customize the Details Page Layout](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/How-to-Customize-the-Details-Page-Layout)
 
 [How to Customize the Quick Edit Page Layout](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/How-to-Customize-the-Quick-Edit-Page-Layout)
 
