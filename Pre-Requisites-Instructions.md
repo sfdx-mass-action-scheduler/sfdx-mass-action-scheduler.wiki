@@ -29,6 +29,12 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 # 3. Create Connected App
 
+---
+
+**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+
+---
+
 * In Setup, type `App Manager` in the quick find
 * Click `New Connected App` button then fill out the form:
   * Connected App Name = `Mass Action` (or preferred name)
@@ -46,6 +52,12 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 # 4. Create Auth. Provider
 
+---
+
+**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+
+---
+
 * In Setup, type `Auth. Provider` in the quick find
 * Click `New` button then fill out form:
   * Provider Type = `Salesforce`
@@ -61,6 +73,12 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 ![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app3.png)
 
 # 5. Create Named Credential
+
+---
+
+**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+
+---
 
 * In Setup, type `Named Credential` in the quick find
 * Click `New Named Credential` button then fill out form:
