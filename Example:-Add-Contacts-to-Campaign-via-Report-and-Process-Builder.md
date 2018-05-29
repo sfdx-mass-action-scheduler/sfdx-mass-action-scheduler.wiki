@@ -1,4 +1,4 @@
-[Home](..) > [Examples](../Examples) > Add Contacts to Campaign via Report and Process Builder
+[Home](../wiki) > [Examples](../wiki/Examples) > Add Contacts to Campaign via Report and Process Builder
 
 ---
 
