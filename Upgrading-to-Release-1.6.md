@@ -4,9 +4,14 @@
 
 # Topics
 
+* [Lightning Experience Web Page Cache](#lightning-experience-web-page-cache)
 * [Automatic Configuration of Connected App, Auth. Provider, and Named Credential](#automatic-configuration-of-connected-app-auth-provider-and-named-credential)
 * [Quick Edit Page Layout](#quick-edit-page-layout)
 * [Mass Action Configuration Unique Names](#mass-action-configuration-unique-names)
+
+## Lightning Experience Web Page Cache
+
+Due to Lightning Experience web page caching, please log out and log back in after installing the package for UI changes to appear.
 
 ## Automatic Configuration of Connected App, Auth. Provider, and Named Credential
 
