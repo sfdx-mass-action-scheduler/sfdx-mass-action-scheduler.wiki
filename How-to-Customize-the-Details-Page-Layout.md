@@ -13,7 +13,7 @@ When viewing a Mass Action Configuration record's detail page, the default tab s
 [screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-details-page-layout1.png)
 
 3. Add or remove fields to the page layout.
-4. Click Save.
+4. Click **Save**.
 
 [screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-details-page-layout2.png)
 
