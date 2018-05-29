@@ -1,3 +1,7 @@
+[Home](../wiki) > How to Customize the Quick Edit Page Layout
+
+---
+
 When viewing a Mass Action Configuration record's detail page, there is a **Quick Edit** button that brings up a simple form for editing fields like the name, batch size, and whether the configuration is active or not. This is handy when you want to edit a couple key fields without walking through the entire wizard.
 
 ---
