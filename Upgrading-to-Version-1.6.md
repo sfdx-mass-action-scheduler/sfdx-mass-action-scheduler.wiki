@@ -1,37 +1,15 @@
 # Topics
 
-* [Required Actions By You](#required-actions-by-you)
-* [For Your Information](#for-your-information)
+* [Quick Edit Page Layout](#quick-edit-page-layout)
+* [Mass Action Configuration Unique Names](#mass-action-configuration-unique-names)
 
-# Required Actions By You
+## Quick Edit Page Layout
 
-## Context
-
-Apex code referenced by scheduled jobs is [not updateable](https://help.salesforce.com/articleView?id=000004423&language=en_US&type=1). Therefore, to upgrade to version 1.6, the Mass Action scheduled jobs must be temporarily aborted before upgrading then rescheduled after upgrading.
-
-## Solution
-
-To do this, you can temporarily deactivate any Mass Action Configuration records whose Schedule Frequency is either **Scheduled** or **Custom** prior to attempting to install the new package version. After upgrading to version 1.6, you may reactivate your Mass Action Configuration records.
-
-## Instructions
-
-1. [Update the Mass Action Configuration records via a list view](https://youtu.be/aqgoskD8jbQ), or use a data loader, to change the `Mass_Action_Configuration__c.Active__c` field to `false` (unchecked). Deactivating configuration records automatically aborts its scheduled job.
-
-2. [Install the managed package](https://github.com/douglascayers/sfdx-mass-action-scheduler#packaged-release-history) to upgrade to version 1.6.
-
-3. [Update the Mass Action Configuration records via a list view](https://youtu.be/aqgoskD8jbQ), or use a data loader, to change the `Mass_Action_Configuration__c.Active__c` field to `true` (checked). Activating configuration records automatically reschedules its job.
-
-## Comments
-
-Attempting to upgrade the Mass Action Scheduler app without first deactivating your configuration records may receive the error `This schedulable class has jobs pending or in progress`, preventing the upgrade.
-
-I apologize for this inconvenience, and please note that the 1.6 version introduces a [design pattern](https://salesforce.stackexchange.com/questions/24446/how-to-deploy-apex-classes-that-are-scheduled) that will prevent this issue during app upgrades in the future.
-
-# For Your Information
+The 1.6 release introduces new fields you may want available on the **Quick Edit** action form, such as the Mass Action Configuration Unique Name and Description fields. However, [page layouts are not upgradeable by managed packages](https://developer.salesforce.com/docs/atlas.en-us.packagingGuide.meta/packagingGuide/packaging_packageable_components.htm) to avoid upgrades overwriting any changes you may have made yourself. If you would like to customize the **Quick Edit** action form, please see the wiki page [How to Customize the Quick Edit Page Layout](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/How-to-Customize-the-Quick-Edit-Page-Layout).
 
 ## Mass Action Configuration Unique Names
 
-The 1.6 release introduces a new text field `Mass Action Configuration Unique Name`. Its purpose is very much the same as any unique/developer name field on Salesforce metadata records. A way to uniquely identify the record without hardcoding the ID because IDs are different from one Salesforce environment to another.
+The 1.6 release introduces a new text field `Mass Action Configuration Unique Name`. Its purpose is very much the same as any unique/developer name field on Salesforce metadata records. A way to uniquely identify the record without hardcoding the ID because IDs are different from one Salesforce environment to another. This makes it more convenient when, for example, you use Process Builder to run a configuration on-demand with the Apex Action **Run Mass Action** because you can specify the unique name rather than the record ID.
 
 When installing the managed package, a post install Apex class is ran to automatically populate the new
 `Mass_Action_Configuration__c.DeveloperName__c` field with a unique value based on the record's name
