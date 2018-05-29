@@ -2,7 +2,7 @@ When viewing a Mass Action Configuration record's detail page, there is a **Quic
 
 ---
 
-**Caution**: The only fields that you should edit directly by the Quick Edit action are:
+**NOTICE**: The only fields that you should edit directly by the Quick Edit action are:
 
 * Mass Action Configuration Name
 * Mass Action Configuration Unique Name
