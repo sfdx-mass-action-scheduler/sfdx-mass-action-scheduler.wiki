@@ -1,3 +1,7 @@
+[Home](..) > [Examples](../Examples) > Add Contacts to Campaign via Report and Process Builder
+
+---
+
 First, create a list view or report that identifies the source records you want to process.
 In this example I have created a report using a Cross Filter to identify contacts that are not already members of a campaign I want to add them to.
 
