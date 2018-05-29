@@ -3,7 +3,7 @@
 ---
 
 
-When viewing a Mass Action Configuration record's detail page, the default tab shown is **Configure**, which provides a wizard that walks you through configuring the scheduled action. The **Details** tab displays the standard page layout with all the fields for reference or review. This is handy when you want to view a couple key fields without walking through the entire wizard.
+When viewing a Mass Action Configuration record's detail page, the default tab shown is **Configure**, which provides a wizard that walks you through configuring the scheduled action. The **Details** tab displays the standard page layout with all the fields for reference. This is handy when you want to view a couple key fields without walking through the entire wizard.
 
 ---
 
