@@ -14,7 +14,7 @@ All other fields should be edited via the **Configure** tab to avoid causing err
 
 ---
 
-1. From Setup, click **Object Manager*, then choose **Mass Action Configuration** object.
+1. From Setup, click **Object Manager**, then choose **Mass Action Configuration** object.
 2. Click **Buttons, Links, and Actions**, then click **Quick Edit** action.
 
 [screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action1.png)
