@@ -1,3 +1,7 @@
+[Home](../wiki) > Frequently Asked Questions
+
+---
+
 What magic enables such awesomeness?!
 -------------------------------------
 
