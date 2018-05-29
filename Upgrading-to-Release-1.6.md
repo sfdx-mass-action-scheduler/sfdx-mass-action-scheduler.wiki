@@ -1,3 +1,7 @@
+[Package Release History](https://github.com/douglascayers/sfdx-mass-action-scheduler#packaged-release-history) > Upgrading to Release 1.6
+
+---
+
 # Topics
 
 * [Automatic Configuration of Connected App, Auth. Provider, and Named Credential](#automatic-configuration-of-connected-app-auth-provider-and-named-credential)
