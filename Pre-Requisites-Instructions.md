@@ -33,7 +33,7 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 ---
 
-**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Setup steps 3, 4, and 5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
@@ -56,7 +56,7 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 ---
 
-**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Setup steps 3, 4, and 5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
@@ -78,7 +78,7 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 ---
 
-**NOTICE:** Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Setup steps 3, 4, and 5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
