@@ -9,9 +9,9 @@ Table of Contents
 4. [Create Auth. Provider](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#4-create-auth-provider)
 5. [Create Named Credential](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#5-create-named-credential)
 
-Setup steps 3-5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
-
 Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [SFDX scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have Lightning Experience and My Domain enabled. If using those environments to test the app then you can skip to step 3.
+
+Note that steps 3, 4, and 5 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
