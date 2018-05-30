@@ -21,17 +21,17 @@ All other fields should be edited via the **Configure** tab to avoid causing err
 1. From Setup, click **Object Manager**, then choose **Mass Action Configuration**.
 2. Click **Buttons, Links, and Actions**, then click **Quick Edit**.
 
-[screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action1.png)
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action1.png)
 
 3. Click **Edit Layout**.
 
-[screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action2.png)
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action2.png)
 
 4. Add or remove fields to the page layout. Recall the **supported fields** listed at top of this page.
 5. Click **Save**.
 
-[screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action3.png)
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action3.png)
 
 6. Navigate to a Mass Action Configuration record and click the **Quick Edit** button to confirm your changes. Note, because Lightning Experience caches the web page to improve performance, the page layout changes might not be immediately noticeable. If this is the case, please log out and log in to Salesforce to force the web page cache to be refreshed.
 
-[screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action4.png)
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action4.png)
