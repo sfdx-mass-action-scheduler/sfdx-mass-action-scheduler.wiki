@@ -27,11 +27,20 @@ All other fields should be edited via the **Configure** tab to avoid causing err
 
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action2.png)
 
-4. Add or remove fields to the page layout. Recall the **supported fields** listed at top of this page.
-5. Click **Save**.
+4. Add or remove fields to the Quick Edit action's page layout, and then click **Save**.
+
+> **NOTICE**: Only add **supported fields** as listed at top of this page.
 
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action3.png)
 
-6. Navigate to a Mass Action Configuration record and click the **Quick Edit** button to confirm your changes. Note, because Lightning Experience caches the web page to improve performance, the page layout changes might not be immediately noticeable. If this is the case, please log out and log in to Salesforce to force the web page cache to be refreshed.
+5. Click **Page Layouts**, then click **Mass Action Configuration Layout**.
 
 ![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action4.png)
+
+6. Add the Quick Edit action to the Mass Action Configuration object's page layout in the "Salesforce Mobile and Lightning Experience Actions" section, and then click **Save**.
+
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action5.png)
+
+7. Navigate to a Mass Action Configuration record and click the **Quick Edit** button to confirm your changes. Note, because Lightning Experience caches the web page to improve performance, the page layout changes might not be immediately noticeable. If this is the case, please log out and log in to Salesforce to force the web page cache to be refreshed.
+
+![screen shot](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/customize-quick-edit-action6.png)
