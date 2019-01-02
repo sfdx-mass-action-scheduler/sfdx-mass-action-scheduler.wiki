@@ -29,6 +29,6 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 # 3. Create Named Credential
 
-Named Credentials are optional starting in version 2.0. They are required for versions less than 2.0.
+Starting in [version 2.0](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
 
 * [Specify the Context User via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials)
