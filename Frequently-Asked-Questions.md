@@ -7,6 +7,21 @@ What magic enables such awesomeness?!
 
 All this is made possible by the [Salesforce Actions API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_actions_invocable_custom.htm).
 
+Why do I see a warning about installing a "Non-Salesforce Application"?
+-----------------------------------------------------------------------------------------------
+
+> You’re installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program.
+
+> Non-Salesforce Applications that are authorized for distribution as part of Salesforce’s AppExchange Partner Program meet certain criteria to participate in Salesforce’s AppExchange Partner Program and undergo an initial security review. Acquisition of Non-Salesforce Applications and any exchange of data between you and the provider of that Non-Salesforce Application are solely between you and the provider.  Salesforce does not warrant or support such applications. For more information, see “Non-Salesforce.com Providers” in the Master Subscription Agreement.
+
+Salesforce displays this warning any time you try to install a managed package that is not registered through the [AppExchange Partner Program](https://trailhead.salesforce.com/content/learn/modules/isvforce_basics?trail_id=isv_developer_beginner). I have not registered with the AppExchange, though completing the [Security Review](https://trailhead.salesforce.com/en/content/learn/modules/sf_partner_community?trail_id=isv_developer_beginner) is on my todo list.
+
+Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers/sfdx-mass-action-scheduler#installing-the-source-code-developers) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install.
+
+![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/non-salesforce-appexchange-alert.png)
+
+
+
 
 Why is a Named Credential required?
 -----------------------------------
