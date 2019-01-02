@@ -25,4 +25,6 @@ Named Credentials are no longer required. Meaning you can get started with creat
 
 SOQL queries are an advanced technique to search for specific records. Simple queries can be helpful when you don't want to deal with the overhead of creating a list view or a report. Learn how to write SOQL queries with the [Write SOQL Queries](https://trailhead.salesforce.com/en/content/learn/modules/apex_database/apex_database_soql?trail_id=force_com_dev_beginner) unit on Trailhead.
 
+When using aggregate functions like COUNT, MIN, MAX, AVG, SUM and others, give them an alias so they are selectable in the Field Mappings step. For example, consider the query `SELECT COUNT(Id) cnt, Type FROM Account GROUP BY Type`. Without the **cnt** alias then only the **Type** field would be available on the Field Mappings step.
+
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/choose-source-soql.png)
