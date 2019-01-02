@@ -1,3 +1,7 @@
+[Home](../wiki)
+
+---
+
 Before installing the app, please follow these setup instructions first.
 
 Table of Contents
