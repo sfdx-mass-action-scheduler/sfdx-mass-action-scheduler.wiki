@@ -21,8 +21,6 @@ Mass Action Scheduler is a free and open source application. You may [download, 
 ![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/non-salesforce-appexchange-alert.png)
 
 
-
-
 Why is a Named Credential required?
 -----------------------------------
 
@@ -39,6 +37,7 @@ What user do the actions run as?
 
 The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Workflow Rules, and Apex run as is determined by the user who last activates the configuration, or who runs it manually, or by the
 **Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly create and use Named Credentials that use non-admin credentials.
+
 
 What to do when an admin user becomes inactive?
 -----------------------------------------------
@@ -106,6 +105,12 @@ If I schedule an action that updates the records, do my other Process Builders, 
 
 Yes. If you schedule an action that causes records to be created, updated, or deleted then the same [rules apply](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_triggers_order_of_execution.htm) just as
 if you had created, updated, or deleted the records manually with Data Loader or any other means.
+
+
+I don't see SOQL as a Source Type option.
+-----------------------------------------
+
+Please [add the `SOQL` picklist value](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
 Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow
