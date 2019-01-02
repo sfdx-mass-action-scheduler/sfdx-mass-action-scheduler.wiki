@@ -46,8 +46,7 @@ To use the new SOQL Source Type, ensure the "Source Type" picklist of the "Mass 
 
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Source Type**.
-3. In the Values section, click **New**.
-4. Enter `SOQL` then click **Save**. 
+3. In the Values section, if `SOQL` is not an option then click **New**, type `SOQL`, then click **Save**. 
 
 SOQL queries are an advanced technique to search for specific records. Simple queries can be helpful when you don't want to deal with the overhead of creating a list view or a report. Learn how to write SOQL queries with the [Write SOQL Queries](https://trailhead.salesforce.com/en/content/learn/modules/apex_database/apex_database_soql?trail_id=force_com_dev_beginner) unit on Trailhead.
 
