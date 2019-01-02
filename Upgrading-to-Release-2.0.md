@@ -6,6 +6,7 @@
 
 * [Deployment Settings](#deployment-settings)
 * [Get started faster with optional Named Credentials](#get-started-faster-with-optional-named-credentials)
+* [Get coaching and guidance through every step](#get-coaching-and-guidance-through-every-step)
 * [Query data the way you want with new SOQL Source Type](#query-data-the-way-you-want-with-new-soql-source-type)
 
 
@@ -19,6 +20,11 @@
 ## Get Started Faster with Optional Named Credentials
 
 Named Credentials are no longer required. Meaning you can get started with creating your Mass Action Configurations sooner and easier than before. You may, optionally, choose to [specify the context user via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials) just as in earlier releases.
+
+
+## Get Coaching and Guidance Through Every Step
+
+coming soon!
 
 
 ## Query Data The Way You Want With New SOQL Source Type
