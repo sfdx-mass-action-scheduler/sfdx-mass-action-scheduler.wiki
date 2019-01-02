@@ -14,7 +14,7 @@ Table of Contents
 3. [Create Named Credential](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#3-create-named-credential)
 4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
 
-Note that these steps can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+Note that steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
@@ -22,7 +22,7 @@ Note that these steps can be done automatically for you by navigating in app to 
 
 ---
 
-**NOTICE:** These steps can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
@@ -45,7 +45,7 @@ Note that these steps can be done automatically for you by navigating in app to 
 
 ---
 
-**NOTICE:** These steps can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
@@ -67,7 +67,7 @@ Note that these steps can be done automatically for you by navigating in app to 
 
 ---
 
-**NOTICE:** These steps can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
+**NOTICE:** Steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
 ---
 
