@@ -23,6 +23,6 @@ Named Credentials are no longer required. Meaning you can get started with creat
 
 ## Query Data The Way You Want With New SOQL Source Type
 
-SOQL queries are an advanced technique to search for specific records. Simple queries can be helpful when you don't want to deal with the overhead of creating a list view or a report. Learn how to write SOQL queries with the Write SOQL Queries unit on Trailhead.
+SOQL queries are an advanced technique to search for specific records. Simple queries can be helpful when you don't want to deal with the overhead of creating a list view or a report. Learn how to write SOQL queries with the [Write SOQL Queries](https://trailhead.salesforce.com/en/content/learn/modules/apex_database/apex_database_soql?trail_id=force_com_dev_beginner) unit on Trailhead.
 
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/choose-source-soql.png)
