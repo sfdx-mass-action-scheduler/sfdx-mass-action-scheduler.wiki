@@ -42,7 +42,7 @@ Click the up/down arrow left of the configuration path to toggle coaching and gu
 
 ## Query Data The Way You Want With New SOQL Source Type
 
-To use the new SOQL Source Type, add a new picklist value to the "Source Type" picklist of the "Mass Action Configuration" object with label and value of "SOQL".
+To use the new SOQL Source Type, ensure the "Source Type" picklist of the "Mass Action Configuration" object has a picklist option with label and value of "SOQL".
 
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Source Type**.
