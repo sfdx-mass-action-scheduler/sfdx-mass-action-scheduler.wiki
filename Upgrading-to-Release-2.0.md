@@ -24,7 +24,17 @@ Named Credentials are no longer required. Meaning you can get started with creat
 
 ## Get Coaching and Guidance Through Every Step
 
-coming soon!
+Click the up/down arrow left of the configuration path to toggle coaching and guidance specific to the step you're on.
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-details.png)
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-choose-source.png)
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-choose-action.png)
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-field-mappings.png)
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-schedule.png)
 
 
 ## Query Data The Way You Want With New SOQL Source Type
