@@ -8,6 +8,7 @@
 * [Get started faster with optional Named Credentials](#get-started-faster-with-optional-named-credentials)
 * [Get coaching and guidance through every step](#get-coaching-and-guidance-through-every-step)
 * [Query data the way you want with new SOQL Source Type](#query-data-the-way-you-want-with-new-soql-source-type)
+* [Manual is now On Demand](#manual-is-now-on-demand)
 
 
 ## Check Deployment Settings Before Upgrading
@@ -46,3 +47,12 @@ SOQL queries are an advanced technique to search for specific records. Simple qu
 When using aggregate functions like COUNT, MIN, MAX, AVG, SUM and others, give them an alias so they are selectable in the Field Mappings step. For example, consider the query `SELECT COUNT(Id) cnt, Type FROM Account GROUP BY Type`. Without the **cnt** alias for `COUNT(Id)` then only the **Type** field would be available on the Field Mappings step.
 
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/choose-source-soql.png)
+
+
+## Manual Is Now On-Demand
+
+On the Scheduling step, the Schedule Frequency "Manual" is now labeled "On Demand" to align with [all the ways](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) your Mass Actions can be run outside of the other scheduling options of "Scheduled" and "Custom".
+
+![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/schedule-frequency-on-demand.png)
+
+For example, a configuration whose Schedule Frequency is "On Demand" can be run, in addition to clicking the **Run** button on the record page, from [Process Builder, Flow, or Apex](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) for even more robust and customized scheduling.
