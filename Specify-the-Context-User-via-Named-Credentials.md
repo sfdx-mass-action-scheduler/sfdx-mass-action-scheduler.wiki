@@ -1,4 +1,4 @@
-[Home](../wiki) > Specify the Context User via Named Credentials
+[Home](../wiki) > [Pre-Requisites](../wiki/Pre-Requisites-Instructions) > Specify the Context User via Named Credentials
 
 ---
 
