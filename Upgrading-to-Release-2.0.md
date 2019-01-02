@@ -62,3 +62,5 @@ On the Scheduling step, the Schedule Frequency picklist option "Manual" is now l
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/schedule-frequency-on-demand.png)
 
 For example, a configuration whose Schedule Frequency is "On Demand" can be run, in addition to clicking the **Run** button on the record page, from [Process Builder, Flow, or Apex](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) for even more robust and creative scheduling.
+
+This label change might only be noticeable by new installations of the managed package. For people upgrading to release 2.0 then you may need to update the Schedule Frequency's picklist option "Manual"'s label yourself (if desired).
