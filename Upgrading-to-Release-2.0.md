@@ -51,7 +51,7 @@ When using aggregate functions like COUNT, MIN, MAX, AVG, SUM and others, give t
 
 ## Manual Is Now On-Demand
 
-On the Scheduling step, the Schedule Frequency picklist value "Manual" is now labeled "On Demand" to align with [all the ways](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) your Mass Actions can be run outside of the other scheduling options of "Scheduled" and "Custom". The API value of the picklist option remains "Manual".
+On the Scheduling step, the Schedule Frequency picklist option "Manual" is now labeled "On Demand" to align with [all the ways](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) your Mass Actions can be run outside of the other scheduling options of "Scheduled" and "Custom". The API value of the picklist option remains "Manual".
 
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/schedule-frequency-on-demand.png)
 
