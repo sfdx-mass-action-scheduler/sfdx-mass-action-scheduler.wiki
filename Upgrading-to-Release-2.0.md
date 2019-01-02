@@ -55,4 +55,4 @@ On the Scheduling step, the Schedule Frequency picklist option "Manual" is now l
 
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/schedule-frequency-on-demand.png)
 
-For example, a configuration whose Schedule Frequency is "On Demand" can be run, in addition to clicking the **Run** button on the record page, from [Process Builder, Flow, or Apex](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) for even more robust and customized scheduling.
+For example, a configuration whose Schedule Frequency is "On Demand" can be run, in addition to clicking the **Run** button on the record page, from [Process Builder, Flow, or Apex](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) for even more robust and creative scheduling.
