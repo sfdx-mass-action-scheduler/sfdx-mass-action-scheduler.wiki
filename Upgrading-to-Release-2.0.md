@@ -24,7 +24,7 @@ Named Credentials are no longer required. Meaning you can get started with creat
 
 ## Get Coaching and Guidance Through Every Step
 
-Click the up/down arrow left of the configuration path to toggle coaching and guidance specific to the step you're on.
+Click the up/down arrow left of the configuration path to toggle coaching and guidance specific to the step you're on. You'll find documentation, links, recommendations, examples, and more to help you get the most out of configuring Mass Action Scheduler.
 
 ![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-details.png)
 
