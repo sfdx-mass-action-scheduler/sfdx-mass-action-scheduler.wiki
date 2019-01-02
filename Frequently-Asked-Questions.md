@@ -11,6 +11,8 @@ All this is made possible by the [Salesforce Actions API](https://developer.sale
 Why is a Named Credential required?
 -----------------------------------
 
+Starting in [version 2.0](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
+
 Just as when you use Data Loader to export or import records to Salesforce you are prompted to login.
 The user you log in with is the "context user" for those operations, granting access to records and defining the "Last Modified By".
 Similarly, the Mass Action Scheduler app will log in as a user to run Process Builder, Flow, Quick Actions, etc. operations too.
@@ -20,9 +22,8 @@ But because these happen in the background and we do not want to insecurely stor
 What user do the actions run as?
 --------------------------------
 
-The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Workflow Rules, and Apex run as is determined by the
-**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can
-certainly create and use Named Credentials that use non-admin credentials.
+The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Workflow Rules, and Apex run as is determined by the user who last activates the configuration, or who runs it manually, or by the
+**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly create and use Named Credentials that use non-admin credentials.
 
 What to do when an admin user becomes inactive?
 -----------------------------------------------
