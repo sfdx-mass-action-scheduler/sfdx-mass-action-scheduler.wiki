@@ -1,22 +1,22 @@
-[Home](../wiki) > [Pre-Requisites](../wiki/Pre-Requisites-Instructions) > Specify the Context User via Named Credentials
+[Home](../wiki) > [Pre-Requisites](../wiki/Pre-Requisites-Instructions) > Specify the Running User via Named Credentials
 
 ---
 
-When any action is taken in Salesforce, the currently logged in user is known as the **context user** for those actions. The context user is whose name gets stamped as the "Last Modified By" when records are created or updated. Access to records and what the context user can do is determined by their assigned permissions (e.g. profile, permission sets) and any sharing rules.
+When any action is taken in Salesforce, the currently logged in user is known as the **running user**, or **context user**, for those actions. The running user is whose name gets stamped as the "Last Modified By" when records are created or updated. Access to records and what the running user can do is determined by their assigned permissions (e.g. profile, permission sets) and any sharing rules.
 
-Since Mass Action Scheduler is often used to schedule actions to happen automatically when no physical user is logged in to Salesforce to be the context user, then you have a couple options to specify who that context user is.
+Since Mass Action Scheduler is often used to schedule actions to happen automatically when no physical user is logged in to Salesforce to be the running user, then you have a couple options to specify who that running user is.
 
-By default, the user who last activates a Mass Action Configuration record, or who manually runs it, is the context user. You also have the option to specify the context user by selecting a [Named Credential](https://help.salesforce.com/articleView?id=named_credentials_about.htm) on the Details step when configuring the record.
+By default, the user who last activates a Mass Action Configuration record, or who manually runs it, is the running user. You also have the option to specify the running user by selecting a [Named Credential](https://help.salesforce.com/articleView?id=named_credentials_about.htm) on the Details step when configuring the record.
 
-This page helps you create a Named Credential to specify the context user if you want that context user to be someone else other than the user who creates and activates the Mass Action Configuration record. Each Mass Action Configuration record can have a different Named Credential specified, or no Named Credential specified.
+This page helps you create a Named Credential to specify the running user if you want that running user to be someone else other than the user who creates and activates the Mass Action Configuration record. Each Mass Action Configuration record can have a different Named Credential specified, or no Named Credential specified.
 
 Table of Contents
 -----------------
 
-1. [Create Connected App](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#1-create-connected-app)
-2. [Create Auth. Provider](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#2-create-auth-provider)
-3. [Create Named Credential](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#3-create-named-credential)
-4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
+1. [Create Connected App](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#1-create-connected-app)
+2. [Create Auth. Provider](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#2-create-auth-provider)
+3. [Create Named Credential](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#3-create-named-credential)
+4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
 
 Note that steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
@@ -90,7 +90,7 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
   * Start Authentication Flow on Save = `<checked>`
   * Generate Authorization Header = `<checked>`
 * Click `Save` button, a login page will open
-* Follow on-screen instructions to login as the `context user` you want to assign to this `Named Credential` (I suggest an admin user)
+* Follow on-screen instructions to login as the `running user` you want to assign to this `Named Credential` (I suggest an admin user)
 
 ![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-named-credential.png)
 
@@ -100,4 +100,4 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 
 * Navigate to a Mass Action Configuration record and on the Details step, choose your Named Credential, and click **Save**.
 
-The next time the job runs then the Named Credential will be used as the context user when the target actions perform their updates on the source records.
+The next time the job runs then the Named Credential will be used as the running user when the target actions perform their updates on the source records.
