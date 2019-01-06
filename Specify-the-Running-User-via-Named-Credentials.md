@@ -2,7 +2,7 @@
 
 ---
 
-When any action is taken in Salesforce, the currently logged in user is known as the **running user**, or **context user**, for those actions. The running user is whose name gets stamped as the "Last Modified By" when records are created or updated. Access to records and what the running user can do is determined by their assigned permissions (e.g. profile, permission sets) and any sharing rules.
+When any action is taken in Salesforce, the currently logged in user is known as the **running user** (also known as the **context user**), for those actions. The running user is whose name gets stamped as the "Last Modified By" when records are created or updated. Access to records and what the running user can do is determined by their assigned permissions (e.g. profile, permission sets) and any sharing rules.
 
 Since Mass Action Scheduler is often used to schedule actions to happen automatically when no physical user is logged in to Salesforce to be the running user, then you have a couple options to specify who that running user is.
 
