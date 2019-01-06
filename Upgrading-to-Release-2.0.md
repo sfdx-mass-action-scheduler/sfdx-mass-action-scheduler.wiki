@@ -22,7 +22,7 @@ Before upgrading, if you have actively scheduled configurations then you may nee
 
 Named Credentials are no longer required. Meaning you can get started with creating your Mass Action Configurations sooner and easier than before without needing to create a Connected App, Auth. Provider, and Named Credential.
 
-You may, optionally, choose to [specify the context user via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials) just as in earlier releases.
+You may, optionally, choose to [specify the running user via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) just as in earlier releases.
 
 
 ## Get Coaching and Guidance Through Every Step
