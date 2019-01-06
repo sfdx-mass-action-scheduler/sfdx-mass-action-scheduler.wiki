@@ -35,4 +35,4 @@ Unlike Lightning Experience requirement, you do have to roll out My Domain to yo
 
 Starting in [version 2.0](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
 
-* [Specify the Context User via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Context-User-via-Named-Credentials)
+* [Specify the Running User via Named Credentials](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials)
