@@ -113,6 +113,12 @@ I don't see SOQL as a Source Type option.
 Please [add the `SOQL` picklist value](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
+Error: System.CalloutException: Callout loop not allowed
+--------------------------------------------------------
+
+This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/douglascayers/sfdx-mass-action-scheduler/issues/22).
+
+
 Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow
 ----------------------------------------------------------------------------------------------------------------
 
