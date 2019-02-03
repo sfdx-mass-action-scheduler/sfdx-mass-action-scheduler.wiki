@@ -13,10 +13,10 @@ This page helps you create a Named Credential to specify the running user if you
 Table of Contents
 -----------------
 
-1. [Create Connected App](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#1-create-connected-app)
-2. [Create Auth. Provider](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#2-create-auth-provider)
-3. [Create Named Credential](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#3-create-named-credential)
-4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
+1. [Create Connected App](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#1-create-connected-app)
+2. [Create Auth. Provider](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#2-create-auth-provider)
+3. [Create Named Credential](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#3-create-named-credential)
+4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
 
 Note that steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 
@@ -41,9 +41,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button then **wait 10 minutes** (otherwise may get errors about setup not ready when moving on to next steps)
 * On the detail page, note the **Consumer Key** and **Consumer Secret** values (we will use these in next steps)
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app.png)
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app2.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app2.png)
 
 # 2. Create Auth. Provider
 
@@ -63,9 +63,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button
 * On the detail page, copy the `Callback URL` then go back to your connected app and replace `https://localhost.com` with this new Callback URL
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-auth-provider.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-auth-provider.png)
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-connected-app3.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app3.png)
 
 # 3. Create Named Credential
 
@@ -79,9 +79,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `New Named Credential` button then fill out form:
   * Label = `Mass Action` (or preferred name)
   * Name = `Mass_Action`
-  * URL = `https://<MyDomain>.my.salesforce.com/services/data/v42.0`
+  * URL = `https://<MyDomain>.my.salesforce.com/services/data/v44.0`
     * In Lightning Experience your URL may look like `https://<MyDomain>.lightning.force.com`. Make note that the URL for the Named Credential does not use `.lightning.force.com` but rather `.my.salesforce.com`
-    * For sandboxes the URL format to use must look like `https://<MyDomain>.<instance>.my.salesforce.com/services/data/v42.0`. To know your instance name (e.g. CS23 or CS8) navigate in Setup to `Company Information` and look for the field labeled `Instance`
+    * For sandboxes the URL format to use must look like `https://<MyDomain>.<instance>.my.salesforce.com/services/data/v44.0`. To know your instance name (e.g. CS23 or CS8) navigate in Setup to `Company Information` and look for the field labeled `Instance`
     * Examples: `https://my-production-domain.my.salesforce.com` and `https://my-sandbox-domain.cs23.my.salesforce.com`
   * Identity Type = `Named Principal`
   * Authentication Protocol = `OAuth 2.0`
@@ -92,7 +92,7 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button, a login page will open
 * Follow on-screen instructions to login as the `running user` you want to assign to this `Named Credential` (I suggest an admin user)
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/create-named-credential.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-named-credential.png)
 
 # 4. Assign Named Credential to Mass Action Configuration Record
 
