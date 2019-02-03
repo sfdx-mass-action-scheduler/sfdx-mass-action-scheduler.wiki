@@ -24,7 +24,7 @@ Mass Action Scheduler is a free and open source application. You may [download, 
 Why is a Named Credential required?
 -----------------------------------
 
-Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
+Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0), Named Credentials are optional.
 
 Just as when you use Data Loader to export or import records to Salesforce you are prompted to login.
 The user you log in with is the "context user" for those operations, granting access to records and defining the "Last Modified By".
