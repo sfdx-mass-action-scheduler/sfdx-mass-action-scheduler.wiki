@@ -35,6 +35,6 @@ You must enable My Domain to your org as a requirement of using custom Lightning
 
 # 3. Create Named Credential
 
-Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
+Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0), Named Credentials are optional.
 
 * [Specify the Running User via Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials)
