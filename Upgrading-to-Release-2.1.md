@@ -37,7 +37,7 @@ To use the new Apex Source Type, ensure the "Source Type" picklist of the "Mass 
 
 Closes [#67](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/67)
 
-The SOQL Source Type now supports equality operators like `<`, `<=`, `>`, `>=`, and literal and relative date filters.
+Craft more powerful queries now that the SOQL Source Type supports equality operators like `<`, `<=`, `>`, `>=`, and literal and relative date filters.
 
 Examples:
 
