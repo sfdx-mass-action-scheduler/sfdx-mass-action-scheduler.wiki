@@ -5,7 +5,7 @@
 # Topics
 
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
-* [Query data the way you want with new Apex Source Type]()
+* [Query data the way you want with new Apex Source Type](#query-data-the-way-you-want-with-new-apex-source-type)
 * [Use more powerful filters in your SOQL queries]()
 * [True is true and false is false when mapping fields from Reports]()
 * [Assign field mappings quicker with sorted options]()
@@ -20,7 +20,16 @@ Before upgrading, if you have actively scheduled configurations then you may nee
 
 ## Query Data The Way You Want With New Apex Source Type
 
-todo
+The Apex Source Type supports classes that implement `Iterable<Map<String, Object>>` and is an advanced technique that gives you full control over the source data to process.
+
+For example, your Apex class can make multiple SOQL queries, apply complex data filtering, or retrieve data from an external web service with http callouts. Learn how to develop custom iterators with the [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_iterable.htm).
+
+To use the new Apex Source Type, ensure the "Source Type" picklist of the "Mass Action Configuration" object has a picklist option with label and value of "Apex".
+
+1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
+2. Click **Fields & Relationships** then click **Source Type**.
+3. In the Values section, if `Apex` is not an option then click **New**, type `Apex`, then click **Save**.
+
 
 ## Use More Powerful Filters In Your SOQL Queries
 
