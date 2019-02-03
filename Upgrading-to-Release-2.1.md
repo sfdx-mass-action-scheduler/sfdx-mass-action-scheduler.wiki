@@ -7,7 +7,7 @@
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [Query data the way you want with new Apex Source Type](#query-data-the-way-you-want-with-new-apex-source-type)
 * [Use more powerful filters in your SOQL queries](#use-more-powerful-filters-in-your-soql-queries)
-* [True is true and false is false when mapping fields from Reports]()
+* [True is true and false is false when mapping fields from Reports](#use-more-powerful-filters-in-your-soql-queries)
 * [Assign field mappings quicker with sorted options]()
 
 
