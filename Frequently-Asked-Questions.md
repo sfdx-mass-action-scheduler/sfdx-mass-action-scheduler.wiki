@@ -18,13 +18,13 @@ Salesforce displays this warning any time you try to install a managed package t
 
 Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers/sfdx-mass-action-scheduler#installing-the-source-code-developers) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/non-salesforce-appexchange-alert.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/non-salesforce-appexchange-alert.png)
 
 
 Why is a Named Credential required?
 -----------------------------------
 
-Starting in [version 2.0](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
+Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0), Named Credentials are optional.
 
 Just as when you use Data Loader to export or import records to Salesforce you are prompted to login.
 The user you log in with is the "context user" for those operations, granting access to records and defining the "Last Modified By".
@@ -58,7 +58,7 @@ On the Mass Action Configuration detail page, click the **Quick Edit** button th
 A Mass Action Configuration that is **inactive** will not run, even if you click the **Run** button to manually kick it off or if you use
 automation like Process Builder, Flow, or Apex to call the `MA_RunConfigInvocable` invocable apex class.
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
 
 
 How do I change how many records are processed at a time (batch size)?
@@ -66,7 +66,7 @@ How do I change how many records are processed at a time (batch size)?
 
 On the Mass Action Configuration detail page, click the **Quick Edit** button then set the value for `Batch Size` field to be between 1 and 200 then click **Save**.
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
 
 
 What are Mass Action Logs? How do I know if an error occurs?
@@ -110,13 +110,13 @@ if you had created, updated, or deleted the records manually with Data Loader or
 I don't see SOQL as a Source Type option.
 -----------------------------------------
 
-Please [add the `SOQL` picklist value](https://github.com/douglascayers/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
+Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
 Error: System.CalloutException: Callout loop not allowed
 --------------------------------------------------------
 
-This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/douglascayers/sfdx-mass-action-scheduler/issues/22).
+This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/22).
 
 
 Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow
@@ -124,7 +124,7 @@ Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occu
 
 Ensure the user represented by the Named Credential used by the Mass Action Configuration has **Force.com Flow User** checked on their user record.
 
-Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions).
+Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions).
 
 Please check if the admin who last activated the process or flow received an [error email](https://developer.salesforce.com/docs/atlas.en-us.salesforce_vpm_guide.meta/salesforce_vpm_guide/vpm_troubleshoot_email.htm) which may include more details to help troubleshoot.
 
@@ -132,7 +132,7 @@ Please check if the admin who last activated the process or flow received an [er
 Error: System.HttpResponse[Status=Moved Permanently, StatusCode=301] ... An error occurred when trying to start a flow
 ----------------------------------------------------------------------------------------------------------------------
 
-Usually means there is a problem with the chosen `Named Credential` authenticating to Salesforce. Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions).
+Usually means there is a problem with the chosen `Named Credential` authenticating to Salesforce. Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions).
 
 Error: This app can't be installed (managed package installation)
 -----------------------------------------------------------------
@@ -146,11 +146,11 @@ Nothing seems to happen when my Mass Action Configuration runs and the Apex Jobs
 
 Ensure the user represented by the Named Credential used by the Mass Action Configuration has access to the list view or report being used.
 
-![screen shot](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/blob/master/images/monitor-jobs-zero-batches.png)
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/monitor-jobs-zero-batches.png)
 
 
 My question isn't answered here, how can I contact you about my question or feature request?
 --------------------------------------------------------------------------------------------
 
-Please review the [project issue tracker](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/issues?utf8=%E2%9C%93&q=is%3Aissue) as your question may have already been asked/answered there and just hasn't made it to the FAQ yet.
-If you don't find what you're looking for please ask your question or request a feature by opening a new [issue](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/issues). Thank you!
+Please review the [project issue tracker](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues?utf8=%E2%9C%93&q=is%3Aissue) as your question may have already been asked/answered there and just hasn't made it to the FAQ yet.
+If you don't find what you're looking for please ask your question or request a feature by opening a new [issue](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues). Thank you!
