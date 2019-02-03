@@ -44,5 +44,7 @@ If you have concerns about disabling this setting, know that you can temporarily
 To disable clickjack protection for Visualforce pages:
 
 1. From Setup, enter `session` in the Quick Find box, then click **Session Settings**.
-2. In the Clickjack Protection section, deselect both **Enable clickjack protection for customer Visualforce pages with standard headers** and **Enable clickjack protection for customer Visualforce pages with headers disabled**.
+2. In the Clickjack Protection section, deselect both:
+    - **Enable clickjack protection for customer Visualforce pages with standard headers**, and
+    - **Enable clickjack protection for customer Visualforce pages with headers disabled**
 3. Click **Save**.
