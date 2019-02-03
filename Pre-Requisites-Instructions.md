@@ -27,7 +27,7 @@ You do not have to roll it out to your users but as the admin when configuring t
 
 # 2. Enable My Domain
 
-Unlike Lightning Experience requirement, you do have to roll out My Domain to your org.
+You must enable My Domain to your org as a requirement of using custom Lightning components.
 
 * [Documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
 * [Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
