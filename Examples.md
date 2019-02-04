@@ -6,7 +6,7 @@ Here are some examples of how to use Mass Action Scheduler.
 
 | Scenario | Source | Target |
 |----------|--------|--------|
-| [Add Contacts to Campaign](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Add-Contacts-to-Campaign-via-Report-and-Process-Builder) | Report | Process Builder |
+| [Add Contacts to a Campaign](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Add-Contacts-to-Campaign-via-Report-and-Process-Builder) | Report | Process Builder |
 | [Apply Field Updates](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Field-Updates-via-List-View-and-Quick-Action) | List View | Quick Action |
 | [Apply New or Modified Workflow Rules to Existing Records](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Apply-New-Workflow-Rules-to-Existing-Records) | Any | Workflow Rules |
 | [Schedule Mass Actions with Process Builder, Flow, or Apex](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) | Any | Any |
