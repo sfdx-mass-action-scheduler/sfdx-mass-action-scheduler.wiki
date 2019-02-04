@@ -110,7 +110,13 @@ if you had created, updated, or deleted the records manually with Data Loader or
 I don't see SOQL as a Source Type option.
 -----------------------------------------
 
-Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Upgrading-to-Release-2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
+Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
+
+
+I don't see Apex as a Source Type option.
+-----------------------------------------
+
+Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1#query-data-the-way-you-want-with-new-apex-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
 Error: System.CalloutException: Callout loop not allowed
