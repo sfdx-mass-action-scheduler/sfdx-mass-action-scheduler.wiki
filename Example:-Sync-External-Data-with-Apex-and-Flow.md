@@ -5,7 +5,7 @@
 This example uses Apex source type to make an http callout to the https://th-superbadge-apex.herokuapp.com web service and pass each equipment in the JSON array to a Flow.
 
 ---
-> For the full source code of this example with read-to-go Apex class, Flow, and test data, please see [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository.
+> For the full source code of this example with read-to-go Apex class, Flow, and test data, see [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository.
 ---
 
 First, create a Remote Site Setting to allow callouts to our endpoint.
@@ -95,3 +95,7 @@ Fourth, create a Mass Action Configuration record that ties the source and targe
 ![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/choose-source-apex.png)
 
 ![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-fieldmapping.png)
+
+In the [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository, the provided Flow creates a Task record per equipment JSON element.
+
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-tasks.png)
