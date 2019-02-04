@@ -2,7 +2,7 @@
 
 ---
 
-Here are some examples of how to use Mass Action Scheduler.
+Here are some examples of how to use Mass Action Scheduler. You may come across some outdated screen shots, but the concepts remain the same.
 
 | Scenario | Source | Target |
 |----------|--------|--------|
