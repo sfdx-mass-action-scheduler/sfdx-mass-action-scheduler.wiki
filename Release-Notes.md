@@ -1,0 +1,9 @@
+[Package Release History](https://github.com/douglascayers/sfdx-mass-action-scheduler#packaged-release-history) > Release Notes
+
+---
+
+When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to. Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
+
+* [Release v2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1)
+* [Release v2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0)
+* [Release v1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6)
