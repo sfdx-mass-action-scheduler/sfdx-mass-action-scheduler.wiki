@@ -49,7 +49,9 @@ Second, call the `dca_mass_action__MA_RunConfigInvocable` with a list of one or 
 
 ```
 dca_mass_action.MA_RunConfigInvocable.Request req = new dca_mass_action.MA_RunConfigInvocable.Request();
-req.configId = <your config id>;
+// specify one of `configId` or `configUniqueName` on the request
+//req.configId = <your config id>;
+//req.configUniqueName = <your config unique name>;
 
 List<dca_mass_action.MA_RunConfigInvocable.Response> responses = dca_mass_action.MA_RunConfigInvocable.execute( new List<dca_mass_action.MA_RunConfigInvocable.Request>{ req } );
 
