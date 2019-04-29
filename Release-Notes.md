@@ -6,9 +6,9 @@ When upgrading, please review all release notes between the version you're upgra
 
 Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
 
-| Release | Date | Source Code |
-|---------|------|-------------|
-| [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2) | Apr 28, 2019 | [Tag 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2) |
-| [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1) | Feb 03, 2019 | [Tag 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1) |
-| [Release 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0) | Jan 02, 2019 | [Tag 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0) |
-| [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6) | May 29, 2018 | [Tag 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6) |
+| Release | Date | Package | Source Code |
+|---------|------|---------|-------------|
+| [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2) | Apr 28, 2019 | [04tf4000004IvL7](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvL7) | [Tag 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2) |
+| [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1) | Feb 03, 2019 | [04tf4000004IvKs](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvKs) | [Tag 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1) |
+| [Release 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0) | Jan 02, 2019 | [04tf4000003vWNm](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000003vWNm) | [Tag 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0) |
+| [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6) | May 29, 2018 | [04tf40000035eDz](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz) | [Tag 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6) |
