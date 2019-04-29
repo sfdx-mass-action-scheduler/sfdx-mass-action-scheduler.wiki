@@ -4,9 +4,9 @@
 
 # Topics
 
-* [Check Deployment Settings Before Upgrading](#check-deployment-settings-before-upgrading)
+* [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [New Apex Action: Anonymous Block](#new-apex-action-anonymous-block)
-* [Get Notified When New Releases are Available](#)
+* [Get notified when new releases are available](#)
 
 
 ## Check Deployment Settings Before Upgrading
@@ -42,3 +42,7 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Target Type**.
 3. In the Values section, if `Apex` is not an option then click **New**, type `Apex`, then click **Save**.
+
+## Get Notified When New Release Is Available
+
+todo
