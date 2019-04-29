@@ -9,4 +9,4 @@ Each version introduces new features and highlights any manual steps you may nee
 * [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2)
 * [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1)
 * [Release 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0)
-* [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6)
+* [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6) [[May 29, 2018](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6)]
