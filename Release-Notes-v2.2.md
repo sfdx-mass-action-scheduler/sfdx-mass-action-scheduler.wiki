@@ -6,7 +6,7 @@
 
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [New Apex Action: Anonymous Block](#new-apex-action-anonymous-block)
-* [Get notified when new releases are available](#)
+* [Get notified when new releases are available](#get-notified-when-new-releases-are-available)
 
 
 ## Check Deployment Settings Before Upgrading
@@ -45,4 +45,8 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 
 ## Get Notified When New Releases Are Available
 
-todo
+The Mass Action Configuration page now checks to see if there is a newer version of the app available. If yes, then you see a message that says, "A new version is available. You're on version X. Upgrade to version Y."
+
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/upgrade-package-version.png)
+
+To be immediately notified of new releases by email, set your GitHub "Watching" preference for this repository to either [Releases Only](https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository) or [Watching](https://help.github.com/en/articles/watching-and-unwatching-repositories) (to be notified of releases and conversations on issues).
