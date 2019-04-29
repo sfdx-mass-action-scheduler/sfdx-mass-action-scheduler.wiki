@@ -49,4 +49,6 @@ The Mass Action Configuration page now checks to see if there is a newer version
 
 ![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/upgrade-package-version.png)
 
-To be immediately notified of new releases by email, set your GitHub "Watching" preference for this repository to either [Releases Only](https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository) or [Watching](https://help.github.com/en/articles/watching-and-unwatching-repositories) (to be notified of releases and conversations on issues).
+To be immediately notified of new releases by email, set your GitHub "Watching" preference for this repository to either [Releases Only](https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository) or [Watching](https://help.github.com/en/articles/watching-and-unwatching-repositories). The **Release Only** option will send you an email when I publish a new release on GitHub. The **Watching** option notifies you of activity on issues, such as bug reports and enhancement requests, too.
+
+![screen shot](images/github-watch-releases-only.png)
