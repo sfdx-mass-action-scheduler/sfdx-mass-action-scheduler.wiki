@@ -45,6 +45,8 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 
 ## Get Notified When New Releases Are Available
 
+Closes [#33](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/33)
+
 The Mass Action Configuration page now checks to see if there is a newer version of the app available. If yes, then you see a message that says, "A new version is available. You're on version X. Upgrade to version Y."
 
 ![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/upgrade-package-version.png)
