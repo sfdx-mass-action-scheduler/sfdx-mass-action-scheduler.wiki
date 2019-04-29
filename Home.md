@@ -6,6 +6,7 @@ For discussion and feedback [post in the community group](https://success.salesf
 
 * [Pre-Requisite Instructions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions)
 * [Install Mass Action Scheduler](https://github.com/douglascayers-org/sfdx-mass-action-scheduler#packaged-release-history)
+* [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes)
 * [Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started)
 * [Learn by Example](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples)
 * [How to Customize the Details Page Layout](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/How-to-Customize-the-Details-Page-Layout)
