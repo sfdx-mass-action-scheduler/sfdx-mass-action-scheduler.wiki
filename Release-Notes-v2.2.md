@@ -4,7 +4,9 @@
 
 # Topics
 
-* [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
+* [Check Deployment Settings Before Upgrading](#check-deployment-settings-before-upgrading)
+* [New Apex Action: Anonymous Block](#new-apex-action-anonymous-block)
+* [Get Notified When New Releases are Available](#)
 
 
 ## Check Deployment Settings Before Upgrading
