@@ -8,7 +8,7 @@ Each version introduces new features and highlights any manual steps you may nee
 
 | Release | Date | Source Code |
 |---------|------|-------------|
-| [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2) | Apr 28, 2019 | [Tag v2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2) |
-| [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1) | Feb 03, 2019 | [Tag v2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1) |
-| [Release 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0) | Jan 02, 2019 | [Tag v2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0) |
-| [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6) | May 29, 2018 | [Tag v1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6) |
+| [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2) | Apr 28, 2019 | [Tag 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2) |
+| [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1) | Feb 03, 2019 | [Tag 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1) |
+| [Release 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0) | Jan 02, 2019 | [Tag 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0) |
+| [Release 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6) | May 29, 2018 | [Tag 1.6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6) |
