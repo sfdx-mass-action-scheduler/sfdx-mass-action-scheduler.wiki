@@ -33,9 +33,9 @@ You must enable My Domain to your org as a requirement of using custom Lightning
 
 # 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
-If you've enabled clickjack protection for Visualforce pages in [Session Settings](https://help.salesforce.com/articleView?id=admin_sessions.htm&type=5), then Salesforce blocks those pages from being iframed and the Mass Action Configuration wizard won't work correctly. Learn more about clickjacking in the [Prevent Clickjacking unit](https://trailhead.salesforce.com/en/content/learn/modules/secdev_application_logic_vulnerabilities/secdev_app_logic_clickjacking) of the [App Logic Vulnerability Prevention](https://trailhead.salesforce.com/content/learn/modules/secdev_application_logic_vulnerabilities) module on Trailhead.
+If you've enabled clickjack protection for Visualforce pages in [Session Settings](https://help.salesforce.com/articleView?id=admin_sessions.htm&type=5), then Salesforce blocks those pages from being iframed and the Mass Action Configuration wizard won't work correctly.
 
-This is pertinent because the Mass Action Configuration wizard Lightning component communicates with the REST API by iframing Visualforce pages. Learn more about using Visualforce in Lightning Experience in the [Explore the Visualforce App Container](https://trailhead.salesforce.com/en/content/learn/modules/lex_dev_visualforce/lex_dev_visualforce_container) unit of the [Visualforce & Lightning Experience](https://trailhead.salesforce.com/content/learn/modules/lex_dev_visualforce) module on Trailhead.
+This is pertinent because the Mass Action Configuration wizard Lightning component communicates with the REST API by iframing Visualforce pages.
 
 To allow iframes of Visualforce pages with clickjack protection enabled:
 
@@ -54,3 +54,7 @@ While you're in Session Settings, you might consider enabling clickjack protecti
 2. Click **Save**.
 
 ![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/session-settings-whitelist-iframe-domains.png)
+
+Learn more about clickjacking in the [Prevent Clickjacking unit](https://trailhead.salesforce.com/en/content/learn/modules/secdev_application_logic_vulnerabilities/secdev_app_logic_clickjacking) of the [App Logic Vulnerability Prevention](https://trailhead.salesforce.com/content/learn/modules/secdev_application_logic_vulnerabilities) module on Trailhead.
+
+Learn more about using Visualforce in Lightning Experience in the [Explore the Visualforce App Container](https://trailhead.salesforce.com/en/content/learn/modules/lex_dev_visualforce/lex_dev_visualforce_container) unit of the [Visualforce & Lightning Experience](https://trailhead.salesforce.com/content/learn/modules/lex_dev_visualforce) module on Trailhead.
