@@ -9,9 +9,9 @@ Table of Contents
 
 1. [Enable Lightning Experience](#1-enable-lightning-experience)
 2. [Enable My Domain](#2-enable-my-domain)
-3. [Disable Clickjack Protection for Visualforce Pages](#3-disable-clickjack-protection-for-visualforce-pages)
+3. [Allow IFraming of Visualforce Pages with Clickjack Protection](#3-allow-iframing-of-visualforce-pages-with-clickjack-protection)
 
-Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [SFDX scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have Lightning Experience and My Domain enabled. If using those environments to test the app then you can skip to step 3.
+Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/trailhead_playground_management) and [Scratch orgs](https://developer.salesforce.com/docs/atlas.en-us.sfdx_dev.meta/sfdx_dev/sfdx_dev_scratch_orgs.htm) already have Lightning Experience and My Domain enabled. If using those environments to test the app then you can skip to step 3.
 
 ---
 
@@ -31,20 +31,26 @@ You must enable My Domain to your org as a requirement of using custom Lightning
 * [Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
 
-# 3. Disable Clickjack Protection for Visualforce Pages
+# 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
-You must disable [clickjack protection](https://developer.salesforce.com/docs/atlas.en-us.securityImplGuide.meta/securityImplGuide/admin_sessions.htm) because the Mass Action Configuration wizard Lightning component communicates with the REST API by iframing Visualforce pages. If clickjack protection for Visualforce pages is enabled, then Salesforce blocks those pages from being iframed and the Mass Action Configuration wizard won't work correctly.
+If you've enabled clickjack protection for Visualforce pages in [Session Settings](https://help.salesforce.com/articleView?id=admin_sessions.htm&type=5), then Salesforce blocks those pages from being iframed and the Mass Action Configuration wizard won't work correctly. Learn more about clickjacking in the [Prevent Clickjacking unit](https://trailhead.salesforce.com/en/content/learn/modules/secdev_application_logic_vulnerabilities/secdev_app_logic_clickjacking) of the [App Logic Vulnerability Prevention](https://trailhead.salesforce.com/content/learn/modules/secdev_application_logic_vulnerabilities) module on Trailhead.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/session-settings-disable-clickjack-protection.png)
+This is pertinent because the Mass Action Configuration wizard Lightning component communicates with the REST API by iframing Visualforce pages. Learn more about using Visualforce in Lightning Experience in the [Explore the Visualforce App Container](https://trailhead.salesforce.com/en/content/learn/modules/lex_dev_visualforce/lex_dev_visualforce_container) unit of the [Visualforce & Lightning Experience](https://trailhead.salesforce.com/content/learn/modules/lex_dev_visualforce) module on Trailhead.
 
-This setting does not affect already configured and scheduled configurations, they will run fine with or without clickjack protection enabled. This setting only affects the configuration wizard for an admin to create or edit configurations.
-
-If you have concerns about disabling this setting, know that you can temporarily disable clickjack protection for Visualforce pages while you use the Mass Action Configuration wizard and then re-enable clickjack protection once you're done.
-
-To disable clickjack protection for Visualforce pages:
+To allow iframes of Visualforce pages with clickjack protection enabled:
 
 1. From Setup, enter `session` in the Quick Find box, then click **Session Settings**.
-2. In the Clickjack Protection section, deselect both:
+2. In the Whitelisted Domains for Visualforce Inline Frames section, click **Add Domain**.
+    - Enter `https://*.lightning.force.com`, then click **Save and New**.
+    - Enter `https://*.visualforce.com`, then click **Save and New**.
+    - Enter `https://*.visual.force.com`, then click **Save**.
+3. Click **Save**.
+
+While you're in Session Settings, you might consider enabling clickjack protection if you haven't already. If you have external sites, integrations, or communities that iframe your Visualforce pages, you'll want to test that they still work. You may find that you need to add more domains to the whitelist.
+
+1. In the Clickjack Protection section of Session Settings page in Setup, select both:
     - **Enable clickjack protection for customer Visualforce pages with standard headers**
     - **Enable clickjack protection for customer Visualforce pages with headers disabled**
-3. Click **Save**.
+2. Click **Save**.
+
+![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/session-settings-whitelist-iframe-domains.png)
