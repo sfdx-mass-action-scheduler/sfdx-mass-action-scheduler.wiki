@@ -39,4 +39,4 @@ Almost any process automation you configure can be scheduled.
 | **Quick Actions**     | Create a Record, Update a Record, and Log a Call types |
 | **Email Alerts**      | All |
 | **Workflow Rules**    | Active rules |
-| **Apex**              | Classes annotated with @InvocableMethod |
+| **Apex**              | Classes annotated with @InvocableMethod and Anonymous blocks |
