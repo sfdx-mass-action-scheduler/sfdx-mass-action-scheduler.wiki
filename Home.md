@@ -1,9 +1,10 @@
-# Welcome to the Mass Action Scheduler wiki!
+![Mass Action Scheduler Logo](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/mas-logo.png)
 
-Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, and Apex to process records from Reports, List Views, and SOQL queries.
+🚀 Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex to process records from Reports, List Views, SOQL, or Apex.
 
-For discussion and feedback [post in the community group](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN) or raise well defined issues and ideas via the [issues tracker](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues).
+For discussion and solutioning with other users, [join our community group](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN).
 
+## Table of Contents
 * [Prerequisite Instructions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions)
 * [Install Mass Action Scheduler](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/README.md#-getting-started)
 * [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes)
