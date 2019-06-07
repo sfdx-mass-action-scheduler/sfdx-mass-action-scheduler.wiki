@@ -25,7 +25,7 @@
   * Invocable Apex
   * Anonymous Apex
 
-### Field Mappings
+### [Field Mappings](..)
 
 ### Scheduling
   * On Demand
@@ -34,6 +34,6 @@
   * Advanced
 
 ### Support
-  * FAQ
+  * [FAQ](../Frequently-Asked-Questions)
   * Ask the Community
   * Create an Issue
