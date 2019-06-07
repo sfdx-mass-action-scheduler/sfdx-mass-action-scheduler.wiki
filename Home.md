@@ -2,7 +2,9 @@
 
 🚀 Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex to process records from Reports, List Views, SOQL, or Apex.
 
-For discussion and solutioning with other users, [join our community group](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN).
+This wiki is the documentation for using the Mass Action Scheduler app.
+
+For discussion and solutioning with other users, please [join our community group](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN).
 
 ## Table of Contents
 * [Prerequisite Instructions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions)
