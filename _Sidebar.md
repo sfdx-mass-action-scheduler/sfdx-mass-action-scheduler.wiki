@@ -25,7 +25,7 @@
   * Invocable Apex
   * Anonymous Apex
 
-### [Field Mappings](..)
+### Field Mappings
 
 ### Scheduling
   * On Demand
@@ -34,6 +34,6 @@
   * Advanced
 
 ### Support
-  * [FAQ](../Frequently-Asked-Questions)
-  * Ask the Community
-  * Create an Issue
+  * [FAQ](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions)
+  * [Ask the Community](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN)
+  * [Create an Issue](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues)
