@@ -1,21 +1,21 @@
-About the Project
+### About the Project
   * IdeaExchange
   * Features
   * Sponsoring
   * Contributing
   * Acknowledgements
 
-Getting Started
+### Getting Started
   * Prerequisites
   * Install Package
 
-Sources
+### Sources
   * List Views
   * Reports
   * SOQL Queries
   * Apex Iterables
 
-Actions
+### Actions
   * Process Builder
   * Flows
   * Quick Actions
@@ -24,15 +24,15 @@ Actions
   * Invocable Apex
   * Anonymous Apex
 
-Field Mappings
+### Field Mappings
 
-Scheduling
+### Scheduling
   * On Demand
   * Scheduled (hours/days/months)
   * Custom (cron expression)
   * Advanced
 
-Support
+### Support
   * FAQ
   * Ask the Community
   * Create an Issue
