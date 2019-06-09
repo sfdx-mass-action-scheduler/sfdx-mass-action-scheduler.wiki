@@ -29,7 +29,7 @@
 
 ### [Scheduling](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling)
   * [On Demand](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/On-Demand-Scheduling)
-  * [Hour/Day/Month](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Simple-Scheduling)
+  * [Simple Schedules](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Simple-Scheduling)
   * [Cron Expressions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Cron-Scheduling)
   * [Advanced Techniques](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Advanced-Scheduling)
 
