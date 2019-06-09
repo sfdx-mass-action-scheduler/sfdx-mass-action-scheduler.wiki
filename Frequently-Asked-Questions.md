@@ -1,4 +1,5 @@
-[Home](../wiki) > Frequently Asked Questions
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+Frequently Asked Questions
 
 ---
 
