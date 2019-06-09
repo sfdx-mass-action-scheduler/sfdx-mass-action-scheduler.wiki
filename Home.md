@@ -1,6 +1,6 @@
 ![Mass Action Scheduler Logo](images/mas-logo.png)
 
-🚀 Declaratively schedule Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex to process records from Reports, List Views, SOQL, or Apex.
+🚀 Declaratively [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling) [Process Builder, Flows, Quick Actions, Email Alerts, Workflow Rules, or Apex](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) to process records from [Reports, List Views, SOQL, or Apex](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources).
 
 📘 This wiki is the documentation for using the [Mass Action Scheduler app](https://github.com/douglascayers-org/sfdx-mass-action-scheduler).
 
