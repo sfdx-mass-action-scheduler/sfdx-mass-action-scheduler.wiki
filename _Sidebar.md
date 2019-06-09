@@ -1,9 +1,9 @@
 ### About the Project
-  * IdeaExchange
-  * Features
-  * Sponsoring
-  * Contributing
-  * Acknowledgements
+  * [IdeaExchange](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/IdeaExchange)
+  * [Features](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Features)
+  * [Sponsoring](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sponsoring)
+  * [Contributing](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Contributing)
+  * [Acknowledgements](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Acknowledgements)
 
 ### Getting Started
   * Prerequisites
