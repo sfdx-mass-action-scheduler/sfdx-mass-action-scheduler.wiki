@@ -29,9 +29,9 @@
 
 ### Scheduling
   * On Demand
-  * Scheduled (hours/days/months)
-  * Custom (cron expression)
-  * Advanced
+  * Hour/Day/Month Scheduling
+  * Cron Expressions
+  * Advanced Techniques
 
 ### Support
   * [FAQ](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions)
