@@ -9,3 +9,5 @@ Features
 ☁️ **On Platform** - everything happens in Salesforce so no exporting or uploading data necessary.
 
 ⏰ **Timely** - run actions manually or schedule hourly, daily, weekly, or any time in between.
+
+Explore the many [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be scheduled with Mass Action Scheduler.
