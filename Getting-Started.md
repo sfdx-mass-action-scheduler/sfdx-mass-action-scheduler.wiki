@@ -1,4 +1,5 @@
-[Home](../wiki) > Getting Started
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+Getting Started
 
 ---
 
