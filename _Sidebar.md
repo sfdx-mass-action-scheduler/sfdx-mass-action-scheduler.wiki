@@ -14,7 +14,7 @@
   * [List Views](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/List-View-Sources)
   * [Reports](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Report-Sources)
   * [SOQL Queries](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources)
-  * [Apex Iterables](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Apex-Sources)
+  * [Iterable Apex](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Apex-Sources)
 
 ### [Actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions)
   * [Process Builder](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Process-Builder-Actions)
