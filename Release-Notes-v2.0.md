@@ -31,15 +31,15 @@ You may, optionally, choose to [specify the running user via Named Credentials](
 
 Click the up/down arrow left of the configuration path to toggle coaching and guidance specific to the step you're on. You'll find documentation, links, recommendations, examples, and more to help you get the most out of configuring Mass Action Scheduler.
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-details.png)
+![screen shot](images/coaching-details.png)
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-choose-source.png)
+![screen shot](images/coaching-choose-source.png)
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-choose-action.png)
+![screen shot](images/coaching-choose-action.png)
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-field-mappings.png)
+![screen shot](images/coaching-field-mappings.png)
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/coaching-schedule.png)
+![screen shot](images/coaching-schedule.png)
 
 
 ## Query Data The Way You Want With New SOQL Source Type
@@ -48,7 +48,7 @@ SOQL queries are an advanced technique to search for specific records. Simple qu
 
 When using aggregate functions like COUNT, MIN, MAX, AVG, SUM and others, give them an alias so they are selectable in the Field Mappings step. For example, consider the query `SELECT COUNT(Id) cnt, Type FROM Account GROUP BY Type`. Without the **cnt** alias for `COUNT(Id)` then only the **Type** field would be available on the Field Mappings step.
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/choose-source-soql.png)
+![screen shot](images/choose-source-soql.png)
 
 To use the new SOQL Source Type, ensure the "Source Type" picklist of the "Mass Action Configuration" object has a picklist option with label and value of "SOQL".
 
@@ -61,7 +61,7 @@ To use the new SOQL Source Type, ensure the "Source Type" picklist of the "Mass 
 
 On the Scheduling step, the Schedule Frequency picklist option "Manual" is now labeled "On Demand" to align with [all the ways](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) your Mass Actions can be run outside of the other scheduling options of "Scheduled" and "Custom". The API value of the picklist option remains "Manual".
 
-![screen shot](https://github.com/douglascayers/sfdx-mass-action-scheduler/blob/master/images/schedule-frequency-on-demand.png)
+![screen shot](images/schedule-frequency-on-demand.png)
 
 For example, a configuration whose Schedule Frequency is "On Demand" can be run, in addition to clicking the **Run** button on the record page, from [Process Builder, Flow, or Apex](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) for even more robust and creative scheduling.
 
