@@ -26,36 +26,36 @@ You are responsible for ensuring unit tests meet your org's validation rules and
 
 3. Create a new scratch org.
 
-```
-sfdx force:org:create -a mas -s -f config/project-scratch-def.json
-```
+    ```
+    sfdx force:org:create -a mas -s -f config/project-scratch-def.json
+    ```
 
-Push the source metadata into your scratch org.
+4. Push the source metadata into your scratch org.
 
-```
-sfdx force:source:push
-```
+    ```
+    sfdx force:source:push
+    ```
 
-Assign the permission set to your user. 
+5. Assign the permission set to your user. 
 
-```
-sfdx force:user:permset:assign -n Mass_Action_Admin
-```
+    ```
+    sfdx force:user:permset:assign -n Mass_Action_Admin
+    ```
 
-Create a test account, only required for the report tests.
+6. Create a test account, only required for the report tests.
 
-```
-sfdx force:data:record:create --sobjecttype Account --values "Name='dca_mass_action: MA Test Account'"
-``` 
+    ```
+    sfdx force:data:record:create --sobjecttype Account --values "Name='dca_mass_action: MA Test Account'"
+    ``` 
 
-Run unit tests.
+7. Run unit tests.
 
-```
-sfdx force:apex:test:run --codecoverage --resultformat human --wait 10
-```
+    ```
+    sfdx force:apex:test:run --codecoverage --resultformat human --wait 10
+    ```
 
-Open the scratch org and enjoy!
+8. Open the scratch org and enjoy!
 
-```
-sfdx force:org:open --path //lightning/o/Mass_Action_Configuration__c/list
-```
+    ```
+    sfdx force:org:open --path //lightning/o/Mass_Action_Configuration__c/list
+    ```
