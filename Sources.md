@@ -3,10 +3,7 @@ Sources
 
 ---
 
-Data Sources
-------------
-
-Identify the records you want to process with list views or tabular reports.
+🔍 Identify the records you want to process.
 
 | Data Sources      | When to Use |
 |-------------------|-------------|
