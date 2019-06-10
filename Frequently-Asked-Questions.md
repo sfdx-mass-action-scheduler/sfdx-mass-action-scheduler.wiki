@@ -73,8 +73,9 @@ If the now inactive admin user was the last person to activate a configuration t
 To resolve this then as an active admin user deactivate then re-activate the other user's Mass Action Configurations (see next question). This will unschedule and reschedule the background jobs. If the `Schedule Frequency` of the configurations is set to **On Demand** then I do not anticipate any problems because manual mode has no scheduled jobs related to it.
 
 If the now inactive admin user's username and password are associated with a `Named Credential` referenced by a Mass Action Configuration then you will need to either:
-1. Update your Mass Action Configuration record to use a different Named Credential, or
-2. In Setup, edit the Named Credential associated with the inactive user, ensure the box `Start Authentication Flow on Save` is checked then save so that you are prompted to enter new credentials.
+1. Update your Mass Action Configuration record to not use a Named Credential, or
+2. Update your Mass Action Configuration record to use a different Named Credential, or
+3. In Setup, edit the Named Credential associated with the inactive user, ensure the box `Start Authentication Flow on Save` is checked then save so that you are prompted to enter new credentials.
 
 
 ## How do I activate or inactivate a configuration?
