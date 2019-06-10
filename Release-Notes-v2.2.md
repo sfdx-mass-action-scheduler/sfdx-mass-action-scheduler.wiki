@@ -23,7 +23,7 @@ Closes [#76](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/iss
 
 In prior releases, your target actions had to be something that you had already created in your org. Such as a process, a flow, a workflow rule, a quick action, an email alert, or an invocable apex class. In Release 2.2, you can now execute anonymous apex -- run your own logic without having to pre-create the action to execute in your org.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/2.2/images/choose-action-apex-anon.png)
+![screen shot](images/choose-action-apex-anon.png)
 
 Mass Action Scheduler supports two kinds of Apex actions:
 1. Classes annotated with [@InvocableMethod](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_InvocableMethod.htm)
