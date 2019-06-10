@@ -12,7 +12,7 @@ This repository is organized using [Salesforce DX](https://trailhead.salesforce.
 You may install the source code from GitHub and make any desired adjustments.
 You are responsible for ensuring unit tests meet your org's validation rules and other requirements.
 
-First, clone the repository.
+First, clone the repository (or your fork).
 
 ```
 git clone https://github.com/douglascayers-org/sfdx-mass-action-scheduler.git
