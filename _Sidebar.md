@@ -6,6 +6,7 @@
   * [Sponsoring](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sponsoring)
   * [Contributing](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Contributing)
   * [Acknowledgements](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Acknowledgements)
+  * [License](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/LICENSE)
 
 ### [Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started)
   * [Prerequisites](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites)
