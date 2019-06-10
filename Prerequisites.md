@@ -4,10 +4,7 @@ Prerequisites
 
 ---
 
-Before installing the app, please follow these setup instructions first.
-
-Table of Contents
------------------
+🚨 Before installing the app, please follow these setup instructions first.
 
 1. [Enable Lightning Experience](#1-enable-lightning-experience)
 2. [Enable My Domain](#2-enable-my-domain)
@@ -17,23 +14,25 @@ Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/tr
 
 ---
 
-# 1. Enable Lightning Experience
+## 1. Enable Lightning Experience
 
-You do not have to roll it out to your users but as the admin when configuring the tool you do need to be in Lightning Experience.
+The configuration wizard of Mass Action Scheduler is designed to be used in Lightning Experience. You do not have to roll out Lightning Experience to your users if you are still on Classic, but as the admin when configuring the tool you do need to switch over to Lightning Experience.
 
 * [Documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
 * [Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration)
 
+[![Journey to Lightning Experience](../images/journey-to-lightning-experience.png)](http://lightningtransitionlearningmap.com/)
 
-# 2. Enable My Domain
 
-You must enable My Domain to your org as a requirement of using custom Lightning components.
+## 2. Enable My Domain
+
+You must enable My Domain in your org and deploy it to your users as a requirement of using custom Lightning components.
 
 * [Documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
 * [Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
 
-# 3. Allow IFraming of Visualforce Pages with Clickjack Protection
+## 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
 If you've enabled clickjack protection for Visualforce pages in [Session Settings](https://help.salesforce.com/articleView?id=admin_sessions.htm&type=5), then Salesforce blocks those pages from being iframed and the Mass Action Configuration wizard won't work correctly.
 
