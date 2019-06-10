@@ -18,18 +18,20 @@ Note that [Trailhead Playgrounds](https://trailhead.salesforce.com/en/modules/tr
 
 The configuration wizard of Mass Action Scheduler is designed to be used in Lightning Experience. You do not have to roll out Lightning Experience to your users if you are still on Classic, but as the admin when configuring the tool you do need to switch over to Lightning Experience.
 
-* [Documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
-* [Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration)
+* [Read the documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
+* [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration)
 
 [![Journey to Lightning Experience](images/journey-to-lightning-experience.png)](http://lightningtransitionlearningmap.com/)
 
 
 ## 2. Enable My Domain
 
-You must enable My Domain in your org and deploy it to your users as a requirement of using custom Lightning components.
+You must enable My Domain in your org and deploy it to your users to use Lightning components in Lightning tabs, Lightning pages, as standalone apps, as actions and action overrides, as custom Lightning page templates, or elsewhere in your org.
 
-* [Documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
-* [Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
+When My Domain isn’t deployed in your org, user interface controls related to Lightning components may be hidden or inactive. Lightning components added to pages, tabs, and so on, don’t run and may be omitted, or display a placeholder error message.
+
+* [Read the documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
+* [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
 
 ## 3. Allow IFraming of Visualforce Pages with Clickjack Protection
