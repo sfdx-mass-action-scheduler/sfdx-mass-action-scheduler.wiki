@@ -33,6 +33,7 @@ When My Domain isn’t deployed in your org, user interface controls related to 
 * [Read the documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
 * [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
+![Enable My Domain](images/setup-enable-my-domain.png)
 
 ## 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
