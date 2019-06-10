@@ -6,4 +6,4 @@
 
 💬 For discussion and solutioning with other users, please [join our community group](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F93A000000LhvN).
 
-💎 Support this project through [sponsorship](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sponsoring).
+🙏 Support this project through [financial sponsorship](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sponsoring) and [code contributions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Contributing).
