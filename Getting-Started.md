@@ -4,7 +4,7 @@ Getting Started
 ---
 
 1. Complete the [prerequisites](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites).
-2. Install the [managed package](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Package).
+2. Install the [managed package](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Package) (recommended) or deploy the [source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code).
 3. Assign the `Mass Action Admin` permission set to users who will be creating configurations (usually admins or power users).
 4. Switch to **Lightning Experience**. Configuring this app in Classic is not supported. You do not have to roll out Lightning to your users, but while configuring the tool you must do so in Lightning Experience.
 5. Create a [source](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) that identifies the records you want to process.
