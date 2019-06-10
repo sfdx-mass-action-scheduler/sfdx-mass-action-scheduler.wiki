@@ -1,4 +1,7 @@
-[Home](../wiki) > [Examples](../wiki/Examples) > Sync External Data with Apex and Flow
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+Sync External Data with Apex and Flow
 
 ---
 
