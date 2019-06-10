@@ -3,9 +3,6 @@ Actions
 
 ---
 
-Supported Actions
------------------
-
 Almost any process automation you configure can be scheduled.
 
 | Actions               | Supported Types |
