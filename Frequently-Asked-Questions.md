@@ -3,16 +3,27 @@ Frequently Asked Questions
 
 ---
 
+‼ If troubleshooting an issue, make sure you've [upgraded to the latest version](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) to ensure you have the latest bug fixes. 
+
 * [What magic enables such awesomeness?!](#what-magic-enables-such-awesomeness) 
 * [Why do I see a warning about installing a "Non-Salesforce Application"?](#why-do-i-see-a-warning-about-installing-a-non-salesforce-application)
-*
-*
-*
-*
-*
-*
-*
-
+* [When would I use a Named Credential?](#when-would-i-use-a-named-credential)
+* [What user do the actions run as?]()
+* [What to do when an admin user becomes inactive?]()
+* [How do I activate or inactivate a configuration?]()
+* [How do I change how many records are processed at a time (batch size)?]()
+* [What are Mass Action Logs? How do I know if an error occurs?]()
+* [Can I edit the Mass Action Configuration record in Classic or outside the Configure tab in Lightning Experience?]()
+* [How do I run a single or specific Workflow Rule like I can pick a specific Process Builder or Flow?]()
+* [If I schedule an action that updates the records, do my other Process Builders, Workflow Rules, Apex Triggers, etc. fire like normal?]()
+* [I don't see SOQL as a Source Type option.]()
+* [I don't see Apex as a Source Type option.]()
+* [LC_API: Timeout trying to establish connection to iframe]()
+* [Error: System.CalloutException: Callout loop not allowed]()
+* [Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow]()
+* [Error: This app can't be installed (managed package installation)]()
+* [Nothing seems to happen when my Mass Action Configuration runs and the Apex Jobs page lists 0 for Total Batches, Batches Processed, and Failures.]()
+* [My question isn't answered here, how can I contact you about my question or feature request?]()
 
 ---
 
@@ -125,12 +136,13 @@ Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx
 Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1#query-data-the-way-you-want-with-new-apex-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
-## Timeout Error: Could not establish Postmate handshake
+## LC_API: Timeout trying to establish connection to iframe
 
-![screen shot](images/faq-timeout-error-postmate-handshake.png)
+![screen shot](images/faq-timeout-error-iframe.png)
 
-[This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/68) often is because clickjack protection for Visualforce pages is enabled.
-[Disable clickjack protection](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#3-disable-clickjack-protection-for-visualforce-pages).
+[This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/93) may be due to various reasons.
+
+* 
 
 
 ## Error: System.CalloutException: Callout loop not allowed
