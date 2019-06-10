@@ -7,8 +7,8 @@ When upgrading, please review all release notes between the version you're upgra
 
 Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
 
-| Release Notes | Release Date | Package Links | Source Code |
-|---------------|--------------|---------------|-------------|
+| Release Notes | Release Date | Source Package | Source Code |
+|---------------|--------------|----------------|-------------|
 | [Roadmap](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues) | TBD | TBD | [develop branch](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/tree/develop) |
 | [Release 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2) | Apr 28, 2019 | [Production](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC), [Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC) | [Tag 2.2](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2) |
 | [Release 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1) | Feb 03, 2019 | [Production](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvKs), [Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvKs) | [Tag 2.1](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1) |
