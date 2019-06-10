@@ -12,19 +12,19 @@ This repository is organized using [Salesforce DX](https://trailhead.salesforce.
 You may install the source code from GitHub and make any desired adjustments.
 You are responsible for ensuring unit tests meet your org's validation rules and other requirements.
 
-First, clone the repository (or your fork).
+1. First, clone the repository (or your fork).
 
-```
-git clone https://github.com/douglascayers-org/sfdx-mass-action-scheduler.git
-```
+    ```
+    git clone https://github.com/douglascayers-org/sfdx-mass-action-scheduler.git
+    ```
 
-Change directory into the project folder.
+2. Change directory into the project folder.
 
-```
-cd sfdx-mass-action-scheduler
-```
+    ```
+    cd sfdx-mass-action-scheduler
+    ```
 
-Create a new scratch org.
+3. Create a new scratch org.
 
 ```
 sfdx force:org:create -a mas -s -f config/project-scratch-def.json
