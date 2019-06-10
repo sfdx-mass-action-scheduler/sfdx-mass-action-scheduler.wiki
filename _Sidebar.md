@@ -11,6 +11,7 @@
   * [Prerequisites](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites)
   * [Install Package](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Package)
   * [Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples)
+  * [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes)
 
 ### [Sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources)
   * [List Views](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/List-View-Sources)
