@@ -17,7 +17,7 @@ Upgrading to Release 2.0
 
 Before upgrading, if you have actively scheduled configurations then you may need to enable the Deployment Setting to [allow deployments of components when corresponding Apex jobs are pending or in progress](http://releasenotes.docs.salesforce.com/en-us/winter15/release-notes/rn_deploy_with_jobs.htm). It's also recommended to upgrade during a time when no configurations are running to reduce risk of job failures during the upgrade.
 
-![image](https://raw.githubusercontent.com/DouglasCAyers/sfdx-mass-action-scheduler/master/images/deployment-settings-active-jobs.png)
+![image](images/deployment-settings-active-jobs.png)
 
 
 ## Get Started Faster with Optional Named Credentials
