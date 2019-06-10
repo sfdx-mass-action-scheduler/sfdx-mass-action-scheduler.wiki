@@ -23,7 +23,6 @@ The configuration wizard of Mass Action Scheduler is designed to be used in Ligh
 
 [![Journey to Lightning Experience](images/journey-to-lightning-experience.png)](http://lightningtransitionlearningmap.com/)
 
-
 ## 2. Enable My Domain
 
 You must enable My Domain in your org and deploy it to your users to use Lightning components in Lightning tabs, Lightning pages, as standalone apps, as actions and action overrides, as custom Lightning page templates, or elsewhere in your org.
@@ -33,7 +32,8 @@ When My Domain isn’t deployed in your org, user interface controls related to 
 * [Read the documentation](https://help.salesforce.com/articleView?id=domain_name_overview.htm&type=5)
 * [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
-![Enable My Domain](images/setup-enable-my-domain.png)
+[![Enable My Domain](images/setup-enable-my-domain.png)](https://trailhead.salesforce.com/en/content/learn/modules/identity_login/identity_login_my_domain)
+> Here you see that our subdomain name is `jedeye-tech` (1). Salesforce supplies the rest of the domain name (2). In the screenshot we're using a Developer Edition org, so the domain name is `-dev-ed.my.salesforce.com`. Your production org will have the `my.salesforce.com` suffix.
 
 ## 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
