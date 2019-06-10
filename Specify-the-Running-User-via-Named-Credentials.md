@@ -1,4 +1,6 @@
-[Home](../wiki) > [Pre-Requisites](../wiki/Pre-Requisites-Instructions) > Specify the Running User via Named Credentials
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+Specify the Running User via Named Credentials
 
 ---
 
