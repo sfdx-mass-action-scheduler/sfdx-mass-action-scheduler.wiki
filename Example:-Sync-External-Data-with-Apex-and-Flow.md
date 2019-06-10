@@ -17,7 +17,7 @@ First, create a Remote Site Setting to allow callouts to our endpoint.
     * Remote Site URL: https://th-superbadge-apex.herokuapp.com
 4. Click **Save**.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-remote-site-setting.png)
+![screen shot](images/example-apex-to-flow-remote-site-setting.png)
 
 Second, create the below Apex class named `MyIterable`. Note, the class must be **global** so that it is accessible by the Mass Action Scheduler managed package, which belongs to a different namespace.
 
@@ -86,16 +86,16 @@ global with sharing class MyIterable implements Iterable<Map<String, Object>> {
 
 The web service returns fictional equipment records formatted as JSON as per the below screen shot.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-sample-json.png)
+![screen shot](images/example-apex-to-flow-sample-json.png)
 
 Third, create a Flow with input variables for each of the JSON properties of the equipment data from the web service you want to map to the Flow using Mass Action Scheduler. For example, if you wanted the `name` and `quantity` equipment properties then you would create two input variables like `varName (Text)` and `varQuantity (Number)`.
 
 Fourth, create a Mass Action Configuration record that ties the source and target action together with (optionally) schedule for how often to run this configuration.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/choose-source-apex.png)
+![screen shot](images/choose-source-apex.png)
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-fieldmapping.png)
+![screen shot](images/example-apex-to-flow-fieldmapping.png)
 
 In the [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository, the provided Flow creates a Task record per equipment JSON element.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/example-apex-to-flow-tasks.png)
+![screen shot](images/example-apex-to-flow-tasks.png)

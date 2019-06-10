@@ -50,7 +50,7 @@ To allow iframes of Visualforce pages with clickjack protection enabled:
     - Enter `https://*.visual.force.com`, then click **Save**.
 3. Click **Save**.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/session-settings-whitelist-iframe-domains.png)
+![screen shot](images/session-settings-whitelist-iframe-domains.png)
 
 While you're in Session Settings, you might consider enabling clickjack protection if you haven't already. If you have external sites, integrations, or communities that iframe your Visualforce pages, you'll want to test that they still work. You may find that you need to add more domains to the whitelist.
 

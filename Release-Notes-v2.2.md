@@ -49,8 +49,8 @@ Closes [#33](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/iss
 
 The Mass Action Configuration page now checks to see if there is a newer version of the app available. If yes, then you see a message that says, "A new version is available. You're on version X. Upgrade to version Y."
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/upgrade-package-version.png)
+![screen shot](images/upgrade-package-version.png)
 
 To be immediately notified of new releases by email, set your GitHub "Watching" preference for this repository to either [Releases Only](https://help.github.com/en/articles/watching-and-unwatching-releases-for-a-repository) or [Watching](https://help.github.com/en/articles/watching-and-unwatching-repositories). The **Release Only** option will send you an email when I publish a new release on GitHub. The **Watching** option notifies you of activity on issues, such as bug reports and enhancement requests, too.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/github-watch-releases-only.png)
+![screen shot](images/github-watch-releases-only.png)

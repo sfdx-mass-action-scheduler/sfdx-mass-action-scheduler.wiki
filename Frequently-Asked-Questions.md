@@ -18,7 +18,7 @@ Salesforce displays this warning any time you try to install a managed package t
 
 Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers/sfdx-mass-action-scheduler#installing-the-source-code-developers) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/non-salesforce-appexchange-alert.png)
+![screen shot](images/non-salesforce-appexchange-alert.png)
 
 
 ## Why is a Named Credential required?
@@ -54,14 +54,14 @@ On the Mass Action Configuration detail page, click the **Quick Edit** button th
 A Mass Action Configuration that is **inactive** will not run, even if you click the **Run** button to manually kick it off or if you use
 automation like Process Builder, Flow, or Apex to call the `MA_RunConfigInvocable` invocable apex class.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
+![screen shot](images/faq-quick-edit.png)
 
 
 ## How do I change how many records are processed at a time (batch size)?
 
 On the Mass Action Configuration detail page, click the **Quick Edit** button then set the value for `Batch Size` field to be between 1 and 200 then click **Save**.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/faq-quick-edit.png)
+![screen shot](images/faq-quick-edit.png)
 
 
 ## What are Mass Action Logs? How do I know if an error occurs?
@@ -110,7 +110,7 @@ Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx
 
 ## Timeout Error: Could not establish Postmate handshake
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/faq-timeout-error-postmate-handshake.png)
+![screen shot](images/faq-timeout-error-postmate-handshake.png)
 
 [This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/68) often is because clickjack protection for Visualforce pages is enabled.
 [Disable clickjack protection](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Pre-Requisites-Instructions#3-disable-clickjack-protection-for-visualforce-pages).
@@ -145,7 +145,7 @@ If you receive the below error message during package installation then please s
 
 Ensure the user represented by the Named Credential used by the Mass Action Configuration has access to the list view or report being used.
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/monitor-jobs-zero-batches.png)
+![screen shot](images/monitor-jobs-zero-batches.png)
 
 
 ## My question isn't answered here, how can I contact you about my question or feature request?

@@ -41,9 +41,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button then **wait 10 minutes** (otherwise may get errors about setup not ready when moving on to next steps)
 * On the detail page, note the **Consumer Key** and **Consumer Secret** values (we will use these in next steps)
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app.png)
+![screen shot](images/create-connected-app.png)
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app2.png)
+![screen shot](images/create-connected-app2.png)
 
 # 2. Create Auth. Provider
 
@@ -63,9 +63,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button
 * On the detail page, copy the `Callback URL` then go back to your connected app and replace `https://localhost.com` with this new Callback URL
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-auth-provider.png)
+![screen shot](images/create-auth-provider.png)
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-connected-app3.png)
+![screen shot](images/create-connected-app3.png)
 
 # 3. Create Named Credential
 
@@ -92,7 +92,7 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `Save` button, a login page will open
 * Follow on-screen instructions to login as the `running user` you want to assign to this `Named Credential` (I suggest an admin user)
 
-![screen shot](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/images/create-named-credential.png)
+![screen shot](images/create-named-credential.png)
 
 # 4. Assign Named Credential to Mass Action Configuration Record
 
