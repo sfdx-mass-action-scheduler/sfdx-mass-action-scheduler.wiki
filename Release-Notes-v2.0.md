@@ -1,4 +1,6 @@
-[Package Release History](https://github.com/douglascayers/sfdx-mass-action-scheduler#packaged-release-history) > [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > Upgrading to Release 2.0
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
+Upgrading to Release 2.0
 
 ---
 
