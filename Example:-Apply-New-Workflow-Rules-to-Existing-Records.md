@@ -1,4 +1,7 @@
-[Home](../wiki) > [Examples](../wiki/Examples) > Apply New Workflow Rules to Existing Records
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+Apply New Workflow Rules to Existing Records
 
 ---
 
