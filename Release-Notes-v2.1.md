@@ -15,7 +15,7 @@
 
 Before upgrading, if you have actively scheduled configurations then you may need to enable the Deployment Setting to [allow deployments of components when corresponding Apex jobs are pending or in progress](http://releasenotes.docs.salesforce.com/en-us/winter15/release-notes/rn_deploy_with_jobs.htm). It's also recommended to upgrade during a time when no configurations are running to reduce risk of job failures during the upgrade.
 
-![image](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/deployment-settings-active-jobs.png)
+![image](images/deployment-settings-active-jobs.png)
 
 
 ## Query Data The Way You Want With New Apex Source Type
@@ -71,4 +71,4 @@ Closes [#66](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/iss
 
 Find and assign field mappings quicker and easier now that the source and target options are sorted alphabetically.
 
-![image](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/field-mappings-sorted-source-options.png)
+![image](images/field-mappings-sorted-source-options.png)

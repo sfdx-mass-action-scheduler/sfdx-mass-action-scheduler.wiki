@@ -18,22 +18,22 @@ Instructions
 
 First, create a list view or report that identifies the source records you want to process. In this simple example I have some accounts without a `Type` assigned, and per new business requirements whenever an account is created without a `Type` then it should default to `Prospect`.
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-list-view.png)
+![screen shot](images/example-workflow-list-view.png)
 
 Second, ensure the source records will meet the **rule criteria** of your desired Workflow Rules and that those Workflow Rules are **active**. In this simple example, our new Workflow Rule normally runs when records are created. However, we can force the Workflow Rule to re-evaluate existing records (the Evaluation Criteria is ignored, only the Rule Criteria matters).
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-rule.png)
+![screen shot](images/example-workflow-rule.png)
 
 Third, create a Mass Action Configuration record that ties the source and target action together with (optionally) schedule for how often to run this configuration.
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-source.png)
+![screen shot](images/example-workflow-source.png)
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-action.png)
+![screen shot](images/example-workflow-action.png)
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-mapping.png)
+![screen shot](images/example-workflow-mapping.png)
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-schedule.png)
+![screen shot](images/example-workflow-schedule.png)
 
 After the action runs (e.g. manually by clicking the **Run** button or via the specified schedule) then confirm your records were updated accordingly.
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-workflow-list-view2.png)
+![screen shot](images/example-workflow-list-view2.png)

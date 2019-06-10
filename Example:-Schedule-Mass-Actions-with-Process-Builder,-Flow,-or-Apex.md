@@ -19,7 +19,7 @@ First, create a Mass Action Configuration record.
 
 Second, create a process and define one of it's `Immediate Actions` or `Scheduled Actions` an **Apex Action Type** that calls the apex class labeled `Run Mass Action`. It accepts one input variable, the Mass Action Configuration record's Salesforce ID.
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-automate-process-action.png)
+![screen shot](images/example-automate-process-action.png)
 
 Now anytime your process runs and meets your criteria then it will also run your Mass Action Configuration in the background.
 
@@ -31,11 +31,11 @@ First, create a Mass Action Configuration record.
 
 Second, create a flow and drag the **Apex** element named `dca_mass_action__MA_RunConfigInvocable` to the canvas. It accepts one input variable, the Mass Action Configuration record's ID. It returns one output variable, the backaground apex job ID. 
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-automate-flow.png)
+![screen shot](images/example-automate-flow.png)
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-automate-flow2.png)
+![screen shot](images/example-automate-flow2.png)
 
-![screen shot](https://raw.githubusercontent.com/douglascayers-org/sfdx-mass-action-scheduler/master/images/example-automate-flow3.png)
+![screen shot](images/example-automate-flow3.png)
 
 Now anytime your flow runs and meets your criteria then it will also run your Mass Action Configuration in the background.
 
