@@ -1,4 +1,7 @@
-[Home](../wiki) > [Examples](../wiki/Examples) > Add Contacts to Campaign via Report and Process Builder
+[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+Add Contacts to Campaign via Report and Process Builder
 
 ---
 
