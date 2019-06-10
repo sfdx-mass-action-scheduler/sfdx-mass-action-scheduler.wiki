@@ -1,5 +1,5 @@
 [Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-> [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
+[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
 Upgrading to Release 2.2
 
 ---
