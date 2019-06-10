@@ -70,7 +70,7 @@ The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Wo
 
 If the now inactive admin user was the last person to activate a configuration then the scheduled apex job may fail the next time it runs according to this [help article](https://help.salesforce.com/articleView?id=000170879&type=1) and [idea](https://success.salesforce.com/ideaView?id=08730000000KHiX).
 
-To resolve this then as an active admin user deactivate then re-activate the other user's Mass Action Configurations (see next question). This will unschedule and reschedule the background jobs. If the `Schedule Frequency` of the configurations is set to **Manual** then I do not anticipate any problems because manual mode has no scheduled jobs related to it.
+To resolve this then as an active admin user deactivate then re-activate the other user's Mass Action Configurations (see next question). This will unschedule and reschedule the background jobs. If the `Schedule Frequency` of the configurations is set to **On Demand** then I do not anticipate any problems because manual mode has no scheduled jobs related to it.
 
 If the now inactive admin user's username and password are associated with a `Named Credential` referenced by a Mass Action Configuration then you will need to either:
 1. Update your Mass Action Configuration record to use a different Named Credential, or
