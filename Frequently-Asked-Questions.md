@@ -3,7 +3,7 @@ Frequently Asked Questions
 
 ---
 
-‼️ If troubleshooting an issue, make sure you've [upgraded to the latest version](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) to ensure you have the latest bug fixes. 
+:bangbang: If troubleshooting an issue, make sure you've [upgraded to the latest version](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) to ensure you have the latest bug fixes. 
 
 * [What magic enables such awesomeness?!](#what-magic-enables-such-awesomeness) 
 * [Why do I see a warning about installing a "Non-Salesforce Application"?](#why-do-i-see-a-warning-about-installing-a-non-salesforce-application)
