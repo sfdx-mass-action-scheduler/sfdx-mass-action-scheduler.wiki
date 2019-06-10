@@ -41,7 +41,7 @@ All this is made possible by the [Salesforce Actions API](https://developer.sale
 
 Salesforce displays this warning any time you try to install a managed package that is not registered through the [AppExchange Partner Program](https://trailhead.salesforce.com/content/learn/modules/isvforce_basics?trail_id=isv_developer_beginner). I have not registered with the AppExchange, though completing the [Security Review](https://trailhead.salesforce.com/en/content/learn/modules/sf_partner_community?trail_id=isv_developer_beginner) is on my todo list.
 
-Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers/sfdx-mass-action-scheduler#installing-the-source-code-developers) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
+Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers-org/sfdx-mass-action-scheduler#-install-source-code) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
 
 ![screen shot](images/non-salesforce-appexchange-alert.png)
 
