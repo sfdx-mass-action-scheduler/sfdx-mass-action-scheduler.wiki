@@ -3,6 +3,19 @@ Frequently Asked Questions
 
 ---
 
+* [What magic enables such awesomeness?!](#what-magic-enables-such-awesomeness) 
+* [Why do I see a warning about installing a "Non-Salesforce Application"?](#why-do-i-see-a-warning-about-installing-a-non-salesforce-application)
+*
+*
+*
+*
+*
+*
+*
+
+
+---
+
 ## What magic enables such awesomeness?!
 
 All this is made possible by the [Salesforce Actions API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_actions_invocable_custom.htm).
@@ -21,14 +34,18 @@ Mass Action Scheduler is a free and open source application. You may [download, 
 ![screen shot](images/non-salesforce-appexchange-alert.png)
 
 
-## Why is a Named Credential required?
+## When would I use a Named Credential?
 
 Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0), Named Credentials are optional.
 
-Just as when you use Data Loader to export or import records to Salesforce you are prompted to login.
-The user you log in with is the "context user" for those operations, granting access to records and defining the "Last Modified By".
-Similarly, the Mass Action Scheduler app will log in as a user to run Process Builder, Flow, Quick Actions, etc. operations too.
-But because these happen in the background and we do not want to insecurely store usernames and passwords then we instead securely store them as Named Credentials.
+[Named Credentials](https://help.salesforce.com/articleView?id=named_credentials_about.htm&type=5) allow you to specify the context user when actions occur via the Salesforce API.
+
+For example, when you use [Data Loader](https://help.salesforce.com/articleView?id=data_loader.htm&type=5) to export or import records to Salesforce you are prompted to log in.
+The user you log in with is the "context user" for those operations which determines what operations are possible as that user and defines the "Last Modified By" for any record updates.
+Similarly, the Mass Action Scheduler app will log in to the Salesforce API as a user to run Process Builder, Flow, Quick Actions, etc. operations too.
+
+By default, actions configured with Mass Action Scheduler are performed as the user who last activated them or ran them on demand.
+To specify a different context user, such as an integration user or automation user, create a Named Credential and update your Mass Action Configuration record to use it.
 
 
 ## What user do the actions run as?
