@@ -142,9 +142,13 @@ Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx
 
 ![screen shot](images/faq-timeout-error-iframe.png)
 
-[This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/93) may be due to various reasons.
+[This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/93) may be due to various reasons, be sure to have done the following:
 
-* 
+* [Allow IFraming of Visualforce Pages with Clickjack Protection](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites#3-allow-iframing-of-visualforce-pages-with-clickjack-protection)
+* Add the same Visualforce domains for clickjack protection to the **Security | CORS** menu in Setup according to [Use CORS to Access Salesforce Resources from Web Browsers](https://help.salesforce.com/articleView?id=extend_code_cors.htm&type=5).
+* Ensure the users encountering the issue have been assigned access to the Visualforce pages shipped with Mass Action Scheduler.
+    - `LC_APIPage`
+    - `LC_VisualforceDomainPage`
 
 
 ## Error: System.CalloutException: Callout loop not allowed
