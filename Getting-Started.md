@@ -3,6 +3,8 @@ Getting Started
 
 ---
 
+![Getting Started Banner](images/mas-getting-started-banner.png)
+
 1. Complete the [prerequisites](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites).
 2. Install the [managed package](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Package) (recommended) or deploy the [source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code).
 3. Assign the `Mass Action Admin` permission set to users who will be creating configurations (usually admins or power users).
