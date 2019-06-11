@@ -1,5 +1,7 @@
 ## Table of Contents
 
+### [Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki)
+
 ### [About the Project](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/About-the-Project)
   * [IdeaExchange](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/IdeaExchange)
   * [Features](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Features)
