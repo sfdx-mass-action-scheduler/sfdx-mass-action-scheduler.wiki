@@ -23,5 +23,3 @@ I'm sure you will think of all kinds of ideas how you can use this app. Here are
 ### 😎 Next Steps
 
 Explore the many [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
-
-No more waiting for records to be updated or creating clever workarounds to cause records to be updated to cause these actions to fire.
