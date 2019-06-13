@@ -34,7 +34,7 @@ When My Domain isn’t deployed in your org, user interface controls related to 
 * [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/identity_login/units/identity_login_my_domain)
 
 [![Enable My Domain](images/setup-enable-my-domain.png)](https://trailhead.salesforce.com/en/content/learn/modules/identity_login/identity_login_my_domain)
-> Here you see that our subdomain name is `jedeye-tech` (1). Salesforce supplies the rest of the domain name (2). In the screenshot we're using a Developer Edition org, so the domain name is `-dev-ed.my.salesforce.com`. Your production org will have the `my.salesforce.com` suffix.
+> In this example the subdomain name chosen is `jedeye-tech` (1). Salesforce supplies the rest of the domain name (2). In this example we're using a Developer Edition org, so the domain name is `-dev-ed.my.salesforce.com`. Your production org will have the `my.salesforce.com` suffix.
 
 ## 3. Allow IFraming of Visualforce Pages with Clickjack Protection
 
