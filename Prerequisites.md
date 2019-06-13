@@ -20,6 +20,7 @@ The configuration wizard of Mass Action Scheduler is designed to be used in Ligh
 
 * [Read the documentation](https://help.salesforce.com/articleView?id=lex_do_it_intro.htm&type=5)
 * [Learn how with Trailhead](https://trailhead.salesforce.com/en/modules/lex_migration_introduction/units/lex_migration_introduction_administration)
+* [Plan your journey to Lightning Experience](http://lightningtransitionlearningmap.com/)
 
 [![Journey to Lightning Experience](images/journey-to-lightning-experience.png)](http://lightningtransitionlearningmap.com/)
 
