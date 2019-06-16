@@ -4,7 +4,9 @@ Examples
 
 ---
 
-Here are some examples of how to use Mass Action Scheduler. You may come across some outdated screen shots, but the concepts remain the same.
+Be inspired with how to use Mass Action Scheduler with these examples.
+
+The Mass Action Scheduler community would love to know how you're using it too. Please [submit your example](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/new?&labels=documentation+%F0%9F%93%93&template=DOCUMENTATION_REQUEST.md&title=Example for Wiki) today. Thank you! 🙏
 
 | Scenario | Source | Target |
 |----------|--------|--------|
