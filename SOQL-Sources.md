@@ -12,7 +12,7 @@ SOQL queries are an advanced technique to search for specific records. Simple qu
 
 ### Best Practices
 
-* Ensure the objects, fields, and records you query are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be returned by the query and thus not processed.
+* Ensure the objects, fields, and records you query are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be processed.
 * Include an `ORDER BY` clause that uniquely orders each record.
 
 ### Resources
