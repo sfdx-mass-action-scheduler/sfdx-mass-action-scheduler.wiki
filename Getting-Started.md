@@ -22,7 +22,9 @@ Getting Started
 
 8. Click the **Mass Action Configurations** tab then click **New**.
 
-9. Fill out the form, clicking **Next** to advance through the wizard.
+9. Fill out the form, clicking **Next** to advance through the wizard. You can toggle coaching information by clicking the arrow button left of Details step in the path component.
+
+![Coaching details](images/coaching-details.png)
 
 10. Once saved, click the **Run** button to manually run your configuration.
 
