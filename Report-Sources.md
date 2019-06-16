@@ -15,6 +15,7 @@ Reports are powerful and support complex filter criteria like [Cross Filters](ht
 
 ### Best Practices
 
+* Ensure the objects, fields, and records you include are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be processed.
 * Ensure your report is [saved in a custom folder and shared](https://help.salesforce.com/articleView?id=analytics_sharing.htm&type=5) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
 * Name your reports something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete the reports without considering the impact.
 * Include a field that serves as a unique identifier for each row in the report, such as the record's `Id` field.
