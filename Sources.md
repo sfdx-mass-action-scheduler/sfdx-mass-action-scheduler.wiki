@@ -18,9 +18,9 @@ Sources
 
 ## What if my action doesn't require a data source?
 
-Sometimes you just want to call a flow or execute apex on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a [SOQL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources) source with a query that always returns exactly one record and so your action will be executed exactly once on your desired [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling).
+Sometimes you just want to call a flow or execute apex on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a data source that always returns exactly one record and so your action will be executed exactly once on your desired [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling).
 
-For example, `SELECT Id FROM Organization LIMIT 1`. The [Organization](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_organization.htm) object will have one row in it representing your Salesforce org.
+For example, use a [SOQL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources) source with the query `SELECT Id FROM Organization LIMIT 1`. The [Organization](https://developer.salesforce.com/docs/atlas.en-us.object_reference.meta/object_reference/sforce_api_objects_organization.htm) object will have one row in it representing your Salesforce org.
 
 <!-- REFERENCE LINKS -->
 
