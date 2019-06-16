@@ -4,11 +4,11 @@ Release Notes
 
 ---
 
-> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading. First, to be familiar with the changes, and second, because occasionally there are manual steps required to use the new features.
+> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to. First, to be familiar with the changes, and second, because occasionally there are manual steps required to use the new features.
 
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
-| [Roadmap][release-notes-roadmap] | TBD | TBD | [develop branch][source-code-roadmap] | TBD |
+| [Backlog][release-notes-roadmap] | TBD | TBD | [Branch develop][source-code-roadmap] | TBD |
 | [Release 2.2][release-notes-2.2] | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2]<br>`04tf4000004MdAC` | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
 | [Release 2.1][release-notes-2.1] | Feb 03, 2019 | [Production][prod-pkg-2.1], [Sandbox][test-pkg-2.1]<br>`04tf4000004IvKs` | [Tag 2.1][source-code-2.1] | [Report][closed-issues-2.1] |
 | [Release 2.0][release-notes-2.0] | Jan 02, 2019 | [Production][prod-pkg-2.0], [Sandbox][test-pkg-2.0]<br>`04tf4000003vWNm` | [Tag 2.0][source-code-2.0] | [Report][closed-issues-2.0] |
