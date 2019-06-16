@@ -19,6 +19,7 @@ Getting Started
 6. Create an [action](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that you want to invoke on the source records.
 
 7. Use App Launcher to switch to the **Mass Action Scheduler** app.
+![App Launcher[images/app-launcher-mass-action-scheduler.png)
 
 8. Click the **Mass Action Configurations** tab then click **New**.
 
