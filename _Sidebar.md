@@ -1,3 +1,5 @@
+![logo](images/mas-logo-minimal.png)
+
 ## Table of Contents
 
 ### [Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki)
