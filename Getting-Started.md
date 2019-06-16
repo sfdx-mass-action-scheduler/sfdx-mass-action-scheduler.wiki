@@ -30,4 +30,4 @@ Getting Started
 10. 🤖 Once saved, click the **Run** button to manually run your configuration.
 ![Run button](images/run-button-on-action-bar-mass-action-configuration.png)
 
-👉 Next, check out the [example walkthroughs](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples) to learn how to use the app and get inspired.
+11. 👉 Next, check out the [example walkthroughs](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples) to learn how to use the app and get inspired.
