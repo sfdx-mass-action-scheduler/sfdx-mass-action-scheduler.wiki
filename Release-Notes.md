@@ -4,10 +4,6 @@ Release Notes
 
 ---
 
-When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to.
-
-Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
-
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
 | [Roadmap][release-notes-roadmap] | TBD | TBD | [develop branch][source-code-roadmap] | TBD |
@@ -16,6 +12,17 @@ Each version introduces new features and highlights any manual steps you may nee
 | [Release 2.0][release-notes-2.0] | Jan 02, 2019 | [Production][prod-pkg-2.0], [Sandbox][test-pkg-2.0]<br>`04tf4000003vWNm` | [Tag 2.0][source-code-2.0] | [Report][closed-issues-2.0] |
 | [Release 1.6][release-notes-1.6] | May 29, 2018 | [Production][prod-pkg-1.6], [Sandbox][test-pkg-1.6]<br>`04tf40000035eDz` | [Tag 1.6][source-code-1.6] | [Report][closed-issues-1.6] |
 
+## Notes
+
+> Due to Lightning Experience web page caching, please log out and log back in after installing the package for UI changes to appear.
+
+> On the package install page you may see a [warning about installing a "Non-Salesforce Application"](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#why-do-i-see-a-warning-about-installing-a-non-salesforce-application). That is because I'm not a registered partner on the AppExchange. I'm simply offering a managed package as a convenient way for you to install my app in your org. You also have the option to deploy the [unpackaged source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code), but then you're responsible for ensuring the unit tests pass in your org.
+
+> When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to.
+
+> Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
+
+<!-- REFERENCE LINKS -->
 
 [prod-pkg-2.2]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
 [test-pkg-2.2]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
