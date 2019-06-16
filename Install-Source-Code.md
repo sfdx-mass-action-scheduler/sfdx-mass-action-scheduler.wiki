@@ -16,7 +16,7 @@ For developers wanting to 🔍 explore or 💻 make changes to the code, keep re
 
 This repository is organized using [Salesforce DX](https://trailhead.salesforce.com/en/trails/sfdx_get_started).
 You may install the source code from GitHub and make any desired adjustments.
-You are responsible for ensuring unit tests meet your org's validation rules and other requirements.
+You are responsible for ensuring unit tests meet your org's validation rules and other requirements. Please review this project's [license](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/LICENSE) regarding source code changes and derivative works.
 
 1. First, clone the repository (or your fork).
 
