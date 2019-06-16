@@ -5,7 +5,7 @@ Sources
 
 🔍 Identify the records you want to process.
 
-![Choose source](images/wizard-choose-source.png)
+![Choose source](images/sources-choose-source.png)
 
 
 | Data Sources      | When to Use |
