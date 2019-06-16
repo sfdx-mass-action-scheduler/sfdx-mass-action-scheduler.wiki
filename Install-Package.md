@@ -10,11 +10,8 @@ Before installing the app, please follow [these setup instructions](https://gith
 
 ### 📦 Install Package
 
-* Install Managed Package
-    * Browser Links ([Production](https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC)) ([Sandbox](https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC))
-    * Salesforce CLI (`sfdx force:package:install --package 04tf4000004MdAC --wait 10`)
+* See the [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) for links to each package version and important documentation when upgrading.
 * Assign the **Mass Action Admin** permission set to users who will configure mass actions.
-* [Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) « includes important upgrade instructions, too
 
 #### Notes
 
