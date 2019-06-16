@@ -1,4 +1,4 @@
-![logo](images/mas-logo-minimal.png)
+![logo](images/mas-logo.png)
 
 ## Table of Contents
 
