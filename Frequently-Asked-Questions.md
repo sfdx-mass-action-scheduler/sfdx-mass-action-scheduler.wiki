@@ -57,13 +57,13 @@ The user you log in with is the "context user" for those operations which determ
 Similarly, the Mass Action Scheduler app will log in to the Salesforce API as a user to run Process Builder, Flow, Quick Actions, etc. operations too.
 
 By default, actions configured with Mass Action Scheduler are performed as the user who last activated them or ran them on demand.
-To specify a different context user, such as an integration user or automation user, create a Named Credential and update your Mass Action Configuration record to use it.
+To [specify a different context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials), such as an integration user or automation user, create a Named Credential and update your Mass Action Configuration record to use it.
 
 
 ## What user do the actions run as?
 
 The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Workflow Rules, and Apex run as is determined by the user who last activates the configuration, or who runs it manually, or by the
-**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly create and use Named Credentials that use non-admin credentials.
+**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly [create and use Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) that use non-admin credentials.
 
 
 ## What to do when an admin user becomes inactive?
