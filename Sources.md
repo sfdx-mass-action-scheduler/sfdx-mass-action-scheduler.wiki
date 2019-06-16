@@ -7,6 +7,8 @@ Sources
 
 ![Choose source](images/sources-choose-source.png)
 
+## Choose a Data Source
+
 | Source Type | When to Use |
 |-------------|-------------|
 | [**List Views**][source-list-views] | Simple filters. Up to 50 million records. |
