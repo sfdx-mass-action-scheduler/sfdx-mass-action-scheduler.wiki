@@ -12,8 +12,7 @@ Apex classes that implement `Iterable<Map<String, Object>>` are an advanced tech
 
 ### Best Practices
 
-* Ensure the objects, fields, and records you query are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be processed.
-* Include an `ORDER BY` clause that uniquely orders each record.
+* Use an appropriate [sharing](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_keywords_sharing.htm) keyword (`with sharing` recommended) to ensure your code operates on the appropriate records available to the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration.
 
 ### Resources
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
