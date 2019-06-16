@@ -5,14 +5,14 @@ Sources
 
 🔍 When editing a Mass Action Configuration record, the **Choose Source** step lets you identify the records you want to process.
 
+![Choose source](images/sources-choose-source.png)
+
 | Source Type | When to Use |
 |-------------|-------------|
 | [**List Views**][source-list-views] | Simple filters. Up to 50 million records. |
 | [**Reports**][source-reports]       | Complex filters. Up to 10 thousand records. |
 | [**SOQL**][source-soql]             | You know exactly what you want to query and don't want to create a list view or report. Up to 50 million records. |
 | [**Apex**][source-apex]             | Bring your own class that implements `Iterable<Map<String, Object>>` if your data is derived from multiple queries or you need to make http callouts to external web services or other custom logic. Up to 50 million records. |
-
-![Choose source](images/sources-choose-source.png)
 
 <!-- REFERENCE LINKS -->
 
