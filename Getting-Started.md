@@ -31,3 +31,5 @@ Getting Started
 ![Run button](images/run-button-on-action-bar-mass-action-configuration.png)
 
 11. 👉 Next, check out the [example walkthroughs](https://github.com/DouglasCAyers/sfdx-mass-action-scheduler/wiki/Examples) to learn how to use the app and get inspired.
+
+12. ❓ If you get stuck or run into an issue, leverage our [support](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Support) resources.
