@@ -4,6 +4,8 @@ Release Notes
 
 ---
 
+> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading. First, to be familiar with the changes, and second, because occasionally there are manual steps required to use the new features.
+
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
 | [Roadmap][release-notes-roadmap] | TBD | TBD | [develop branch][source-code-roadmap] | TBD |
@@ -17,10 +19,6 @@ Release Notes
 > Due to Lightning Experience web page caching, please log out and log back in after installing the package for UI changes to appear.
 
 > On the package install page you may see a [warning about installing a "Non-Salesforce Application"](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#why-do-i-see-a-warning-about-installing-a-non-salesforce-application). That is because I'm not a registered partner on the AppExchange. I'm simply offering a managed package as a convenient way for you to install my app in your org. You also have the option to deploy the [unpackaged source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code), but then you're responsible for ensuring the unit tests pass in your org.
-
-> When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to.
-
-> Each version introduces new features and highlights any manual steps you may need to take to use them. For example, when new Source Types or Actions become available, you need to update those picklist fields manually because Salesforce managed packages aren't allowed to in case it would overwrite your own customizations.
 
 <!-- REFERENCE LINKS -->
 
