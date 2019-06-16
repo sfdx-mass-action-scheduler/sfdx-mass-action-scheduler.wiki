@@ -8,7 +8,7 @@ Install Source Code
 
 Before installing the app, please follow [these setup instructions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites) first.
 
-### Install Source Code
+### 🔧 Install Source Code
 
 ⚠️ For general use of Mass Action Scheduler you don't need to deploy the source code. I recommend that you [install the managed package](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Package) instead as it's easy, simple, and you don't have to worry about Apex test coverage on deployment.
 
