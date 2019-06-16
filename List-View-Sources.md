@@ -6,6 +6,10 @@ List Views
 
 List Views are easy to create and support simple filter criteria.
 
+### Data Limits
+
+* Up to 50 million records.
+
 ### Best Practices
 
 * Ensure your list view is [shared](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_lex_share_lists.htm) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
