@@ -4,6 +4,8 @@ Upgrading to Release 2.2
 
 ---
 
+> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to.
+
 # Topics
 
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
