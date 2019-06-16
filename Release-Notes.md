@@ -10,16 +10,16 @@ Each version introduces new features and highlights any manual steps you may nee
 
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
-| [Roadmap][release-notes-roadmap] | TBD | TBD | [develop branch][source-code-roadmap] | TBD | 
-| [Release 2.2][release-notes-2.2] | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2] | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
-| [Release 2.1][release-notes-2.1] | Feb 03, 2019 | [Production][prod-pkg-2.1], [Sandbox][test-pkg-2.1] | [Tag 2.1][source-code-2.1] | [Report][closed-issues-2.1] |
-| [Release 2.0][release-notes-2.0] | Jan 02, 2019 | [Production][prod-pkg-2.0], [Sandbox][test-pkg-2.0] | [Tag 2.0][source-code-2.0] | [Report][closed-issues-2.0] |
-| [Release 1.6][release-notes-1.6] | May 29, 2018 | [Production][prod-pkg-1.6], [Sandbox][test-pkg-1.6] | [Tag 1.6][source-code-1.6] | [Report][closed-issues-1.6] |
+| [Roadmap][release-notes-roadmap] | TBD | TBD | [develop branch][source-code-roadmap] | TBD |
+| [Release 2.2][release-notes-2.2] | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2]<br>`04tf4000004MdAC` | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
+| [Release 2.1][release-notes-2.1] | Feb 03, 2019 | [Production][prod-pkg-2.1], [Sandbox][test-pkg-2.1]<br>`04tf4000004IvKs` | [Tag 2.1][source-code-2.1] | [Report][closed-issues-2.1] |
+| [Release 2.0][release-notes-2.0] | Jan 02, 2019 | [Production][prod-pkg-2.0], [Sandbox][test-pkg-2.0]<br>`04tf4000003vWNm` | [Tag 2.0][source-code-2.0] | [Report][closed-issues-2.0] |
+| [Release 1.6][release-notes-1.6] | May 29, 2018 | [Production][prod-pkg-1.6], [Sandbox][test-pkg-1.6]<br>`04tf40000035eDz` | [Tag 1.6][source-code-1.6] | [Report][closed-issues-1.6] |
 
 
 [prod-pkg-2.2]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
 [test-pkg-2.2]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
- 
+
 [prod-pkg-2.1]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvKs
 [test-pkg-2.1]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004IvKs
 
@@ -27,7 +27,7 @@ Each version introduces new features and highlights any manual steps you may nee
 [test-pkg-2.0]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000003vWNm
 
 [prod-pkg-1.6]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz
-[test-pkg-1.6]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz   
+[test-pkg-1.6]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz
 
 [release-notes-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues
 [release-notes-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2
@@ -36,7 +36,7 @@ Each version introduces new features and highlights any manual steps you may nee
 [release-notes-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6
 
 [source-code-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/tree/develop
-[source-code-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2 
+[source-code-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2
 [source-code-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1
 [source-code-2.0]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0
 [source-code-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6
