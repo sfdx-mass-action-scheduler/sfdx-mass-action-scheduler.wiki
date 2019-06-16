@@ -2,5 +2,4 @@
 [[Getting Started|Getting-Started]] *|*
 [[Support|Support]] *|*
 [[Sponsoring|Sponsoring]] *|* Copyright &copy; 2017-2019 Douglas C. Ayers.
-
 [Terms of use](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/blob/master/LICENSE).
