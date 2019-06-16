@@ -16,5 +16,6 @@ SOQL queries are an advanced technique to search for specific records. Simple qu
 * Include an `ORDER BY` clause that uniquely orders each record.
 
 ### Resources
+* [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Write SOQL Queries](https://trailhead.salesforce.com/en/content/learn/modules/apex_database/apex_database_soql) (Trailhead)
 * [Salesforce Object Query Language](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql.htm) (documentation)
