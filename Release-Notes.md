@@ -4,7 +4,7 @@ Release Notes
 
 ---
 
-> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading. First, to be familiar with the changes, and second, because occasionally there are manual steps required to use the new features.
+> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to. First, to be familiar with the changes, and second, because occasionally there are manual steps required to use the new features.
 
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
