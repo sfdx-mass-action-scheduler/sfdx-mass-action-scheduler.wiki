@@ -4,6 +4,8 @@ Upgrading to Release 1.6
 
 ---
 
+> ⚠️ When upgrading, please review all release notes between the version you're upgrading from through to the version you're upgrading to.
+
 # Topics
 
 * [Lightning Experience Web Page Cache](#lightning-experience-web-page-cache)
