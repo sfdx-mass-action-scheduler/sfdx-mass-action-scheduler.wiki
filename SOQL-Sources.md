@@ -8,7 +8,7 @@ SOQL queries are an advanced technique to search for specific records.
 Queries can be helpful when you don't want to deal with the overhead of creating a list view or a report,
 or the data you want to get isn't supported by list views or reports.
 
-![Choose SOQL](images/sources-choose-soql.png)
+![Choose SOQL Source](images/sources-choose-soql.png)
 
 ### Data Limits
 

@@ -5,3 +5,6 @@ Anonymous Apex
 ---
 
 Coming soon!
+
+![Choose Anonymous Apex Action](images/actions-choose-anon-apex.png)
+

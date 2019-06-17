@@ -6,7 +6,7 @@ Reports
 
 Reports are powerful and support complex filter criteria like [Cross Filters](https://help.salesforce.com/articleView?id=reports_cross_filters_create.htm).
 
-![Choose report](images/sources-choose-report.png)
+![Choose Report Source](images/sources-choose-report.png)
 
 ### Data Limits
 

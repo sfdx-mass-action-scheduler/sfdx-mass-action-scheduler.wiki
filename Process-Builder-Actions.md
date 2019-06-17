@@ -5,3 +5,6 @@ Process Builder
 ---
 
 Coming soon!
+
+![Choose Action Flow](images/actions-choose-flow-or-process.png)
+

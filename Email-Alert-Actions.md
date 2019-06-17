@@ -5,3 +5,6 @@ Email Alerts
 ---
 
 Coming soon!
+
+![Choose Email Alert Action](images/actions-choose-email-alert.png)
+

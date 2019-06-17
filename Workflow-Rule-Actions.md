@@ -5,3 +5,6 @@ Workflow Rules
 ---
 
 Coming soon!
+
+![Choose Workflow Rules Action](images/actions-choose-workflow-rules.png)
+
