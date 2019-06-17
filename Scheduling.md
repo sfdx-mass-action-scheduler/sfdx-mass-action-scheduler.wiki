@@ -5,6 +5,8 @@ Scheduling
 
 Flexible options for scheduling when a configuration runs.
 
+![Scheduling](images/schedule-choose-manual.png)
+
 | Scheduling Options        | When to Use |
 |---------------------------|-------------|
 | **On Demand**             | Run manually from UI via button |
