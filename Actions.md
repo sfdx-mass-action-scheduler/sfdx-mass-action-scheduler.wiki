@@ -7,14 +7,15 @@ Actions
 
 ## Choose an Action
 
-| Actions               | Supported Types |
-|-----------------------|-----------------|
-| **Process Builder**   | Processes that start when invoked by another process |
-| **Flows**             | Auto-launched flows (no screens). Any that can be called from Process Builder |
-| **Quick Actions**     | Create a Record, Update a Record, and Log a Call types |
-| **Email Alerts**      | All |
-| **Workflow Rules**    | Active rules |
-| **Apex**              | Classes annotated with @InvocableMethod and Anonymous blocks |
+| Actions | Supported Types |
+|---------|-----------------|
+| [**Process Builder**][action-process-builder] | Processes that start when invoked by another process |
+| [**Flows**][action-flows]                     | Auto-launched flows (no screens). Any that can be called from Process Builder |
+| [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types |
+| [**Email Alerts**][action-email-alerts]       | All |
+| [**Workflow Rules**][action-workflow-rules]   | Active rules |
+| [**Invocable Apex**][action-invocable-apex]   | Classes annotated with @InvocableMethod |
+| [**Anonymous Apex**][action-anonymous-apex]   | Execute anonymous Apex
 
 <!-- REFERENCE LINKS -->
 
