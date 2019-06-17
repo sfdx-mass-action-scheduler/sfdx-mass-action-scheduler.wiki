@@ -12,12 +12,12 @@ Actions
 | Actions | Supported Types |
 |---------|-----------------|
 | [**Process Builder**][action-process-builder] | Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm), not when a record is created or updated. |
-| [**Flows**][action-flows]                     | Auto-launched flows (no screens). Any that can be called from Process Builder |
-| [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types |
+| [**Flows**][action-flows]                     | Autolaunched flows. Flows that [don't require user interaction](https://help.salesforce.com/articleView?id=vpm_admin_flow_type.htm) like screens. |
+| [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types. |
 | [**Email Alerts**][action-email-alerts]       | All |
-| [**Workflow Rules**][action-workflow-rules]   | Active rules |
-| [**Invocable Apex**][action-invocable-apex]   | Classes annotated with @InvocableMethod |
-| [**Anonymous Apex**][action-anonymous-apex]   | Execute anonymous Apex
+| [**Workflow Rules**][action-workflow-rules]   | Active rules. |
+| [**Invocable Apex**][action-invocable-apex]   | Classes annotated with [@InvocableMethod](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_InvocableMethod.htm). |
+| [**Anonymous Apex**][action-anonymous-apex]   | Execute [anonymous Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_anonymous_block.htm).
 
 <!-- REFERENCE LINKS -->
 
