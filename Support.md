@@ -3,6 +3,8 @@ Support
 
 ---
 
+<img src="images/blue-question-mark.png" align="right"/>
+
 Resources for finding support for Mass Action Scheduler:
 
 * Read the [wiki](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) for documentation on Mass Action Scheduler.
