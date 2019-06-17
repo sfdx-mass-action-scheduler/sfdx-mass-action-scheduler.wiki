@@ -6,7 +6,7 @@ Quick Actions
 
 Quick Actions are a simple way to create or update records without using Data Loader.
 
-![Choose list view](images/sources-choose-list-view.png)
+![Choose list view](images/actions-choose-quick-action.png)
 
 ### Supported Types
 
