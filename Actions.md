@@ -5,6 +5,8 @@ Actions
 
 ⚙️ When editing a Mass Action Configuration record, the **Choose Action** step lets you identify the action you want to execute.
 
+![Choose action](images/actions-choose-action.png)
+
 ## Choose an Action
 
 | Actions | Supported Types |
