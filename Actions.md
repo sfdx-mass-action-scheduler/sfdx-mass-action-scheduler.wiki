@@ -3,7 +3,9 @@ Actions
 
 ---
 
-Almost any process automation you configure can be scheduled.
+⚙️ When editing a Mass Action Configuration record, the **Choose Action** step lets you identify the action you want to execute.
+
+## Choose an Action
 
 | Actions               | Supported Types |
 |-----------------------|-----------------|
@@ -13,3 +15,13 @@ Almost any process automation you configure can be scheduled.
 | **Email Alerts**      | All |
 | **Workflow Rules**    | Active rules |
 | **Apex**              | Classes annotated with @InvocableMethod and Anonymous blocks |
+
+<!-- REFERENCE LINKS -->
+
+[action-process-builder]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Process-Builder-Actions
+[action-flows]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Flow-Actions
+[action-quick-actions]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Quick-Action-Actions
+[action-email-alerts]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Email-Alert-Actions
+[action-workflow-rules]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Workflow-Rule-Actions
+[action-invocable-apex]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Invocable-Apex-Actions
+[action-anonymous-apex]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Anonymous-Apex-Actions
