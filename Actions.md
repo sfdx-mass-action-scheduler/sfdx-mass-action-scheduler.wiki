@@ -11,7 +11,7 @@ Actions
 
 | Actions | Supported Types |
 |---------|-----------------|
-| [**Process Builder**][action-process-builder] | Processes that start when invoked by another process |
+| [**Process Builder**][action-process-builder] | Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm), not when a record is created or updated. |
 | [**Flows**][action-flows]                     | Auto-launched flows (no screens). Any that can be called from Process Builder |
 | [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types |
 | [**Email Alerts**][action-email-alerts]       | All |
