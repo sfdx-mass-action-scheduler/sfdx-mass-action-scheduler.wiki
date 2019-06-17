@@ -4,3 +4,5 @@ Field Mappings
 ---
 
 Coming soon!
+
+![Field Mappings](images/field-mappings-choose-fields.png)
