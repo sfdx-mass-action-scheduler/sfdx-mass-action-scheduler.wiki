@@ -6,6 +6,8 @@ List Views
 
 List Views are easy to create and support simple filter criteria.
 
+![Choose list view](images/sources-choose-list-view.png)
+
 ### Data Limits
 
 * Up to 50 million records.

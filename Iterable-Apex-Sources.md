@@ -4,7 +4,10 @@ Iterable Apex
 
 ---
 
-Apex classes that implement `Iterable<Map<String, Object>>` are an advanced technique that give you full control over what the source data is. For example, if you need to make multiple SOQL queries, apply complex data filtering, or retrieve data from an external web service with http callouts.
+Apex classes that implement `Iterable<Map<String, Object>>` are an advanced technique that give you full control over what the source data is.
+For example, if you need to make multiple SOQL queries, apply complex data filtering, or retrieve data from an external web service with http callouts.
+
+![Choose iterable apex](images/sources-choose-iterable-apex.png)
 
 ### Data Limits
 
