@@ -18,7 +18,7 @@ Sources
 
 ## What if my action doesn't require a data source?
 
-Sometimes you just want to call a flow or execute apex on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a data source, such as [SOQL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources), that always returns exactly one record, such as the query `SELECT Id FROM Organization LIMIT 1`, and so your action will be executed exactly once on your desired [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling).
+Sometimes you just want to run an action on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a data source, such as [SOQL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources), that always returns exactly one record, such as the query `SELECT Id FROM Organization LIMIT 1`, and so your action will be executed exactly once on your desired [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling).
 
 <!-- REFERENCE LINKS -->
 
