@@ -13,6 +13,8 @@ Use Flow Builder to declaratively automate your business logic.
 ### Supported Types
 * [Autolaunched flows](https://help.salesforce.com/articleView?id=flow_concepts_type.htm&type=5). Doesn’t require user interaction.
 
+    ![screenshot[(images/actions-flow-starts-autolaunched.png)
+
 ### Best Practices
 * Activate your flows. Only active flows will be selectable.
 * Use a naming convention to help you distinguish your autolaunched flows from your invocable processes. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow") and the word "Process" to the names of your processes (e.g. "Account Process").
