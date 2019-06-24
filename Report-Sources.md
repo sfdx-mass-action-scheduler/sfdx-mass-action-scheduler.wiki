@@ -12,7 +12,7 @@ Reports are powerful and support complex filter criteria like [Cross Filters](ht
 
 * Up to 10 thousand records and the report must be in [Tabular](https://help.salesforce.com/articleView?id=reports_changing_format.htm&type=5) format.
 * A report that returns more than 10,000 records will eventually fail to process the records with a governor limit error `Too many query rows: 50001`. This is a [known limitation](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/53) with the Salesforce REST API.
-* For higher data limits, use a different data source.
+* For higher data limits, use a different [data source](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources).
 
 ### Best Practices
 
