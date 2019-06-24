@@ -8,3 +8,11 @@ Coming soon!
 
 ![Choose Workflow Rules Action](images/actions-choose-workflow-rules.png)
 
+### Supported Types
+
+
+### Best Practices
+
+
+### Resources
+* [Workflow Rules](https://help.salesforce.com/articleView?id=customize_wf.htm&type=5) (documentation)
