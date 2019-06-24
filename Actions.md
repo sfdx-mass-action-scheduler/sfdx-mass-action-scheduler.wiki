@@ -12,7 +12,7 @@ Actions
 | Actions | Supported Types |
 |---------|-----------------|
 | [**Process Builder**][action-process-builder] | Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm), not when a record is created or updated. |
-| [**Flows**][action-flows]                     | Autolaunched flows. Flows that [don't require user interaction](https://help.salesforce.com/articleView?id=vpm_admin_flow_type.htm) like screens. |
+| [**Flows**][action-flows]                     | Autolaunched flows. Flows that [don't require user interaction](https://help.salesforce.com/articleView?id=vpm_admin_flow_type.htm). No screen elements. |
 | [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types. |
 | [**Email Alerts**][action-email-alerts]       | All |
 | [**Workflow Rules**][action-workflow-rules]   | Active rules. |
