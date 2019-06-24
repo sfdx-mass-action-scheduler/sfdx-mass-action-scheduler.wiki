@@ -17,7 +17,13 @@ Quick Actions are a simple way to create or update records without using Data Lo
 ### Best Practices
 
 * Add fields to the action's page layout to make the field available for input on the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step of the Mass Action Configuration wizard.
+
+    ![screenshot](images/actions-quick-action-page-layout.png)
+
 * Use [predefined values](https://help.salesforce.com/articleView?id=predefined_field_values.htm&type=5) to assign values to fields. This can be used with or instead of [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) defined on the Mass Action Configuration record.
+
+    ![screenshot](images/actions-quick-action-predefined-values.png)
+
 * Name or describe your quick action something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete the quick actions without considering the impact.
 
 ### Resources
