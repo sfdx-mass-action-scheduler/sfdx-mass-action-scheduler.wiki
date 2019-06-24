@@ -20,7 +20,7 @@ or the data you want to get isn't supported by list views or reports.
 * Include an `ORDER BY` clause that uniquely orders each record.
 * Alias Aggregate Functions.
   * [Aggregate functions](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_agg_functions.htm) like `COUNT`, `MIN`, `MAX`, `AVG`, `SUM` and others must be [aliased](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_groupby_alias.htm) to be selectable in the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
-  * For example, consider the query `SELECT COUNT(Id) cnt, Type FROM Account GROUP BY Type`. Without the `cnt` alias then only the `Type` field would be available on the Field Mappings step.
+  * For example, consider the query `SELECT COUNT(Id) ct, Type FROM Account GROUP BY Type`. Without the `ct` alias then only the `Type` field would be available on the Field Mappings step.
 
 ### Resources
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
