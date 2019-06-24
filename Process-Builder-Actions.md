@@ -6,9 +6,9 @@ Process Builder
 
 Use Process Builder to declaratively automate your business logic.
 
-> Note, Process Builders and Flows are grouped together because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. You may like to use a naming convention to help you tell them apart. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow").
-
 ![Choose Action Flow](images/actions-choose-flow-or-process.png)
+
+> Note, Process Builders and Flows are grouped together on the Choose Action step because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. You may like to use a naming convention to help you tell them apart. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow").
 
 ### Supported Types
 * Processes that start when invoked by another process.
