@@ -8,3 +8,7 @@ Coming soon!
 
 ![Choose Invocable Apex Action](images/actions-choose-invocable-apex.png)
 
+### Best Practices
+
+### Resources
+* [Build an Automated Workshop Management System](https://trailhead.salesforce.com/en/content/learn/projects/workshop_mgmt) (Trailhead)
