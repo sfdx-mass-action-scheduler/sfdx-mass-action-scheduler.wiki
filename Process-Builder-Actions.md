@@ -9,7 +9,9 @@ Use Process Builder to declaratively automate your business logic.
 ![Choose Action Flow](images/actions-choose-flow-or-process.png)
 
 ### Supported Types
+* Processes that start when invoked by another process.
 
+![screenshot](images/actions-process-starts-when-invoked.png)
 
 ### Best Practices
 
