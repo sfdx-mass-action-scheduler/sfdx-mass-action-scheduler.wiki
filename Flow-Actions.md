@@ -24,7 +24,6 @@ Use Flow Builder to declaratively automate your business logic.
 * [Automate Your Business Processes with Lightning Flow](https://trailhead.salesforce.com/en/content/learn/trails/automate_business_processes) (Trailhead)
 * [Build Flows with Flow Builder](https://trailhead.salesforce.com/en/content/learn/trails/build-flows-with-flow-builder) (Trailhead)
 * [Flows](https://help.salesforce.com/articleView?id=flow.htm&type=5) (documentation)
-* [Flow Types](https://help.salesforce.com/articleView?id=flow_concepts_type.htm&type=5) (documentation)
 * [MVP Rakesh Gupta's Blog](https://automationchampion.com/)
 * [MVP Jennifer Lee's Blog](https://jenwlee.wordpress.com/)
 * [MVP David Litton's Blog](https://salesforcesidekick.com/)
