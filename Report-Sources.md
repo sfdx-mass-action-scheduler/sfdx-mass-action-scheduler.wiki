@@ -10,13 +10,9 @@ Reports are powerful and support complex filter criteria like [Cross Filters](ht
 
 ### Data Limits
 
-* Up to 10 thousand records.
+* Up to 10 thousand records and must be [Tabular](https://help.salesforce.com/articleView?id=reports_changing_format.htm&type=5) report format.
 * A report that returns more than 10,000 records will eventually fail to process the records with a governor limit error `Too many query rows: 50001`. This is a [known limitation](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/53) with the Salesforce REST API.
 * For higher data limits, use a different data source.
-
-### Report Formats
-
-* Only [Tabular](https://help.salesforce.com/articleView?id=reports_changing_format.htm&type=5) reports are supported.
 
 ### Best Practices
 
@@ -28,4 +24,6 @@ Reports are powerful and support complex filter criteria like [Cross Filters](ht
 ### Resources
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Reports & Dashboards for Lightning Experience](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards?trail_id=lex_admin_implementation) (Trailhead)
+* [Create Reports and Dashboards for Sales and Marketing Managers](https://trailhead.salesforce.com/content/learn/projects/create-reports-and-dashboards-for-sales-and-marketing-managers?trail_id=learn-admin-essentials) (Trailhead)
+* [Report Formats](https://help.salesforce.com/articleView?id=reports_changing_format.htm&type=5) (documentation)
 * [Report and Dashboard Folders](https://help.salesforce.com/articleView?id=analytics_sharing.htm&type=5) (documentation)
