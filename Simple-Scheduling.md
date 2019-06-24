@@ -4,4 +4,4 @@ Simple Scheduling
 
 ---
 
-Coming soon!
+Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.

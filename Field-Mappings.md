@@ -3,6 +3,6 @@ Field Mappings
 
 ---
 
-Coming soon!
+Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
 
 ![Field Mappings](images/field-mappings-choose-fields.png)

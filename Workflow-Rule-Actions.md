@@ -4,7 +4,7 @@ Workflow Rules
 
 ---
 
-Coming soon!
+Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
 
 ![Choose Workflow Rules Action](images/actions-choose-workflow-rules.png)
 

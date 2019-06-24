@@ -4,7 +4,7 @@ Email Alerts
 
 ---
 
-Coming soon!
+Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
 
 ![Choose Email Alert Action](images/actions-choose-email-alert.png)
 

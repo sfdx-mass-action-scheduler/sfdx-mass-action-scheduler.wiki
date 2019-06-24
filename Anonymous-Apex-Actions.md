@@ -4,7 +4,7 @@ Anonymous Apex
 
 ---
 
-Coming soon!
+Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
 
 ![Choose Anonymous Apex Action](images/actions-choose-anon-apex.png)
 
