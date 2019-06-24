@@ -19,4 +19,5 @@ Coming soon!
 * [Build Flows with Flow Builder](https://trailhead.salesforce.com/en/content/learn/trails/build-flows-with-flow-builder) (Trailhead)
 * [MVP Rakesh Gupta's Blog](https://automationchampion.com/)
 * [MVP Jennifer Lee's Blog](https://jenwlee.wordpress.com/)
+* [MVP David Litton's Blog](https://salesforcesidekick.com/)
 * [Unofficial  SF](https://unofficialsf.com)
