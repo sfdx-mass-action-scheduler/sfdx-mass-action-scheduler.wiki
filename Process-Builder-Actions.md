@@ -8,7 +8,7 @@ Use Process Builder to declaratively automate your business logic.
 
 ![Choose Action Flow](images/actions-choose-flow-or-process.png)
 
-> Note, Process Builders and Flows are grouped together on the Choose Action step because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. You may like to use a naming convention to help you tell them apart. For example, adding the word "Flow" to the names of your flows (e.g. "Account Flow") and the word "Process" to the names of your processes (e.g. "Account Process").
+> Note, Process Builders and Flows are grouped together on the Choose Action step because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. Use a naming convention to help you distinguish your autolaunched flows from your invocable processes.
 
 ### Supported Types
 * Processes that start when invoked by another process.
@@ -17,7 +17,7 @@ Use Process Builder to declaratively automate your business logic.
 
 ### Best Practices
 * Activate your processes. Only active processes will be selectable.
-* Use a naming convention to help you distinguish your autolaunched flows from your invocable processes. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow").
+* Use a naming convention to help you distinguish your autolaunched flows from your invocable processes. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow") and the word "Process" to the names of your processes (e.g. "Account Process").
 
 ### Resources
 * [Quick Start: Process Builder](https://trailhead.salesforce.com/en/content/learn/projects/quickstart-process-builder) (Trailhead)
