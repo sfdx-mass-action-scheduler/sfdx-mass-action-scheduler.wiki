@@ -11,7 +11,7 @@ Use Flow Builder to declaratively automate your business logic.
 > Note, Process Builders and Flows are grouped together on the Choose Action step because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. Use a naming convention to help you distinguish your autolaunched flows from your invocable processes.
 
 ### Supported Types
-* Autolaunched flows
+* [Autolaunched flows](https://help.salesforce.com/articleView?id=flow_concepts_type.htm&type=5). Doesn’t require user interaction.
 
 ### Best Practices
 * Activate your flows. Only active flows will be selectable.
