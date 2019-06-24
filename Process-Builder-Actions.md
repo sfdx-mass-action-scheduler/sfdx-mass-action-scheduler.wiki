@@ -11,7 +11,7 @@ Use Process Builder to declaratively automate your business logic.
 > Note, Process Builders and Flows are grouped together on the Choose Action step because the [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_action.meta/api_action/actions_obj_flow.htm) does not distinguish between them. Use a naming convention to help you distinguish your autolaunched flows from your invocable processes.
 
 ### Supported Types
-* Processes that start when invoked by another process.
+* Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm&type=0).
 
     ![screenshot](images/actions-process-starts-when-invoked.png)
 
