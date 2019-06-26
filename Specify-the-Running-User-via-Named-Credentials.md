@@ -82,9 +82,9 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `New Named Credential` button then fill out form:
   * Label = `Mass Action` (or preferred name)
   * Name = `Mass_Action`
-  * URL = `https://<MyDomain>.my.salesforce.com/services/data/v44.0`
+  * URL = `https://<MyDomain>.my.salesforce.com/services/data/v46.0`
     * In Lightning Experience your URL may look like `https://<MyDomain>.lightning.force.com`. Make note that the URL for the Named Credential does not use `.lightning.force.com` but rather `.my.salesforce.com`
-    * For sandboxes the URL format to use must look like `https://<MyDomain>.<instance>.my.salesforce.com/services/data/v44.0`. To know your instance name (e.g. CS23 or CS8) navigate in Setup to `Company Information` and look for the field labeled `Instance`
+    * For sandboxes the URL format to use must look like `https://<MyDomain>.<instance>.my.salesforce.com/services/data/v46.0`. To know your instance name (e.g. CS23 or CS8) navigate in Setup to `Company Information` and look for the field labeled `Instance`
     * Examples: `https://my-production-domain.my.salesforce.com` and `https://my-sandbox-domain.cs23.my.salesforce.com`
   * Identity Type = `Named Principal`
   * Authentication Protocol = `OAuth 2.0`
