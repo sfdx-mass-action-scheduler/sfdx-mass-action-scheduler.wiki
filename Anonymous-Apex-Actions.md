@@ -8,3 +8,10 @@ Documentation coming soon! Until then, please refer to in-app tooltips and the P
 
 ![Choose Anonymous Apex Action](images/actions-choose-anon-apex.png)
 
+<!--
+  https://success.salesforce.com/0D53A00004RVXWq
+  Discuss limitations and how to workaround them.
+  Be more transparent about how the apex script is combined with the source records.
+  Continue to explore if there's a way to do this that doesn't require inlining
+  the source records into the REST API URL.
+-->
