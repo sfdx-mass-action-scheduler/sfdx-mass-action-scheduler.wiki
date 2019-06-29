@@ -11,3 +11,5 @@ This project is inspired by the following IdeaExchange ideas. Please vote them u
 * Inspired by Marie Chandra's idea [Ability to Schedule when Process Builder Triggers](https://success.salesforce.com/ideaView?id=08730000000DjEmAAK).
 
 * Inspired by Narender Singh's idea [Ability to schedule flows, workflows and processes in process builder](https://success.salesforce.com/ideaView?id=0873A000000EA71QAG).
+
+* Inspired by David Griffiths' idea [Schedule Flows](https://success.salesforce.com/ideaView?id=08730000000DfnxAAC).
