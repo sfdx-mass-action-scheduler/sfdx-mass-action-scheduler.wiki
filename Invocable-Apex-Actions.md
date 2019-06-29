@@ -6,6 +6,8 @@ Invocable Apex
 
 Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
 
+Also, you might find [this conversation](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/102) helpful, too.
+
 ![Choose Invocable Apex Action](images/actions-choose-invocable-apex.png)
 
 ### Best Practices
