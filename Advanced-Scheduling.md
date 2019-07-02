@@ -5,3 +5,7 @@ Advanced Techniques
 ---
 
 Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
+
+<!--
+  Invoke a config from process builder, flow, apex, or the api by using the MAS invocable apex action.
+-->
