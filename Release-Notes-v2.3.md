@@ -11,7 +11,7 @@ Upgrading to Release 2.3
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [Check Apex Settings before installing or upgrading](#check-apex-settings-before-installing-or-upgrading)
 * [Update Named Credential URLs to only be the My Domain with no path](#update-named-credential-urls-to-only-be-the-my-domain-with-no-path)
-* [Get greater insight to mass action jobs with real-time Mass Action Logs](#get-greater-insight-to-mass-action-jobs-with-real-time-mass-action-logs)
+* [Get greater insight to job runs with real-time Mass Action Logs](#get-greater-insight-to-job-runs-with-real-time-mass-action-logs)
 * [Know when mass action jobs complete with real-time notifications](#know-when-mass-action-jobs-complete-with-real-time-notifications)
 * [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
 * [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
@@ -73,7 +73,7 @@ Aside from monitoring the Apex Jobs page in Setup, there was no insight into a M
 and detailed information about the source records that were processed or failed.
 
 In this version of the app, Mass Action Logs has received a significant overhaul to provide you more actionable information,
-including the job scope, a JSON serialization of the source records for an execution so you can see which records were processed or failed.
+including the job scope--a JSON serialization of the source records for an execution so you can see which records were processed or failed.
 
 Mass Action Logs now have two record types: `Child Log` and `Parent Log`. A parent log is created when a Mass Action Configuration runs,
 either on demand or on a schedule. Exactly one parent log record should exist per batch job id. Status updates as the job runs, such as
@@ -101,13 +101,15 @@ However, to actually know that the job completed then you needed to actually ref
 
 In this version of the app, a process named **MAS: Mass Action Configuration** is provided and active by default.
 When the "Last Run" field values change, the process publishes a custom notification to let the configuration record's owner know.
-Click the notification event to navigate to the Mass Action Configuration record page. Click the "Logs" tab on the record to review details about the job run.
+
+![image](images/jobs-complete-notifications.png)
+
+Click the notification event to navigate to the Mass Action Configuration record page.
+Click the "Logs" tab on the record to review details about the job run.
 
 If you prefer not to receive these real-time notifications, deactivate the **MAS: Mass Action Configuration** process.
 
 Learn more about In-App Notifications in the [Get #Buildspiration with Summer ’19 Notification Builder](https://admin.salesforce.com/get-buildspiration-with-summer-19-notification-builder) blog post.
-
-![image](images/jobs-complete-notifications.png)
 
 
 ## Write more SOQL queries with fewer parse errors
