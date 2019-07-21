@@ -82,16 +82,27 @@ Note that steps 1, 2, and 3 can be done automatically for you by navigating in a
 * Click `New Named Credential` button then fill out form:
   * Label = `Mass Action` (or preferred name)
   * Name = `Mass_Action`
-  * URL = `https://<MyDomain>.my.salesforce.com/services/data/v46.0`
-    * In Lightning Experience your URL may look like `https://<MyDomain>.lightning.force.com`. Make note that the URL for the Named Credential does not use `.lightning.force.com` but rather `.my.salesforce.com`
-    * For sandboxes the URL format to use must look like `https://<MyDomain>.<instance>.my.salesforce.com/services/data/v46.0`. To know your instance name (e.g. CS23 or CS8) navigate in Setup to `Company Information` and look for the field labeled `Instance`
-    * Examples: `https://my-production-domain.my.salesforce.com` and `https://my-sandbox-domain.cs23.my.salesforce.com`
+  * URL = _depends on the version of the package installed_
+    * For versions 2.3 or later:
+      * `https://<MyDomain>.my.salesforce.com`
+      * Only the My Domain URL without any path suffix.
+      * The API path suffix is determined at runtime to allow use of SOAP or REST APIs.
+    * For versions 2.2 or earlier:
+      * `https://<MyDomain>.my.salesforce.com/services/data/v46.0`
+      * The My Domain URL with the versioned REST API path suffix.
+    * In Lightning Experience your URL may look like `https://<MyDomain>.lightning.force.com`. Make note that the URL for the Named Credential does not use `.lightning.force.com` but rather `.my.salesforce.com`.
+    * For sandboxes, the URL must include the instance (e.g. CS23 or CS58) like `https://<MyDomain>.<instance>.my.salesforce.com`. To know your instance name navigate in Setup to `Company Information` and look for the field labeled `Instance`.
+    * Examples:
+      * Production URL: `https://my-production-domain.my.salesforce.com`
+      * Sandbox URL: `https://my-sandbox-domain.cs23.my.salesforce.com`
   * Identity Type = `Named Principal`
   * Authentication Protocol = `OAuth 2.0`
   * Authentication Provider = `<choose the auth. provider you created earlier>`
   * Scope = `full refresh_token`
   * Start Authentication Flow on Save = `<checked>`
   * Generate Authorization Header = `<checked>`
+  * Allow Merge Fields in HTTP Header = `<checked>`
+  * Allow Merge Fields in HTTP Body = `<checked>`
 * Click `Save` button, a login page will open
 * Follow on-screen instructions to login as the `running user` you want to assign to this `Named Credential` (I suggest an admin user)
 
