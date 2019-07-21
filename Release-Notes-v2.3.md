@@ -57,7 +57,7 @@ so that the oauth token can be included in the SOAP session header when the app 
 
 Learn more about creating Named Credentials for Mass Action Scheduler in the [Specify the Running User via Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) page.
 
-![image](images/.png)
+![image](images/create-named-credential.png)
 
 
 ## Write more SOQL queries with fewer parse errors
