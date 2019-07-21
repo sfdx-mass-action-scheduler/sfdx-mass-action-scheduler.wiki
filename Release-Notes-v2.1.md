@@ -14,6 +14,7 @@ Upgrading to Release 2.1
 * [True is true and false is false when mapping fields from Reports](#true-is-true-and-false-is-false-when-mapping-fields-from-reports)
 * [Assign field mappings quicker with sorted options](#assign-field-mappings-quicker-with-sorted-options)
 
+
 ## Check Deployment Settings Before Upgrading
 
 Before upgrading, if you have actively scheduled configurations then you may need to enable the Deployment Setting to [allow deployments of components when corresponding Apex jobs are pending or in progress](http://releasenotes.docs.salesforce.com/en-us/winter15/release-notes/rn_deploy_with_jobs.htm). It's also recommended to upgrade during a time when no configurations are running to reduce risk of job failures during the upgrade.
