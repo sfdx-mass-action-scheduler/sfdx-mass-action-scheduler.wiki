@@ -19,6 +19,7 @@ Before upgrading, if you have actively scheduled configurations then you may nee
 
 ![image](images/deployment-settings-active-jobs.png)
 
+
 ## New Apex Action: Anonymous Block
 
 Closes [#76](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/76)
@@ -46,6 +47,7 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Target Type**.
 3. In the Values section, if `Apex` is not an option then click **New**, type `Apex`, then click **Save**.
+
 
 ## Get Notified When New Releases Are Available
 
