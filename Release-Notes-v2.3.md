@@ -14,7 +14,7 @@ Upgrading to Release 2.3
 * [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
 * [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
 * [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set](#receive-fewer-access-restrictions-as-a-non-admin-mass-action-admin-with-a-more-complete-permission-set)
-* [Configuration wizard remembers your selected action time and time again]()
+* [Configuration wizard remembers your selected action time and time again](#configuration-wizard-remembers-your-selected-action-time-and-time-again)
 * [Report Service Apex tests support multiple languages](#report-service-apex-tests-support-multiple-languages)
 
 
