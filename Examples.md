@@ -18,3 +18,7 @@ Please [submit your example](https://github.com/douglascayers-org/sfdx-mass-acti
 | [Schedule Mass Actions with Process Builder, Flow, or Apex](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Schedule-Mass-Actions-with-Process-Builder,-Flow,-or-Apex) | Any | Any |
 | [Sync External Data with Http Callouts](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Example:-Sync-External-Data-with-Apex-and-Flow) | Apex | Flow |
 | [Specify the Running User via Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) | Any | Any |
+
+<!--
+  How to chain configs so one runs after the completion of another
+-->
