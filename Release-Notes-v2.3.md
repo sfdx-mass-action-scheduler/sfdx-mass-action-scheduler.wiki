@@ -11,8 +11,10 @@ Upgrading to Release 2.3
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [Check Apex Settings before installing or upgrading](#check-apex-settings-before-installing-or-upgrading)
 * [Update Named Credential URLs to only be the My Domain with no path](#update-named-credential-urls-to-only-be-the-my-domain-with-no-path)
+* [Get greater insight to mass action jobs with real-time Mass Action Logs]()
 * [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
 * [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
+* [Choose List Views more efficiently by choosing only from objects with them]()
 * [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set](#receive-fewer-access-restrictions-as-a-non-admin-mass-action-admin-with-a-more-complete-permission-set)
 * [Configuration wizard remembers your selected action time and time again](#configuration-wizard-remembers-your-selected-action-time-and-time-again)
 * [Report Service Apex tests support multiple languages](#report-service-apex-tests-support-multiple-languages)
@@ -61,6 +63,52 @@ Learn more about creating Named Credentials for Mass Action Scheduler in the [Sp
 ![image](images/create-named-credential.png)
 
 
+## Get greater insight to mass action jobs with real-time Mass Action Logs
+
+Closes [#6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/6), [#55](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/55), [#98](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/98)
+
+In prior versions of the app, the Mass Action Logs object only contained records that represented when a batch job failed.
+Aside from monitoring the Apex Jobs page in Setup, there was no insight into a Mass Action Configuration's progress, success rate,
+and detailed information about the source records that were processed or failed.
+
+In this version of the app, Mass Action Logs has received a significant overhaul to provide you more actionable information,
+including the job scope, a JSON serialization of the source records for an execution so you can see which records were processed or failed.
+
+Mass Action Logs now have two record types: `Child Log` and `Parent Log`. A parent log is created when a Mass Action Configuration runs,
+either on demand or on a schedule. Exactly one parent log record should exist per batch job id. Status updates as the job runs, such as
+when the job starts, finishes, and whether each batch execution processed successfully or not, are logged as child logs related to the parent log.
+
+Because the logs are created asynchronously, their autonumber names and create dates are not reliable for sorting logs chronologically of when
+they actually occurred. Sort the "Related Logs" related list of a parent log by the `Timestamp` field to sort child logs chronologically.
+
+When upgrading, the package updates existing log records to have the `Child Log` record type and creates a `Parent Log` log record
+to group the child logs by their Batch Apex Job ID.
+
+![image](images/related-logs-of-parent-log-with-errors.png)
+
+
+## Know when mass action jobs complete with real-time notifications
+
+In prior versions of the app, when a Mass Action Configuration job completed then two fields were updated on the configuration record:
+  * Last Run Completed Date (`datetime`)
+  * Last Run Completed With Errors (`checkbox`)
+
+This allowed admins to know when a job had completed so that you could chain jobs. A process on Mass Action Configuration object could
+invoke another configuration or some other logic when either of those two fields changed to meet your criteria.
+
+However, to actually know that the job completed then you needed to actually refresh the configuration record to see if the field value changed.
+
+In this version of the app, a process named **MAS: Mass Action Configuration** is provided and active by default.
+When the "Last Run" field values change, the process publishes a custom notification to let the configuration record's owner know.
+Click the notification event to navigate to the Mass Action Configuration record page. Click the "Logs" tab on the record to review details about the job run.
+
+If you prefer not to receive these real-time notifications, deactivate the **MAS: Mass Action Configuration** process.
+
+Learn more about In-App Notifications in the [Get #Buildspiration with Summer ’19 Notification Builder](https://admin.salesforce.com/get-buildspiration-with-summer-19-notification-builder) blog post.
+
+![image](images/jobs-complete-notifications.png)
+
+
 ## Write more SOQL queries with fewer parse errors
 
 Closes [#89](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/89), [#100](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/100), [#105](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/105)
@@ -88,6 +136,19 @@ FROM Contact
 ORDER BY Id
 ```
 
+## Choose List Views more efficiently by choosing only from objects with them
+
+Closes [#104](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/104)
+
+For List View source type, prior versions of the app listed all objects in the org regardless if an object had a
+SOQL-compliant list view eligible for selection. This would lead to users choosing an object then unable to choose a list view.
+It also made the page load a bit slower and the user needed to scroll through many, many options.
+
+In this version of the app, only objects that have SOQL-compliant list views are shown in the Object picklist, making it
+much easier for admins to choose the object and list view to use for their data source.
+
+![image](images/sources-choose-list-view.png)
+
 
 ## Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set
 
@@ -106,6 +167,8 @@ In prior versions of the app, when editing a Mass Action Configuration record oc
 default select the preconfigured option and the user had to rechoose it. This led to confusion to admins on what the selected action was supposed to be.
 
 This was due to a race condition of multiple async operations firing out of order on page load. The problematic operations are now synchronous and consistent.
+
+![image](images/wizard-choose-action.png)
 
 
 ## Report Service Apex tests support multiple languages
