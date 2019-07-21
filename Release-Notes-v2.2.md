@@ -12,11 +12,13 @@ Upgrading to Release 2.2
 * [New Apex Action: Anonymous Block](#new-apex-action-anonymous-block)
 * [Get notified when new releases are available](#get-notified-when-new-releases-are-available)
 
+
 ## Check Deployment Settings Before Upgrading
 
 Before upgrading, if you have actively scheduled configurations then you may need to enable the Deployment Setting to [allow deployments of components when corresponding Apex jobs are pending or in progress](http://releasenotes.docs.salesforce.com/en-us/winter15/release-notes/rn_deploy_with_jobs.htm). It's also recommended to upgrade during a time when no configurations are running to reduce risk of job failures during the upgrade.
 
 ![image](images/deployment-settings-active-jobs.png)
+
 
 ## New Apex Action: Anonymous Block
 
@@ -45,6 +47,7 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Target Type**.
 3. In the Values section, if `Apex` is not an option then click **New**, type `Apex`, then click **Save**.
+
 
 ## Get Notified When New Releases Are Available
 
