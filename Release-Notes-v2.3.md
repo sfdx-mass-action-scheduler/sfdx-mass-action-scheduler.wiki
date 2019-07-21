@@ -125,6 +125,7 @@ Click the notification event to navigate to the Mass Action Configuration record
 Click the "Logs" tab on the record to review details about the job run.
 
 If you prefer not to receive these real-time notifications, deactivate the **MAS: Mass Action Configuration** process.
+However, the process **MAS: Batch Apex Error Event** must be active for error Mass Action Log records to be created.
 
 Learn more about In-App Notifications in the [Get #Buildspiration with Summer ’19 Notification Builder](https://admin.salesforce.com/get-buildspiration-with-summer-19-notification-builder) blog post.
 
