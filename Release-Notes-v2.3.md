@@ -12,7 +12,7 @@ Upgrading to Release 2.3
 * [Check Apex Settings before installing or upgrading](#check-apex-settings-before-installing-or-upgrading)
 * [Update Named Credential URLs to only be the My Domain with no path](#update-named-credential-urls-to-only-be-the-my-domain-with-no-path)
 * [Get greater insight to job runs with real-time Mass Action Logs](#get-greater-insight-to-job-runs-with-real-time-mass-action-logs)
-* [Know when mass action jobs complete with real-time notifications](#know-when-mass-action-jobs-complete-with-real-time-notifications)
+* [Know when jobs complete with real-time notifications](#know-when-jobs-complete-with-real-time-notifications)
 * [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
 * [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
 * [Choose List Views more efficiently by choosing only from objects with them](#choose-list-views-more-efficiently-by-choosing-only-from-objects-with-them)
@@ -64,7 +64,7 @@ Learn more about creating Named Credentials for Mass Action Scheduler in the [Sp
 ![image](images/create-named-credential.png)
 
 
-## Get greater insight to mass action jobs with real-time Mass Action Logs
+## Get greater insight to job runs with real-time Mass Action Logs
 
 Closes [#6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/6), [#55](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/55), [#98](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/98)
 
@@ -88,7 +88,7 @@ to group the child logs by their Batch Apex Job ID.
 ![image](images/related-logs-of-parent-log-with-errors.png)
 
 
-## Know when mass action jobs complete with real-time notifications
+## Know when jobs complete with real-time notifications
 
 In prior versions of the app, when a Mass Action Configuration job completed then two fields were updated on the configuration record:
   * Last Run Completed Date (`datetime`)
