@@ -12,7 +12,6 @@ Upgrading to Release 2.2
 * [New Apex Action: Anonymous Block](#new-apex-action-anonymous-block)
 * [Get notified when new releases are available](#get-notified-when-new-releases-are-available)
 
-
 ## Check Deployment Settings Before Upgrading
 
 Before upgrading, if you have actively scheduled configurations then you may need to enable the Deployment Setting to [allow deployments of components when corresponding Apex jobs are pending or in progress](http://releasenotes.docs.salesforce.com/en-us/winter15/release-notes/rn_deploy_with_jobs.htm). It's also recommended to upgrade during a time when no configurations are running to reduce risk of job failures during the upgrade.
