@@ -46,6 +46,8 @@ You may disable this setting after installing the package if you wish.
 
 ## Update Named Credential URLs to only be the My Domain with no path
 
+Closes [#103](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/103)
+
 Mass Action Scheduler now uses [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/) or [SOAP API](https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/) when invoking different actions.
 For example, SOAP API is used instead of REST API for anonymous Apex scripts because the SOAP API supports larger script sizes.
 
