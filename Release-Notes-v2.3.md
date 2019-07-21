@@ -82,10 +82,25 @@ when the job starts, finishes, and whether each batch execution processed succes
 Because the logs are created asynchronously, their autonumber names and create dates are not reliable for sorting logs chronologically of when
 they actually occurred. Sort the "Related Logs" related list of a parent log by the `Timestamp` field to sort child logs chronologically.
 
-When upgrading, the package updates existing log records to have the `Child Log` record type and creates a `Parent Log` log record
-to group the child logs by their Batch Apex Job ID.
-
 ![image](images/related-logs-of-parent-log-with-errors.png)
+
+When upgrading, the package updates existing log records to have the `Child Log` record type and creates a `Parent Log` log record
+to group the child logs by their Batch Apex Job ID. However, the package is unable to automatically configure Search Layouts on the
+Mass Action Log object. If you are upgrading the package, you will need to manually configure the Search Layouts as follows:
+
+* From Setup, click **Object Manager**.
+* Enter `mass action log` in the Quick Find box, then click **Mass Action Log**.
+* Click **Search Layouts**.
+* For each of Lookup Dialogs, Lookup Phone Dialogs, Search Results, and Tab, choose these fields:
+  - Mass Action Log Number
+  - Mass Action Configuration
+  - Job ID
+  - Message Type
+  - Message
+  - Record Type
+  - Timestamp
+
+![image](/images/mass-action-log-search-layouts.png)
 
 
 ## Know when jobs complete with real-time notifications
