@@ -23,8 +23,8 @@ Release Notes
 
 <!-- REFERENCE LINKS -->
 
-[prod-pkg-2.2]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t54
-[test-pkg-2.2]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t54
+[prod-pkg-2.3]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t54
+[test-pkg-2.3]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t54
 
 [prod-pkg-2.2]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
 [test-pkg-2.2]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004MdAC
