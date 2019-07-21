@@ -14,6 +14,7 @@ Upgrading to Release 2.3
 * [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
 * [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
 * [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set](#receive-fewer-access-restrictions-as-a-non-admin-mass-action-admin-with-a-more-complete-permission-set)
+# [Configuration wizard remembers your selected action time and time again]()
 * [Report Service Apex tests support multiple languages](#report-service-apex-tests-support-multiple-languages)
 
 
@@ -62,6 +63,8 @@ Learn more about creating Named Credentials for Mass Action Scheduler in the [Sp
 
 ## Write more SOQL queries with fewer parse errors
 
+Closes [#89](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/89), [#100](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/100), [#105](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/105)
+
 For SOQL source type, when entering a SOQL query the **Validate SOQL Query** button has been removed and a much
 less rigid query parsing validation is performed. If you previously were unable to use a SOQL query
 as a source for a Mass Action Configuration in prior versions of the app, this version should let those
@@ -69,6 +72,8 @@ queries be saved.
 
 
 ## Query more data with SOQL query sources using lookup field relationships
+
+Closes [#106](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/106)
 
 For SOQL source type, select fields from lookup and master-detail relationship fields in SOQL queries without the need of custom formulas.
 
@@ -86,9 +91,26 @@ ORDER BY Id
 
 ## Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set
 
+Closes [#96](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/96)
+
+All Visualforce pages and Apex classes part of the Mass Action Scheduler package are now granted to the **Mass Action Admin** permission set.
+This resolves an "insufficient privileges" error that non system admins of an org who had been granted this permission set would get when
+trying to use the app.
+
+
+## Configuration wizard remembers your selected action time and time again
+
+Closes [#94](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/94)
+
+In prior versions of the app, when editing a Mass Action Configuration record occasionally the selected Action picklist on the Choose Action step would not
+default select the preconfigured option and the user had to rechoose it. This led to confusion to admins on what the selected action was supposed to be.
+
+This was due to a race condition of multiple async operations firing out of order on page load. The problematic operations are now synchronous and consistent.
 
 
 ## Report Service Apex tests support multiple languages
+
+Closes [#101](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/pull/101)
 
 Thanks to [Renato Oliveira](https://github.com/renatoliveira) for their [contribution](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/pull/101)
 to the `MA_ReportServiceTest.cls` and `MA_ReportSourceBatchableTest.cls` classes to support multiple languages.
@@ -96,5 +118,3 @@ to the `MA_ReportServiceTest.cls` and `MA_ReportSourceBatchableTest.cls` classes
 You can now deploy the project's [source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code)
 into an org whose primary language is other than English and the tests will pass.
 
-
-##
