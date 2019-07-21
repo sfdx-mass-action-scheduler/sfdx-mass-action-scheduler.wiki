@@ -121,6 +121,9 @@ less rigid query parsing validation is performed. If you previously were unable 
 as a source for a Mass Action Configuration in prior versions of the app, this version should let those
 queries be saved.
 
+Continue to test and validate your SOQL queries using a tool such as Developer Console, Workbench, or Data Loader
+before automating them with Mass Action Scheduler.
+
 
 ## Query more data with SOQL query sources using lookup field relationships
 
@@ -128,7 +131,8 @@ Closes [#106](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/is
 
 For SOQL source type, select fields from lookup and master-detail relationship fields in SOQL queries without the need of custom formulas.
 
-For example, a Contact query can include fields from its parent account and created by user:
+For example, a Contact query can include fields from its parent account and created by user, and then those fields
+can be mapped as inputs to the chosen action:
 
 ```apex
 SELECT
