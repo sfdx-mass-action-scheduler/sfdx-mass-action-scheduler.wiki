@@ -100,7 +100,7 @@ Mass Action Log object. If you are upgrading the package, you will need to manua
   - Record Type
   - Timestamp
 
-![image](/images/mass-action-log-search-layouts.png)
+![image](images/mass-action-log-search-layouts.png)
 
 
 ## Know when jobs complete with real-time notifications
