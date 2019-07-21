@@ -10,11 +10,11 @@ Upgrading to Release 2.3
 
 * [Check Deployment Settings before upgrading](#check-deployment-settings-before-upgrading)
 * [Check Apex Settings before installing or upgrading](#check-apex-settings-before-installing-or-upgrading)
-* [Update Named Credential URLs to only be the My Domain with no path]()
-* [Write more SOQL queries with fewer parse errors](#)
-* [Query more data with SOQL query sources using lookup field relationships]()
-* [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set]()
-* [Report Service Apex tests support multiple languages]()
+* [Update Named Credential URLs to only be the My Domain with no path](#update-named-credential-urls-to-only-be-the-my-domain-with-no-path)
+* [Write more SOQL queries with fewer parse errors](#write-more-soql-queries-with-fewer-parse-errors)
+* [Query more data with SOQL query sources using lookup field relationships](#query-more-data-with-soql-query-sources-using-lookup-field-relationships)
+* [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set](#receive-fewer-access-restrictions-as-a-non-admin-mass-action-admin-with-a-more-complete-permission-set)
+* [Report Service Apex tests support multiple languages](#report-service-apex-tests-support-multiple-languages)
 
 
 ## Check Deployment Settings Before Upgrading
@@ -62,7 +62,7 @@ Learn more about creating Named Credentials for Mass Action Scheduler in the [Sp
 
 ## Write more SOQL queries with fewer parse errors
 
-When entering a SOQL query source, the **Validate SOQL Query** button has been removed and a much
+For SOQL source type, when entering a SOQL query the **Validate SOQL Query** button has been removed and a much
 less rigid query parsing validation is performed. If you previously were unable to use a SOQL query
 as a source for a Mass Action Configuration in prior versions of the app, this version should let those
 queries be saved.
@@ -70,6 +70,18 @@ queries be saved.
 
 ## Query more data with SOQL query sources using lookup field relationships
 
+For SOQL source type, select fields from lookup and master-detail relationship fields in SOQL queries without the need of custom formulas.
+
+For example, a Contact query can include fields from its parent account and created by user:
+
+```apex
+SELECT
+  Id, FirstName, LastName, Email,
+  Account.Name, Account.Type,
+  CreatedBy.Alias
+FROM Contact
+ORDER BY Id
+```
 
 
 ## Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set
