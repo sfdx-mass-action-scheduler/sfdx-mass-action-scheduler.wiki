@@ -9,8 +9,7 @@ This project is made possible by standing on the shoulders of giants whose own o
 ## ✍️ Authors
 
 * [Doug Ayers](https://douglascayers.com) develops and maintains the project.
-
-See also the list of [contributors](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/contributors) who participated in this project.
+* See also the list of [contributors](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/contributors) who participated in this project.
 
 ## 🎉 Acknowledgements
 
