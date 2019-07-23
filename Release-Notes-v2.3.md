@@ -18,6 +18,7 @@ Upgrading to Release 2.3
 * [Choose List Views more efficiently by choosing only from objects with them](#choose-list-views-more-efficiently-by-choosing-only-from-objects-with-them)
 * [Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set](#receive-fewer-access-restrictions-as-a-non-admin-mass-action-admin-with-a-more-complete-permission-set)
 * [Configuration wizard remembers your selected action time and time again](#configuration-wizard-remembers-your-selected-action-time-and-time-again)
+* [Configuration wizard remembers it supports List View source type](#configuration-wizard-remembers-it-supports-list-view-source-type)
 * [Report Service Apex tests support multiple languages](#report-service-apex-tests-support-multiple-languages)
 
 
@@ -194,6 +195,13 @@ default select the preconfigured option and the user had to rechoose it. This le
 This was due to a race condition of multiple async operations firing out of order on page load. The problematic operations are now synchronous and consistent.
 
 ![image](images/wizard-choose-action.png)
+
+
+## Configuration wizard remembers it supports List View source type
+
+Closes [#114](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/114)
+
+In versions 2.3 and 2.3.1, users would receive the error "Error Getting Object Names. Attempt to de-reference a null object." when choosing the List View source type and unable to select an object or list view. Version 2.3.2 fixes the issue.
 
 
 ## Report Service Apex tests support multiple languages
