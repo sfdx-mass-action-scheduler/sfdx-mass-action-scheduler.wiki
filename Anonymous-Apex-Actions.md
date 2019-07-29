@@ -10,7 +10,7 @@ Execute Apex code without deploying it to the org.
 
 ### Code Syntax
 
-For anonymous blocks, your script must include the following method definition, which will be passed the current batch of source records.
+For anonymous blocks, your script must include the following method definition, which will be passed a list of maps that represent the current batch of source records.
 Each execution of your script occurs in its own transaction.
 
 ```java
