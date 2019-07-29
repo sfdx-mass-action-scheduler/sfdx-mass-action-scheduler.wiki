@@ -14,9 +14,9 @@ Automate workflow rules to run on your schedule, not only when records are creat
 
 ### Evaluation Criteria vs. Rule Criteria
 
-<b>Evaluation Criteria</b>, what normally determines when a Workflow Rule fires for a record --
-when a record is created, every time it's updated, or only when it's updated to subsequently meet the rule criteria --
-is ignored by Mass Action Scheduler. This is because your are explicitly scheduling that the Workflow Rules fire.
+<b>Evaluation Criteria</b>, what normally determines when a Workflow Rule fires --
+when a record is created, every time a record is updated, or only when a record is updated to subsequently meet the rule criteria --
+is ignored by Mass Action Scheduler. This is because your are explicitly scheduling when the Workflow Rules fire.
 
 When a Workflow Rule does fire, the <b>Rule Criteria</b> determines whether or not the immediate or time-dependent workflow actions will also fire.
 A record that does not meet a workflow's rule criteria is ignored.
