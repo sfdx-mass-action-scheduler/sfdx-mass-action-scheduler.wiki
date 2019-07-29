@@ -32,4 +32,5 @@ A record that does not meet a workflow's rule criteria is ignored and so the rul
 ### Resources
 
 * [Workflow Rules](https://help.salesforce.com/articleView?id=customize_wf.htm&type=5) (documentation)
+* [Set the Criteria for Your Workflow Rule](https://help.salesforce.com/articleView?id=workflow_rules_define.htm&type=5) (documentation)
 * [Considerations for Automated Actions](https://help.salesforce.com/articleView?id=customize_automatedactions_considerations.htm&type=5) (documentation)
