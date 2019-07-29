@@ -11,5 +11,5 @@ Flexible options for scheduling when a configuration runs.
 |---------------------------|-------------|
 | **On Demand**             | Run manually from the configuration record via a button |
 | **Simple Schedules**      | Easily pick the hours, days, and months to run repeatedly |
-| **Cron Expressions**      | Custom scheduling needs that require a cron expression |
+| **Cron Expressions**      | Advanced scheduling using cron expressions |
 | **Advanced Techniques**   | Run a configuration from Process Builder, Flow, or Apex |
