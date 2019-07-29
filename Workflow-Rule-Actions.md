@@ -18,8 +18,9 @@ Automate workflow rules to run on your schedule, not only when records are creat
 when a record is created, every time a record is updated, or only when a record is updated to subsequently meet the rule criteria --
 is ignored by Mass Action Scheduler. This is because your are explicitly scheduling when the Workflow Rules fire.
 
-When a Workflow Rule does fire, the <b>Rule Criteria</b> determines whether or not the immediate or time-dependent workflow actions will also fire.
-A record that does not meet a workflow's rule criteria is ignored.
+<b>Rule Criteria</b> comes into play once a Workflow Rule does fire.
+The rule criteria determines whether or not the immediate or time-dependent workflow actions will also fire.
+A record that does not meet a workflow's rule criteria is ignored and so the rule's actions won't fire for that record either.
 
 ![Workflow Rule Criteria](images/actions-choose-workflow-rules-criteria.png)
 
