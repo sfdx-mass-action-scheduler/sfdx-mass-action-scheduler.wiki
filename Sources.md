@@ -11,10 +11,10 @@ Sources
 
 | Source Type | When to Use |
 |-------------|-------------|
-| [**List Views**][source-list-views] | Simple filters. <br> Up to 50 million records. |
-| [**Reports**][source-reports]       | Complex filters, such as cross-object filters. <br> Up to 10 thousand records. |
-| [**SOQL**][source-soql]             | You know exactly what you want to query and don't want to create a list view or report. <br> Up to 50 million records. |
-| [**Apex**][source-apex]             | Bring your own class that implements `Iterable<Map<String, Object>>`. Handy if your data is derived from multiple queries or you need to make http callouts to external web services or other custom logic. <br> Up to 50 million records. |
+| [**List Views**][source-list-views] | <p>Simple filters.</p> <p>Up to 50 million records.</p> |
+| [**Reports**][source-reports]       | <p>Complex filters, such as cross-object filters.</p> <p>Up to 10 thousand records.</p> |
+| [**SOQL**][source-soql]             | <p>You know exactly what you want to query.</p> <p>You don't want to create a list view or report.<p> <p>Up to 50 million records.</p> |
+| [**Apex**][source-apex]             | <p>Bring your own class that implements `Iterable<Map<String, Object>>`.</p> <p>Handy if your data is derived from multiple queries or you need to make http callouts to external web services or other custom logic.</p> <p>Up to 50 million records.</p> |
 
 ## What if my action doesn't require a data source?
 
