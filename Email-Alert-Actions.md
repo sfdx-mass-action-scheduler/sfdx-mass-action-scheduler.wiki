@@ -11,7 +11,7 @@ Automate email alerts to send emails to users, contacts, and leads.
 ### Best Practices
 
 * On the [Field Mapping](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step, choose a field from your [data source](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) that contains a record id that is the same object the email alert is for.
-* Name or describe your email alert and template something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete the email alert and template without considering the impact.
+* Name or describe your email alert and template something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
 

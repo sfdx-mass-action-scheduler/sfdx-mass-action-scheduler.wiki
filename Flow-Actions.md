@@ -18,7 +18,7 @@ Use Flow Builder to declaratively automate your business logic.
 ### Best Practices
 * Activate your flows. Only active flows will be selectable.
 * Use a naming convention to help you distinguish your autolaunched flows from your invocable processes. For example, adding the word "Flow" to the names of your flows (e.g. "My Account Flow") and the word "Process" to the names of your processes (e.g. "Account Process").
-* Describe your flows in a way that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete the flows without considering the impact.
+* Describe your flows in a way that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
 * [Automate Your Business Processes with Lightning Flow](https://trailhead.salesforce.com/en/content/learn/trails/automate_business_processes) (Trailhead)

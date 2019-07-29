@@ -26,7 +26,7 @@ A record that does not meet a workflow's rule criteria is ignored and so the rul
 
 ### Best Practices
 
-*
+* Name or describe your workflow rules and workflow actions something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
 
