@@ -4,18 +4,25 @@ Anonymous Apex
 
 ---
 
-Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
-
-Also, you might find [this conversation](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/102) helpful, too.
+Execute Apex code without deploying it to the org.
 
 ![Choose Anonymous Apex Action](images/actions-choose-anon-apex.png)
 
-<!--
-  https://success.salesforce.com/0D53A00004RVXWq
-  Discuss limitations and how to workaround them.
-  Be more transparent about how the apex script is combined with the source records.
+### Limits
 
-  Continue to explore if there's a way to do this that doesn't require
-  inlining the source records into the REST API URL:
-  https://salesforce.stackexchange.com/questions/167546/developer-console-execute-anonymous-http-code414
--->
+* The SOAP API supports Apex scripts up to 32,000 bytes. Scripts larger than that fail with a "Script too large" exception.
+* To make the source data available to your script, it is inlined into your script. The JSON serialization of the source records counts towards the 32,000 byte limit.
+
+If you receive the "Script too large" exception, you can:
+  - Reduce the Batch Size on the Mass Action Configuration record
+  - Reduce the amount of anonymous Apex code in your script
+  - Move parts or all of your anonymous Apex code to deployed classes in the org
+
+### Best Practices
+
+* The [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) should have the [Author Apex](https://help.salesforce.com/articleView?id=000335280&language=en_US&type=1&mode=1) permission.
+* To mitigate the "Script too large" limits, avoid long text area fields in your [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources).
+
+### Resources
+
+* [Anonymous Blocks](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_anonymous_block.htm) (documentation)
