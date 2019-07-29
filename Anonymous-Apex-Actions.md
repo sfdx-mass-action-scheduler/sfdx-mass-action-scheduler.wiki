@@ -8,7 +8,7 @@ Execute Apex code without deploying it to the org.
 
 ![Choose Anonymous Apex Action](images/actions-choose-anon-apex.png)
 
-### Limits
+### Data Limits
 
 * The SOAP API supports Apex scripts up to 32,000 bytes. Scripts larger than that fail with a "Script too large" exception.
 * To make the source data available to your script, it is inlined into your script. The JSON serialization of the source records counts towards the 32,000 byte limit.
