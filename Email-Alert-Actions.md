@@ -4,7 +4,15 @@ Email Alerts
 
 ---
 
-Documentation coming soon! Until then, please refer to in-app tooltips and the Path component's coaching.
+Automate email alerts to send emails to users, contacts, and leads.
 
 ![Choose Email Alert Action](images/actions-choose-email-alert.png)
 
+### Best Practices
+
+* Ensure your [data source](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) contains a record id that is the same object the email alert is for.
+* Name or describe your email alert and template something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete the email alert and template without considering the impact.
+
+### Resources
+
+* [Email Alert Actions](https://help.salesforce.com/articleView?id=customize_wfalerts.htm&type=5) (documentation)
