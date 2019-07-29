@@ -23,6 +23,7 @@ or the data you want to get isn't supported by list views or reports.
   * For example, consider the query `SELECT COUNT(Id) RecordCount, Type FROM Account GROUP BY Type`. Without the `RecordCount` alias then only the `Type` field would be available on the Field Mappings step.
 
 ### Resources
+
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Write SOQL Queries](https://trailhead.salesforce.com/en/content/learn/modules/apex_database/apex_database_soql) (Trailhead)
 * [Salesforce Object Query Language](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql.htm) (documentation)

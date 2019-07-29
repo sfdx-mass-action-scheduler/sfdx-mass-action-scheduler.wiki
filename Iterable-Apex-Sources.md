@@ -20,6 +20,7 @@ For example, if you need to make multiple SOQL queries, apply complex data filte
 * The **value** of the map that your custom iterator returns is the "field value" passed to your [target action](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) per any field mappings.
 
 ### Resources
+
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Apex Custom Iterators](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_iterable.htm) (documentation)
 * [How Does Apex Class Security Work?](https://help.salesforce.com/articleView?id=code_package_security.htm&type=5) (documentation)

@@ -22,6 +22,7 @@ Reports are powerful and support complex filter criteria like [Cross Filters](ht
 * Include a field that serves as a unique identifier for each row in the report, such as the record's `Id` field.
 
 ### Resources
+
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Reports & Dashboards for Lightning Experience](https://trailhead.salesforce.com/content/learn/modules/lex_implementation_reports_dashboards?trail_id=lex_admin_implementation) (Trailhead)
 * [Create Reports and Dashboards for Sales and Marketing Managers](https://trailhead.salesforce.com/content/learn/projects/create-reports-and-dashboards-for-sales-and-marketing-managers?trail_id=learn-admin-essentials) (Trailhead)

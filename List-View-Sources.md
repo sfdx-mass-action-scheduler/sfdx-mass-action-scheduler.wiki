@@ -19,6 +19,7 @@ List Views are easy to create and support simple filter criteria.
 * Name your list views something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
+
 * [Data Security](https://trailhead.salesforce.com/content/learn/modules/data_security) (Trailhead)
 * [Create and Customize List Views](https://trailhead.salesforce.com/content/learn/modules/lex_customization/lex_customization_list?trail_id=lex_admin_implementation) (Trailhead)
 * [Customize Your Data View](https://help.salesforce.com/articleView?id=listviews_parent.htm&type=5) (documentation)

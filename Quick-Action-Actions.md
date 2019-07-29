@@ -27,6 +27,7 @@ Quick Actions are a simple way to create or update records without using Data Lo
 * Name or describe your quick action something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
+
 * [Empower Your Users with Quick Actions](https://trailhead.salesforce.com/en/content/learn/modules/lex_customization/lex_customization_actions) (Trailhead)
 * [Quick Actions](https://help.salesforce.com/articleView?id=actions_overview.htm&type=5) (documentation)
 * [Object-Specific Actions](https://help.salesforce.com/articleView?id=actions_overview_object_specific.htm&type=5) (documentation)
