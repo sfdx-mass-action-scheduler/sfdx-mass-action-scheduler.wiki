@@ -4,6 +4,8 @@ Invocable Apex
 
 ---
 
+Automate invoking Apex with invocable methods and variables.
+
 ![Choose Invocable Apex Action](images/actions-choose-invocable-apex.png)
 
 ### You Must Use Invocable Variables
