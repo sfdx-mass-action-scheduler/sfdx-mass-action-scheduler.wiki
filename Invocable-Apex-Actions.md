@@ -98,6 +98,7 @@ public with sharing class MyInvocableClass {
 
 ### Best Practices
 
+* Ensure your Apex class is [shared)[https://help.salesforce.com/articleView?id=perm_sets_setting_apex_access.htm&type=5] with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
 * Define an `@InvocableVariable` per field you want mappable on the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
 * Provide a `label` and `description` in your `@InvocableMethod` and `@InvocableVariable` annotations to provide user-friendly text of the action and available inputs.
 
