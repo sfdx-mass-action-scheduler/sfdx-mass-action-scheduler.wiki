@@ -26,8 +26,10 @@ A record that does not meet a workflow's rule criteria is ignored and so the rul
 
 ### Best Practices
 
+* If you have multiple active workflow rules whose rule criteria match your source records but you only want a subset of those workflow rules to fire, then you will need to either deactivate the unwanted rules or modify the desired rules criteria. The [Salesforce API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/resources_process_rules.htm) does not support running specific workflow rules, which is why Mass Action Scheduler doesn't provide the option to choose specific rules.
 * Name or describe your workflow rules and workflow actions something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources
 
 * [Workflow Rules](https://help.salesforce.com/articleView?id=customize_wf.htm&type=5) (documentation)
+* [Considerations for Automated Actions](https://help.salesforce.com/articleView?id=customize_automatedactions_considerations.htm&type=5) (documentation)
