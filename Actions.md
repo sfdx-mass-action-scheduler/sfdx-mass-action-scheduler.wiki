@@ -11,13 +11,13 @@ Actions
 
 | Actions | Supported Types |
 |---------|-----------------|
-| [**Process Builder**][action-process-builder] | Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm), not when a record is created or updated. |
-| [**Flows**][action-flows]                     | Autolaunched flows. Flows that [don't require user interaction](https://help.salesforce.com/articleView?id=vpm_admin_flow_type.htm). No screen elements. |
-| [**Quick Actions**][action-quick-actions]     | Create a Record, Update a Record, and Log a Call types. |
-| [**Email Alerts**][action-email-alerts]       | All |
-| [**Workflow Rules**][action-workflow-rules]   | Active rules. |
-| [**Invocable Apex**][action-invocable-apex]   | Classes annotated with [@InvocableMethod](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_InvocableMethod.htm). |
-| [**Anonymous Apex**][action-anonymous-apex]   | [Anonymous blocks](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_anonymous_block.htm).
+| [**Process Builder**][action-process-builder] | <p>Processes that start when [invoked by another process](https://help.salesforce.com/articleView?id=process_start.htm), not when a record is created or updated.</p> |
+| [**Flows**][action-flows]                     | <p>Autolaunched flows.</p> <p>Flows that [don't require user interaction](https://help.salesforce.com/articleView?id=vpm_admin_flow_type.htm).</p> <p>No screen elements.</p> |
+| [**Quick Actions**][action-quick-actions]     | <p>Create a Record, Update a Record, and Log a Call types.</p> |
+| [**Email Alerts**][action-email-alerts]       | <p>All</p> |
+| [**Workflow Rules**][action-workflow-rules]   | <p>Active rules.</p> |
+| [**Invocable Apex**][action-invocable-apex]   | <p>Classes annotated with [@InvocableMethod](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_classes_annotation_InvocableMethod.htm).</p> |
+| [**Anonymous Apex**][action-anonymous-apex]   | <p>[Anonymous blocks](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_anonymous_block.htm).</p> |
 
 <!-- REFERENCE LINKS -->
 
