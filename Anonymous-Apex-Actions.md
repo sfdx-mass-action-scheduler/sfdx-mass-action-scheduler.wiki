@@ -26,4 +26,7 @@ If you receive the "Script too large" exception, you can:
 
 ### Resources
 
+* [Apex Basics & Database](https://trailhead.salesforce.com/en/content/learn/modules/apex_database) (Trailhead)
+* [Build Apex Coding Skills](https://trailhead.salesforce.com/en/content/learn/trails/build-apex-coding-skills) (Trailhead)
+* [Apex Developer Guide](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_dev_guide.htm) (documentation)
 * [Anonymous Blocks](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_anonymous_block.htm) (documentation)
