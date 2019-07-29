@@ -28,3 +28,6 @@ Use Flow Builder to declaratively automate your business logic.
 * [MVP Jennifer Lee's Blog](https://jenwlee.wordpress.com/)
 * [MVP David Litton's Blog](https://salesforcesidekick.com/)
 * [Unofficial  SF](https://unofficialsf.com)
+* [Automation Hour Webinars](https://www.youtube.com/channel/UCt4EKQTEwYubPF3-LxW2Bfg)
+* [Trailblazer Community: Salesforce Automation](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9300000001rzc)
+* [Trailblazer Community: Lightning Flow Discussions](https://success.salesforce.com/_ui/core/chatter/groups/GroupProfilePage?g=0F9300000001omi)
