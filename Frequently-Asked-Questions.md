@@ -19,7 +19,8 @@ Frequently Asked Questions
 * [If I schedule an action that updates the records, do my other Process Builders, Workflow Rules, Apex Triggers, etc. fire like normal?](#if-i-schedule-an-action-that-updates-the-records-do-my-other-process-builders-workflow-rules-apex-triggers-etc-fire-like-normal)
 * [I don't see SOQL as a Source Type option.](#i-dont-see-soql-as-a-source-type-option)
 * [I don't see Apex as a Source Type option.](#i-dont-see-apex-as-a-source-type-option)
-* [LC_API: Timeout trying to establish connection to iframe](#lc_api-timeout-trying-to-establish-connection-to-iframe)
+* [Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe](#lc_api-timeout-trying-to-establish-connection-to-iframe)
+* [Error Getting Mass Action Configuration: Cannot assign read only property 'then' of object](#error-getting-mass-action-configuration-cannot-assign-read-only-property-then-of-object)
 * [Error: System.CalloutException: Callout loop not allowed](#error-systemcalloutexception-callout-loop-not-allowed)
 * [Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow](#error-systemhttpresponsestatusbad-request-statuscode400--an-error-occurred-when-trying-to-start-a-flow)
 * [Error: System.HttpResponse[Status=Moved Permanently, StatusCode=301] ... An error occurred when trying to start a flow](#error-systemhttpresponsestatusmoved-permanently-statuscode301--an-error-occurred-when-trying-to-start-a-flow)
@@ -139,7 +140,7 @@ Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx
 Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1#query-data-the-way-you-want-with-new-apex-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
-## LC_API: Timeout trying to establish connection to iframe
+## Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe
 
 ![screen shot](images/faq-timeout-error-iframe.png)
 
