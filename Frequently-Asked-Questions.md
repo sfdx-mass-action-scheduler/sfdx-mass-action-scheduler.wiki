@@ -152,6 +152,21 @@ Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx
     - `LC_VisualforceDomainPage`
 
 
+## Error Getting Mass Action Configuration: Cannot assign read only property 'then' of object
+
+![screen shot](images/faq-cannot-assign-readonly-property-error.png)
+
+This error can occur if [Freeze JavaScript Prototypes](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/security_freeze_prototypes.htm) is enabled.
+
+1. From Setup, enter `Session` in the Quick Find box, and then select **Session Settings**.
+2. Deselect the checkbox for "Freeze JavaScript Prototypes". 
+3. Click **Save**.
+
+What is happening is that when Freeze JavaScript Prototypes is enabled then
+the app is unable to use native [Promises](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/js_promises.htm) and set the `then` action.
+I imagine this is a regression in Salesforce as of the Winter '20 release as this was not an issue previously.
+
+
 ## Error: System.CalloutException: Callout loop not allowed
 
 This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/22).
