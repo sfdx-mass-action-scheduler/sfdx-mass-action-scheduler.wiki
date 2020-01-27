@@ -10,7 +10,7 @@ Upgrading to Release 2.4
 
 This is a bug fix release, no new features were added.
 
-However, I am confident that I've finally squashed the long-standing bugs that would intermittently cause:
+However, I'm confident that I've finally squashed the bugs that would intermittently cause:
 
 * [Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-timeout-trying-to-establish-connection-to-iframe)
 * [Error Getting Mass Action Configuration: Cannot assign read only property 'then' of object](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-cannot-assign-read-only-property-then-of-object).
