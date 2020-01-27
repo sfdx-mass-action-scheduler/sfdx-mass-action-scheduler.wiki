@@ -43,6 +43,7 @@ Release Notes
 [test-pkg-1.6]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz
 
 [release-notes-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues
+[release-notes-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.4
 [release-notes-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.3
 [release-notes-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2
 [release-notes-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1
@@ -50,12 +51,14 @@ Release Notes
 [release-notes-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6
 
 [source-code-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/tree/develop
+[source-code-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.4
 [source-code-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.3
 [source-code-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2
 [source-code-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1
 [source-code-2.0]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0
 [source-code-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6
 
+[closed-issues-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/9?closed=1
 [closed-issues-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/8?closed=1
 [closed-issues-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/7?closed=1
 [closed-issues-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/6?closed=1
