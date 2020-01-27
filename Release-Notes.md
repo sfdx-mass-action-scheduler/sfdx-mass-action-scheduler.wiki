@@ -10,6 +10,7 @@ Release Notes
 |---------------|--------------|-----------------|-------------|---------------|
 | [Backlog][release-notes-roadmap] | TBD | TBD | [Branch develop][source-code-roadmap] | TBD |
 | [Release 2.4][release-notes-2.4] | Jan 26, 2020 | [Production][prod-pkg-2.4], [Sandbox][test-pkg-2.4]
+<br>`04tf4000004EyTb` | [Tag 2.4][source-code-2.4] | [Report][closed-issues-2.4] |
 | [Release 2.3.2][release-notes-2.3] | Jul 21, 2019 | [Production][prod-pkg-2.3], [Sandbox][test-pkg-2.3]<br>`04tf40000047t5i` | [Tag 2.3][source-code-2.3] | [Report][closed-issues-2.3] |
 | [Release 2.2][release-notes-2.2] | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2]<br>`04tf4000004MdAC` | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
 | [Release 2.1][release-notes-2.1] | Feb 03, 2019 | [Production][prod-pkg-2.1], [Sandbox][test-pkg-2.1]<br>`04tf4000004IvKs` | [Tag 2.1][source-code-2.1] | [Report][closed-issues-2.1] |
