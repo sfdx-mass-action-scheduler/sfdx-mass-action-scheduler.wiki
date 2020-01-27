@@ -9,6 +9,7 @@ Release Notes
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
 | [Backlog][release-notes-roadmap] | TBD | TBD | [Branch develop][source-code-roadmap] | TBD |
+| [Release 2.4][release-notes-2.4] | Jan 26, 2020 | [Production][prod-pkg-2.4], [Sandbox][test-pkg-2.4]
 | [Release 2.3.2][release-notes-2.3] | Jul 21, 2019 | [Production][prod-pkg-2.3], [Sandbox][test-pkg-2.3]<br>`04tf40000047t5i` | [Tag 2.3][source-code-2.3] | [Report][closed-issues-2.3] |
 | [Release 2.2][release-notes-2.2] | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2]<br>`04tf4000004MdAC` | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
 | [Release 2.1][release-notes-2.1] | Feb 03, 2019 | [Production][prod-pkg-2.1], [Sandbox][test-pkg-2.1]<br>`04tf4000004IvKs` | [Tag 2.1][source-code-2.1] | [Report][closed-issues-2.1] |
@@ -22,6 +23,9 @@ Release Notes
 > On the package install page you may see a [warning about installing a "Non-Salesforce Application"](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#why-do-i-see-a-warning-about-installing-a-non-salesforce-application). That is because I'm not a registered partner on the AppExchange. I'm simply offering a managed package as a convenient way for you to install my app in your org. You also have the option to deploy the [unpackaged source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code), but then you're responsible for updating the Apex unit tests to ensure they pass in your org.
 
 <!-- REFERENCE LINKS -->
+
+[prod-pkg-2.4]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTb
+[test-pkg-2.4]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTb
 
 [prod-pkg-2.3]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t5i
 [test-pkg-2.3]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000047t5i
