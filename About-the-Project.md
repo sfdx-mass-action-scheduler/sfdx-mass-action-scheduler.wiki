@@ -1,4 +1,4 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
 About the Project
 
 ---
@@ -22,8 +22,8 @@ I'm sure you will think of all kinds of ideas how you can use this app. Here are
 * Create "infinite" flows that continuously loop on a schedule
 * Perform field updates without exporting or importing data
 
-Explore the [examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) page for walkthroughs of some of these ideas.
+Explore the [examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Examples) page for walkthroughs of some of these ideas.
 
 ### 😎 Next Steps
 
-Explore the many [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
+Explore the many [data sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
