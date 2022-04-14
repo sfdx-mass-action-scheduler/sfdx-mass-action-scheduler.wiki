@@ -1,4 +1,4 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
 Sources
 
 ---
@@ -18,11 +18,11 @@ Sources
 
 ## What if my action doesn't require a data source?
 
-Sometimes you just want to run an action on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a data source, such as [SOQL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources), that always returns exactly one record, such as the query `SELECT Id FROM Organization LIMIT 1`, and so your action will be executed exactly once on your desired [schedule](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling).
+Sometimes you just want to run an action on a schedule and you don't need any data inputs from a list view, report, etc. However, Mass Action Scheduler requires a data source. A workaround is to use a data source, such as [SOQL](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/SOQL-Sources), that always returns exactly one record, such as the query `SELECT Id FROM Organization LIMIT 1`, and so your action will be executed exactly once on your desired [schedule](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Scheduling).
 
 <!-- REFERENCE LINKS -->
 
-[source-list-views]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/List-View-Sources
-[source-reports]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Report-Sources
-[source-soql]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/SOQL-Sources
-[source-apex]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Iterable-Apex-Sources
+[source-list-views]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/List-View-Sources
+[source-reports]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Report-Sources
+[source-soql]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/SOQL-Sources
+[source-apex]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Iterable-Apex-Sources

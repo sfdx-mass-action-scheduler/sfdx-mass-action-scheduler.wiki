@@ -1,6 +1,6 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
-[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Examples) >
 Sync External Data with Apex and Flow
 
 ---
@@ -8,7 +8,7 @@ Sync External Data with Apex and Flow
 This example uses Apex source type to make an http callout to the https://th-superbadge-apex.herokuapp.com web service and pass each equipment in the JSON array to a Flow.
 
 ---
-> For the full source code of this example with read-to-go Apex class, Flow, and test data, see [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository.
+> For the full source code of this example with read-to-go Apex class, Flow, and test data, see [sfdx-mass-action-scheduler-pkg-test](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler-pkg-test) repository.
 ---
 
 First, create a Remote Site Setting to allow callouts to our endpoint.
@@ -37,7 +37,7 @@ global with sharing class MyIterable implements Iterable<Map<String, Object>> {
      * that returns a class that implements the Iterator interface.
      * What iterator implementation you provide is completely up to you.
      * In this example, we return an instance of the inner-class MyIterator.
-     */ 
+     */
     public Iterator<Map<String, Object>> iterator() {
         return (Iterator<Map<String, Object>>) new MyIterator();
     }
@@ -99,6 +99,6 @@ Fourth, create a Mass Action Configuration record that ties the source and targe
 
 ![screen shot](images/example-apex-to-flow-fieldmapping.png)
 
-In the [sfdx-mass-action-scheduler-pkg-test](https://github.com/douglascayers-org/sfdx-mass-action-scheduler-pkg-test) repository, the provided Flow creates a Task record per equipment JSON element.
+In the [sfdx-mass-action-scheduler-pkg-test](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler-pkg-test) repository, the provided Flow creates a Task record per equipment JSON element.
 
 ![screen shot](images/example-apex-to-flow-tasks.png)

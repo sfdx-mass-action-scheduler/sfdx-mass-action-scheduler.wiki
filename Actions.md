@@ -1,4 +1,4 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
 Actions
 
 ---
@@ -21,10 +21,10 @@ Actions
 
 <!-- REFERENCE LINKS -->
 
-[action-process-builder]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Process-Builder-Actions
-[action-flows]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Flow-Actions
-[action-quick-actions]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Quick-Action-Actions
-[action-email-alerts]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Email-Alert-Actions
-[action-workflow-rules]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Workflow-Rule-Actions
-[action-invocable-apex]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Invocable-Apex-Actions
-[action-anonymous-apex]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Anonymous-Apex-Actions
+[action-process-builder]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Process-Builder-Actions
+[action-flows]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Flow-Actions
+[action-quick-actions]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Quick-Action-Actions
+[action-email-alerts]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Email-Alert-Actions
+[action-workflow-rules]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Workflow-Rule-Actions
+[action-invocable-apex]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Invocable-Apex-Actions
+[action-anonymous-apex]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Anonymous-Apex-Actions

@@ -1,12 +1,12 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Support](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Support) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Support](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Support) >
 Frequently Asked Questions
 
 ---
 
-> :bangbang: If troubleshooting an issue, make sure you've [upgraded to the latest version](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) to ensure you have the latest bug fixes. 
+> :bangbang: If troubleshooting an issue, make sure you've [upgraded to the latest version](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) to ensure you have the latest bug fixes.
 
-* [What magic enables such awesomeness?!](#what-magic-enables-such-awesomeness) 
+* [What magic enables such awesomeness?!](#what-magic-enables-such-awesomeness)
 * [Why do I see a warning about installing a "Non-Salesforce Application"?](#why-do-i-see-a-warning-about-installing-a-non-salesforce-application)
 * [When would I use a Named Credential?](#when-would-i-use-a-named-credential)
 * [What user do the actions run as?](#what-user-do-the-actions-run-as)
@@ -43,14 +43,14 @@ All this is made possible by the [Salesforce Actions API](https://developer.sale
 
 Salesforce displays this warning any time you try to install a managed package that is not registered through the [AppExchange Partner Program](https://trailhead.salesforce.com/content/learn/modules/isvforce_basics?trail_id=isv_developer_beginner). I have not registered with the AppExchange, though completing the [Security Review](https://trailhead.salesforce.com/en/content/learn/modules/sf_partner_community?trail_id=isv_developer_beginner) is on my todo list.
 
-Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/douglascayers-org/sfdx-mass-action-scheduler#-install-source-code) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
+Mass Action Scheduler is a free and open source application. You may [download, review, and deploy the code from GitHub](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler#-install-source-code) if you prefer. I provide a managed package option as an easier way to install the app. If you trust me, then select the option "I acknowledge that I’m installing a Non-Salesforce Application that is not authorized for distribution as part of Salesforce’s AppExchange Partner Program." and click Install/Upgrade.
 
 ![screen shot](images/non-salesforce-appexchange-alert.png)
 
 
 ## When would I use a Named Credential?
 
-Starting in [version 2.0](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0), Named Credentials are optional.
+Starting in [version 2.0](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0), Named Credentials are optional.
 
 [Named Credentials](https://help.salesforce.com/articleView?id=named_credentials_about.htm&type=5) allow you to specify the context user when actions occur via the Salesforce API.
 
@@ -59,13 +59,13 @@ The user you log in with is the "context user" for those operations which determ
 Similarly, the Mass Action Scheduler app will log in to the Salesforce API as a user to run Process Builder, Flow, Quick Actions, etc. operations too.
 
 By default, actions configured with Mass Action Scheduler are performed as the user who last activated them or ran them on demand.
-To [specify a different context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials), such as an integration user or automation user, create a Named Credential and update your Mass Action Configuration record to use it.
+To [specify a different context user](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials), such as an integration user or automation user, create a Named Credential and update your Mass Action Configuration record to use it.
 
 
 ## What user do the actions run as?
 
 The context user that the Process Builder, Flow, Quick Actions, Email Alerts, Workflow Rules, and Apex run as is determined by the user who last activates the configuration, or who runs it manually, or by the
-**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly [create and use Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) that use non-admin credentials.
+**Named Credential** chosen when creating the Mass Action Configuration. Generally, you may want this to be an admin user but you can certainly [create and use Named Credentials](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) that use non-admin credentials.
 
 
 ## What to do when an admin user becomes inactive?
@@ -132,21 +132,21 @@ if you had created, updated, or deleted the records manually with Data Loader or
 
 ## I don't see SOQL as a Source Type option.
 
-Please [add the `SOQL` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
+Please [add the `SOQL` picklist value](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0#query-data-the-way-you-want-with-new-soql-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
 ## I don't see Apex as a Source Type option.
 
-Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1#query-data-the-way-you-want-with-new-apex-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
+Please [add the `Apex` picklist value](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1#query-data-the-way-you-want-with-new-apex-source-type) to the "Source Type" field of the "Mass Action Configuration" object.
 
 
 ## Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe
 
 ![screen shot](images/faq-timeout-error-iframe.png)
 
-[This error](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/93) may be due to various reasons, be sure to have done the following:
+[This error](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/93) may be due to various reasons, be sure to have done the following:
 
-* [Allow IFraming of Visualforce Pages with Clickjack Protection](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites#3-allow-iframing-of-visualforce-pages-with-clickjack-protection)
+* [Allow IFraming of Visualforce Pages with Clickjack Protection](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Prerequisites#3-allow-iframing-of-visualforce-pages-with-clickjack-protection)
 * Add the same Visualforce domains for clickjack protection to the **Security | CORS** menu in Setup according to [Use CORS to Access Salesforce Resources from Web Browsers](https://help.salesforce.com/articleView?id=extend_code_cors.htm&type=5).
 * Ensure the users encountering the issue have been assigned access to the Visualforce pages shipped with Mass Action Scheduler.
     - `LC_APIPage`
@@ -160,7 +160,7 @@ Please [add the `Apex` picklist value](https://github.com/douglascayers-org/sfdx
 This error can occur if [Freeze JavaScript Prototypes](https://developer.salesforce.com/docs/atlas.en-us.lightning.meta/lightning/security_freeze_prototypes.htm) is enabled.
 
 1. From Setup, enter `Session` in the Quick Find box, and then select **Session Settings**.
-2. Deselect the checkbox for "Freeze JavaScript Prototypes". 
+2. Deselect the checkbox for "Freeze JavaScript Prototypes".
 3. Click **Save**.
 
 What is happening is that when Freeze JavaScript Prototypes is enabled then
@@ -170,21 +170,21 @@ I imagine this is a regression in Salesforce as of the Winter '20 release as thi
 
 ## Error: System.CalloutException: Callout loop not allowed
 
-This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/22).
+This is a Salesforce Known Issue and limitation. See [Unable to Run Flows That Make Callouts](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/22).
 
 
 ## Error: System.HttpResponse[Status=Bad Request, StatusCode=400] ... An error occurred when trying to start a flow
 
 Ensure the user represented by the Named Credential used by the Mass Action Configuration has **Force.com Flow User** checked on their user record.
 
-Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites).
+Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Prerequisites).
 
 Please check if the admin who last activated the process or flow received an [error email](https://developer.salesforce.com/docs/atlas.en-us.salesforce_vpm_guide.meta/salesforce_vpm_guide/vpm_troubleshoot_email.htm) which may include more details to help troubleshoot.
 
 
 ## Error: System.HttpResponse[Status=Moved Permanently, StatusCode=301] ... An error occurred when trying to start a flow
 
-Usually means there is a problem with the chosen `Named Credential` authenticating to Salesforce. Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites).
+Usually means there is a problem with the chosen `Named Credential` authenticating to Salesforce. Please check that the `Connected App`, `Auth. Provider`, and `Named Credential` are configured correctly per the [instructions in the wiki](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Prerequisites).
 
 
 ## Error: This app can't be installed (managed package installation)
@@ -202,5 +202,5 @@ Ensure the user represented by the Named Credential used by the Mass Action Conf
 
 ## My question isn't answered here, how can I contact you about my question or feature request?
 
-Please review the [project issue tracker](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues?utf8=%E2%9C%93&q=is%3Aissue) as your question may have already been asked/answered there and just hasn't made it to the FAQ yet.
-If you don't find what you're looking for please ask your question or request a feature by opening a new [issue](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues). Thank you!
+Please review the [project issue tracker](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues?utf8=%E2%9C%93&q=is%3Aissue) as your question may have already been asked/answered there and just hasn't made it to the FAQ yet.
+If you don't find what you're looking for please ask your question or request a feature by opening a new [issue](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues). Thank you!

@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) >
 Upgrading to Release 2.1
 
 ---
@@ -24,7 +24,7 @@ Before upgrading, if you have actively scheduled configurations then you may nee
 
 ## Query Data The Way You Want With New Apex Source Type
 
-Closes [#4](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/4)
+Closes [#4](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/4)
 
 The Apex Source Type supports classes that implement `Iterable<Map<String, Object>>` and is an advanced technique that gives you full control over the source data to process.
 
@@ -39,7 +39,7 @@ To use the new Apex Source Type, ensure the "Source Type" picklist of the "Mass 
 
 ## Use More Powerful Filters In Your SOQL Queries
 
-Closes [#67](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/67)
+Closes [#67](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/67)
 
 Craft more powerful queries now that the SOQL Source Type supports equality operators like `<`, `<=`, `>`, `>=`, and literal and relative date filters.
 
@@ -60,9 +60,9 @@ SELECT Id FROM Opportunity WHERE CloseDate < YESTERDAY
 
 ## True is True and False is False when Mapping Fields From Reports
 
-Closes [#64](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/64),
-       [#41](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/41),
-       [47](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/47)
+Closes [#64](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/64),
+       [#41](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/41),
+       [47](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/47)
 
 Previously, some people would receive an error if their configuration used a Report Source Type and mapped checkbox, date, or currency fields. For example, an error log would include `value not of required type: false` when mapping a checkbox field from a Report to a Flow input variable of type Boolean.
 
@@ -71,7 +71,7 @@ In this release, the correct underlying source values and data types of report c
 
 ## Assign Field Mappings Quicker With Sorted Options
 
-Closes [#66](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/66)
+Closes [#66](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/66)
 
 Find and assign field mappings quicker and easier now that the source and target options are sorted alphabetically.
 

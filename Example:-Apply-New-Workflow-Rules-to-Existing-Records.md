@@ -1,6 +1,6 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
-[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Examples) >
 Apply New Workflow Rules to Existing Records
 
 ---
@@ -14,7 +14,7 @@ Regardless, you now need to have existing records reprocessed so that the approp
 
 The traditional approach involves exporting the existing records from Salesforce then re-importing them to cause an "update" so the Workflow Rules run. That's no fun :( Using Data Loader you need to have your computer on the whole time and maintain good internet connectivity. This can really put a hamper on your plans if you're trying to leave the office.
 
-With Mass Action Scheduler you can reprocess those Workflow Rules on your existing records without exporting or importing any data. Everything happens in Salesforce even if you close your browser, shutdown the computer, and head out to meet your friends for dinner 👍 
+With Mass Action Scheduler you can reprocess those Workflow Rules on your existing records without exporting or importing any data. Everything happens in Salesforce even if you close your browser, shutdown the computer, and head out to meet your friends for dinner 👍
 
 Instructions
 ------------

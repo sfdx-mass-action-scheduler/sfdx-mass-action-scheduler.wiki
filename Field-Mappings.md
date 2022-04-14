@@ -1,4 +1,4 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
 Field Mappings
 
 ---
@@ -9,7 +9,7 @@ Map source fields as inputs to the target action.
 
 ### Don't see the Source Field you're looking for?
 
-* Confirm the field is included in your [data source](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources).
+* Confirm the field is included in your [data source](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources).
 * Ensure that your user has [read object and field permissions](https://trailhead.salesforce.com/content/learn/modules/data_security?trail_id=security).
 * If using a Named Credential, ensure that user also has appropriate object and field permissions.
 * If using SOQL, alias the aggregate functions. Aggregate functions like `COUNT`, `MIN`, `MAX`, `AVG`, `SUM` and others must be [aliased](https://developer.salesforce.com/docs/atlas.en-us.soql_sosl.meta/soql_sosl/sforce_api_calls_soql_select_groupby_alias.htm) to be selectable in the Field Mappings step. For example, consider the query `SELECT COUNT(Id) RecordCount, Type FROM Account GROUP BY Type`. Without the **RecordCount** alias then only the **Type** field would be available on the Field Mappings step.

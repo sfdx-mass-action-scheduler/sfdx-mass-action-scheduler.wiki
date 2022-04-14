@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) >
 Upgrading to Release 2.0
 
 ---
@@ -56,7 +56,7 @@ To use the new SOQL Source Type, ensure the "Source Type" picklist of the "Mass 
 
 1. From Setup, click **Object Manager** then click **Mass Action Configuration**.
 2. Click **Fields & Relationships** then click **Source Type**.
-3. In the Values section, if `SOQL` is not an option then click **New**, type `SOQL`, then click **Save**. 
+3. In the Values section, if `SOQL` is not an option then click **New**, type `SOQL`, then click **Save**.
 
 
 ## Manual Is Now On-Demand

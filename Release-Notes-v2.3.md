@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) >
 Upgrading to Release 2.3
 
 ---
@@ -47,13 +47,13 @@ You may disable this setting after installing the package if you wish.
 
 ## Update Named Credential URLs to only be the My Domain with no path
 
-Closes [#103](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/103)
+Closes [#103](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/103)
 
 Mass Action Scheduler now uses [REST API](https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/) or [SOAP API](https://developer.salesforce.com/docs/atlas.en-us.api.meta/api/) when invoking different actions.
 For example, SOAP API is used instead of REST API for anonymous Apex scripts because the SOAP API supports larger script sizes.
 
 Therefore, the URL field of any Named Credentials you use with Mass Action Configuration records
-must be updated to only be your org's [My Domain URL](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Prerequisites#2-enable-my-domain)
+must be updated to only be your org's [My Domain URL](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Prerequisites#2-enable-my-domain)
 without any path afterwards because now the app dynamically determines the path for which API to invoke at runtime.
 
 For example, in versions prior to 2.3, a Named Credential's URL needed to be in the format `https://yourdomain.my.salesforce.com/services/data/<version>`.
@@ -62,14 +62,14 @@ In versions 2.3 or later, a Named Credential's URL needs to be in the format `ht
 Additionally, Named Credentials now require both the **Allow Merge Fields in HTTP Header** and **Allow Merge Fields in HTTP Body** options checked
 so that the oauth token can be included in the SOAP session header when the app invokes the SOAP API, such as to run anonymous Apex actions.
 
-Learn more about creating Named Credentials for Mass Action Scheduler in the [Specify the Running User via Named Credentials](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) page.
+Learn more about creating Named Credentials for Mass Action Scheduler in the [Specify the Running User via Named Credentials](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials) page.
 
 ![image](images/create-named-credential.png)
 
 
 ## Get greater insight to job runs with real-time Mass Action Logs
 
-Closes [#6](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/6), [#55](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/55), [#98](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/98)
+Closes [#6](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/6), [#55](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/55), [#98](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/98)
 
 In prior versions of the app, the Mass Action Logs object only contained records that represented when a batch job failed.
 Aside from monitoring the Apex Jobs page in Setup, there was no insight into a Mass Action Configuration's progress, success rate,
@@ -133,7 +133,7 @@ Learn more about In-App Notifications in the [Get #Buildspiration with Summer â€
 
 ## Write more SOQL queries with fewer parse errors
 
-Closes [#89](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/89), [#100](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/100), [#105](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/105)
+Closes [#89](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/89), [#100](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/100), [#105](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/105)
 
 For SOQL source type, when entering a SOQL query the **Validate SOQL Query** button has been removed and a much
 less rigid query parsing validation is performed. If you previously were unable to use a SOQL query
@@ -146,7 +146,7 @@ before automating them with Mass Action Scheduler.
 
 ## Query more data with SOQL query sources using lookup field relationships
 
-Closes [#106](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/106)
+Closes [#106](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/106)
 
 For SOQL source type, select fields from lookup and master-detail relationship fields in SOQL queries without the need of custom formulas.
 
@@ -164,7 +164,7 @@ ORDER BY Id
 
 ## Choose List Views more efficiently by choosing only from objects with them
 
-Closes [#104](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/104)
+Closes [#104](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/104)
 
 For List View source type, prior versions of the app listed all objects in the org regardless if an object had a
 SOQL-compliant list view eligible for selection. This would lead to users choosing an object then unable to choose a list view.
@@ -178,7 +178,7 @@ much easier for admins to choose the object and list view to use for their data 
 
 ## Receive fewer access restrictions as a non-Admin Mass Action Admin with a more complete permission set
 
-Closes [#96](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/96)
+Closes [#96](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/96)
 
 All Visualforce pages and Apex classes part of the Mass Action Scheduler package are now granted to the **Mass Action Admin** permission set.
 This resolves an "insufficient privileges" error that non system admins of an org who had been granted this permission set would get when
@@ -187,7 +187,7 @@ trying to use the app.
 
 ## Configuration wizard remembers your selected action time and time again
 
-Closes [#94](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/94)
+Closes [#94](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/94)
 
 In prior versions of the app, when editing a Mass Action Configuration record occasionally the selected Action picklist on the Choose Action step would not
 default select the preconfigured option and the user had to rechoose it. This led to confusion to admins on what the selected action was supposed to be.
@@ -199,18 +199,18 @@ This was due to a race condition of multiple async operations firing out of orde
 
 ## Configuration wizard remembers it supports List View source type
 
-Closes [#114](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/114)
+Closes [#114](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/114)
 
 In versions 2.3 and 2.3.1, users would receive the error "Error Getting Object Names. Attempt to de-reference a null object." when choosing the List View source type and unable to select an object or list view. Version 2.3.2 fixes the issue.
 
 
 ## Report Service Apex tests support multiple languages
 
-Closes [#101](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/pull/101)
+Closes [#101](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/pull/101)
 
-Thanks to [Renato Oliveira](https://github.com/renatoliveira) for their [contribution](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/pull/101)
+Thanks to [Renato Oliveira](https://github.com/renatoliveira) for their [contribution](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/pull/101)
 to the `MA_ReportServiceTest.cls` and `MA_ReportSourceBatchableTest.cls` classes to support multiple languages.
 
-You can now deploy the project's [source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code)
+You can now deploy the project's [source code](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Install-Source-Code)
 into an org whose primary language is other than English and the tests will pass.
 

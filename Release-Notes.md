@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Getting Started](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Getting-Started) >
 Release Notes
 
 ---
@@ -20,7 +20,7 @@ Release Notes
 
 > Due to Lightning Experience web page caching, please log out and log back in after installing the package for UI changes to appear.
 
-> On the package install page you may see a [warning about installing a "Non-Salesforce Application"](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#why-do-i-see-a-warning-about-installing-a-non-salesforce-application). That is because I'm not a registered partner on the AppExchange. I'm simply offering a managed package as a convenient way for you to install my app in your org. You also have the option to deploy the [unpackaged source code](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Install-Source-Code), but then you're responsible for updating the Apex unit tests to ensure they pass in your org.
+> On the package install page you may see a [warning about installing a "Non-Salesforce Application"](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#why-do-i-see-a-warning-about-installing-a-non-salesforce-application). That is because I'm not a registered partner on the AppExchange. I'm simply offering a managed package as a convenient way for you to install my app in your org. You also have the option to deploy the [unpackaged source code](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Install-Source-Code), but then you're responsible for updating the Apex unit tests to ensure they pass in your org.
 
 <!-- REFERENCE LINKS -->
 
@@ -42,25 +42,25 @@ Release Notes
 [prod-pkg-1.6]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz
 [test-pkg-1.6]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf40000035eDz
 
-[release-notes-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues
-[release-notes-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.4
-[release-notes-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.3
-[release-notes-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2
-[release-notes-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1
-[release-notes-2.0]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0
-[release-notes-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6
+[release-notes-roadmap]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues
+[release-notes-2.4]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.4
+[release-notes-2.3]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.3
+[release-notes-2.2]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.2
+[release-notes-2.1]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.1
+[release-notes-2.0]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v2.0
+[release-notes-1.6]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes-v1.6
 
-[source-code-roadmap]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/tree/develop
-[source-code-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.4
-[source-code-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.3
-[source-code-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.2
-[source-code-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.1
-[source-code-2.0]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/2.0
-[source-code-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/releases/tag/1.6
+[source-code-roadmap]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/tree/develop
+[source-code-2.4]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/2.4
+[source-code-2.3]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/2.3
+[source-code-2.2]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/2.2
+[source-code-2.1]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/2.1
+[source-code-2.0]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/2.0
+[source-code-1.6]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/releases/tag/1.6
 
-[closed-issues-2.4]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/9?closed=1
-[closed-issues-2.3]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/8?closed=1
-[closed-issues-2.2]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/7?closed=1
-[closed-issues-2.1]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/6?closed=1
-[closed-issues-2.0]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/5?closed=1
-[closed-issues-1.6]: https://github.com/douglascayers-org/sfdx-mass-action-scheduler/milestone/4?closed=1
+[closed-issues-2.4]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/9?closed=1
+[closed-issues-2.3]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/8?closed=1
+[closed-issues-2.2]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/7?closed=1
+[closed-issues-2.1]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/6?closed=1
+[closed-issues-2.0]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/5?closed=1
+[closed-issues-1.6]: https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/milestone/4?closed=1

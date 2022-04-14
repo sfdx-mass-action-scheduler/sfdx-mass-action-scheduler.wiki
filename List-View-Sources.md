@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources) >
 List Views
 
 ---
@@ -14,8 +14,8 @@ List Views are easy to create and support simple filter criteria.
 
 ### Best Practices
 
-* Ensure the objects, fields, and records you include are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be processed.
-* Ensure your list view is [shared](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_lex_share_lists.htm) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
+* Ensure the objects, fields, and records you include are [shared](https://trailhead.salesforce.com/content/learn/modules/data_security) with the [context user](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else the records won't be processed.
+* Ensure your list view is [shared](https://releasenotes.docs.salesforce.com/en-us/winter19/release-notes/rn_lex_share_lists.htm) with the [context user](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
 * Name your list views something that lets other users know they're being used with Mass Action Scheduler so that they (and your future self) are less likely to change or delete them without considering the impact.
 
 ### Resources

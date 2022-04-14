@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Actions](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Actions) >
 Invocable Apex
 
 ---
@@ -10,11 +10,11 @@ Automate invoking Apex with invocable methods and variables.
 
 ### You Must Use Invocable Variables
 
-A requirement of Mass Action Scheduler is, as discussed in [this conversation](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/102),
+A requirement of Mass Action Scheduler is, as discussed in [this conversation](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/102),
 that the argument to your `@InvocableMethod` must be a list of an Apex class that defines at least one `@InvocableVariable` property.
 
-The `@InvocableVariable` properties should be primitives and their data types match the data types of the fields from your [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources)
-if you want to use them on the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
+The `@InvocableVariable` properties should be primitives and their data types match the data types of the fields from your [data sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources)
+if you want to use them on the [Field Mappings](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
 
 Mass Action Scheduler does not support SOBJECT data types as the list argument to `@InvocableMethod` or as the data type of `@InvocableVariable`.
 See the following examples of incorrect and correct syntax of invocable Apex for use with Mass Action Scheduler.
@@ -100,8 +100,8 @@ public with sharing class MyInvocableClass {
 
 ### Best Practices
 
-* Ensure your Apex class is [shared](https://help.salesforce.com/articleView?id=perm_sets_setting_apex_access.htm&type=5) with the [context user](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
-* Define an `@InvocableVariable` per field you want mappable on the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
+* Ensure your Apex class is [shared](https://help.salesforce.com/articleView?id=perm_sets_setting_apex_access.htm&type=5) with the [context user](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#what-user-do-the-actions-run-as) of the configuration else there may be errors when the configuration runs.
+* Define an `@InvocableVariable` per field you want mappable on the [Field Mappings](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Field-Mappings) step.
 * Provide a `label` and `description` in your `@InvocableMethod` and `@InvocableVariable` annotations to provide user-friendly text of the action and available inputs.
 
 ### Resources

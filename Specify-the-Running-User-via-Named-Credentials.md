@@ -1,6 +1,6 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
-[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Examples) >
 Specify the Running User via Named Credentials
 
 ---
@@ -16,10 +16,10 @@ This page helps you create a Named Credential to specify the running user if you
 Table of Contents
 -----------------
 
-1. [Create Connected App](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#1-create-connected-app)
-2. [Create Auth. Provider](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#2-create-auth-provider)
-3. [Create Named Credential](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#3-create-named-credential)
-4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
+1. [Create Connected App](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#1-create-connected-app)
+2. [Create Auth. Provider](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#2-create-auth-provider)
+3. [Create Named Credential](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#3-create-named-credential)
+4. [Assign Named Credential to Mass Action Configuration Record](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Specify-the-Running-User-via-Named-Credentials#4-assign-named-credential-to-mass-action-configuration-record)
 
 Note that steps 1, 2, and 3 can be done automatically for you by navigating in app to the [Mass Action Auth. Setup](https://www.youtube.com/watch?v=CCTF7YMbbWo&list=PL-oxrNbxQl3_7y3--ZUs1IlkTQc9oKpDh&t=0s&index=3) page.
 

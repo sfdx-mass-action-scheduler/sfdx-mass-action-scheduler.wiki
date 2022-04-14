@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) >
 Upgrading to Release 2.4
 
 ---
@@ -12,6 +12,6 @@ This is a bug fix release, no new features were added.
 
 However, I'm confident that I've finally squashed the bugs that would intermittently cause:
 
-* [Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-timeout-trying-to-establish-connection-to-iframe)
-* [Error Getting Mass Action Configuration: Cannot assign read only property 'then' of object](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-cannot-assign-read-only-property-then-of-object).
+* [Error Getting Mass Action Configuration: Timeout trying to establish connection to iframe](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-timeout-trying-to-establish-connection-to-iframe)
+* [Error Getting Mass Action Configuration: Cannot assign read only property 'then' of object](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Frequently-Asked-Questions#error-getting-mass-action-configuration-cannot-assign-read-only-property-then-of-object).
 

@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki) >
-[Release Notes](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Release-Notes) > 
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki) >
+[Release Notes](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Release-Notes) >
 Upgrading to Release 2.2
 
 ---
@@ -22,7 +22,7 @@ Before upgrading, if you have actively scheduled configurations then you may nee
 
 ## New Apex Action: Anonymous Block
 
-Closes [#76](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/76)
+Closes [#76](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/76)
 
 In prior releases, your target actions had to be something that you had already created in your org. Such as a process, a flow, a workflow rule, a quick action, an email alert, or an invocable apex class. In Release 2.2, you can now execute anonymous apex -- run your own logic without having to pre-create the action to execute in your org.
 
@@ -51,7 +51,7 @@ To use Apex actions, ensure the "Target Type" picklist of the "Mass Action Confi
 
 ## Get Notified When New Releases Are Available
 
-Closes [#33](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues/33)
+Closes [#33](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues/33)
 
 The Mass Action Configuration page now checks to see if there is a newer version of the app available. If yes, then you see a message that says, "A new version is available. You're on version X. Upgrade to version Y."
 

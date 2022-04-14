@@ -1,6 +1,6 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Getting Started](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Getting-Started) >
-[Examples](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Examples) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Getting Started](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Getting-Started) >
+[Examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Examples) >
 Schedule Mass Actions with Process Builder, Flow, or Apex
 
 ---
@@ -32,7 +32,7 @@ Flow Instructions
 
 First, create a Mass Action Configuration record.
 
-Second, create a flow and drag the **Apex** element named `dca_mass_action__MA_RunConfigInvocable` to the canvas. It accepts one input variable, the Mass Action Configuration record's ID. It returns one output variable, the backaground apex job ID. 
+Second, create a flow and drag the **Apex** element named `dca_mass_action__MA_RunConfigInvocable` to the canvas. It accepts one input variable, the Mass Action Configuration record's ID. It returns one output variable, the backaground apex job ID.
 
 ![screen shot](images/example-automate-flow.png)
 

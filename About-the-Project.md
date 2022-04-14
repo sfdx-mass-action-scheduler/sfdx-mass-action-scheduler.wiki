@@ -16,7 +16,7 @@ This project's mission is to put the power of [Batch Apex](https://developer.sal
 I'm sure you will think of all kinds of ideas how you can use this app. Here are a few ideas:
 * Run a process monthly, maybe to create a record or callout to an external system
 * Regularly call out to an external system to obtain data to process in Salesforce
-* Run data correction actions daily, such as updating or deleting records 
+* Run data correction actions daily, such as updating or deleting records
 * Automatically add leads and contacts to campaigns based on report or list view criteria
 * Send emails on a periodic basis
 * Create "infinite" flows that continuously loop on a schedule
@@ -26,4 +26,4 @@ Explore the [examples](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-a
 
 ### 😎 Next Steps
 
-Explore the many [data sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
+Explore the many [data sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.

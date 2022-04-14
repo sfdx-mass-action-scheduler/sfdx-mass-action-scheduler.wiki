@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[About this Project](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/About-the-Project) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[About this Project](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/About-the-Project) >
 Features
 
 ---
@@ -10,6 +10,6 @@ Features
 
 ⏰ **Timely** - run actions manually or schedule hourly, daily, weekly, or any time in between.
 
-🦄 **Versatile** - explore the many [data sources](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
+🦄 **Versatile** - explore the many [data sources](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Sources) and [actions](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Actions) that can be [scheduled](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Scheduling) with Mass Action Scheduler.
 
-🗺 **Roadmap** - see the [open issues](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/issues) for a list of proposed features (and known issues).
+🗺 **Roadmap** - see the [open issues](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/issues) for a list of proposed features (and known issues).

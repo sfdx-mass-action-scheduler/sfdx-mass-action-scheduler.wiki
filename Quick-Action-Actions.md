@@ -1,5 +1,5 @@
-[Home](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Home) >
-[Actions](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Actions) >
+[Home](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Home) >
+[Actions](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Actions) >
 Quick Actions
 
 ---
@@ -16,11 +16,11 @@ Quick Actions are a simple way to create or update records without using Data Lo
 
 ### Best Practices
 
-* Add fields to the action's page layout to make the field available for input on the [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) step of the Mass Action Configuration wizard.
+* Add fields to the action's page layout to make the field available for input on the [Field Mappings](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Field-Mappings) step of the Mass Action Configuration wizard.
 
     ![screenshot](images/actions-quick-action-page-layout.png)
 
-* Use [predefined values](https://help.salesforce.com/articleView?id=predefined_field_values.htm&type=5) to assign values to fields. This can be used with or instead of [Field Mappings](https://github.com/douglascayers-org/sfdx-mass-action-scheduler/wiki/Field-Mappings) defined on the Mass Action Configuration record.
+* Use [predefined values](https://help.salesforce.com/articleView?id=predefined_field_values.htm&type=5) to assign values to fields. This can be used with or instead of [Field Mappings](https://github.com/sfdx-mass-action-scheduler/sfdx-mass-action-scheduler/wiki/Field-Mappings) defined on the Mass Action Configuration record.
 
     ![screenshot](images/actions-quick-action-predefined-values.png)
 
