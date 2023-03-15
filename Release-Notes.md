@@ -9,7 +9,7 @@ Release Notes
 | Release Notes | Release Date | Install Package | Source Code | Closed Issues |
 |---------------|--------------|-----------------|-------------|---------------|
 | [Backlog][release-notes-roadmap]   | TBD | TBD    | [Branch develop][source-code-roadmap] | TBD |
-| [Release 2.5][release-notes-2.5]   | Mar 15, 2023 | [Production][prod-pkg-2.5], [Sandbox][test-pkg-2.5]<br>`04tf4000004EyTg` | [Tag 2.5][source-code-2.5] | [Report][closed-issues-2.5] |
+| [Release 2.5][release-notes-2.5]   | Mar 15, 2023 | [Production][prod-pkg-2.5], [Sandbox][test-pkg-2.5]<br>`04t5G0000043ybS` | [Tag 2.5][source-code-2.5] | [Report][closed-issues-2.5] |
 | [Release 2.4][release-notes-2.4]   | Jan 26, 2020 | [Production][prod-pkg-2.4], [Sandbox][test-pkg-2.4]<br>`04tf4000004EyTb` | [Tag 2.4][source-code-2.4] | [Report][closed-issues-2.4] |
 | [Release 2.3.2][release-notes-2.3] | Jul 21, 2019 | [Production][prod-pkg-2.3], [Sandbox][test-pkg-2.3]<br>`04tf40000047t5i` | [Tag 2.3][source-code-2.3] | [Report][closed-issues-2.3] |
 | [Release 2.2][release-notes-2.2]   | Apr 28, 2019 | [Production][prod-pkg-2.2], [Sandbox][test-pkg-2.2]<br>`04tf4000004MdAC` | [Tag 2.2][source-code-2.2] | [Report][closed-issues-2.2] |
@@ -25,8 +25,8 @@ Release Notes
 
 <!-- REFERENCE LINKS -->
 
-[prod-pkg-2.5]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTg
-[test-pkg-2.5]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTg
+[prod-pkg-2.5]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04t5G0000043ybS
+[test-pkg-2.5]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04t5G0000043ybS
 
 [prod-pkg-2.4]: https://login.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTb
 [test-pkg-2.4]: https://test.salesforce.com/packaging/installPackage.apexp?p0=04tf4000004EyTb
